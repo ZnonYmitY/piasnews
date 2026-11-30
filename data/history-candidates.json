@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T23:08:46.375699Z",
+  "generated_at": "2026-11-30T03:54:49.455961Z",
   "schema_version": 1,
   "description": "History candidates awaiting or recording human review decisions.",
   "candidates": [
@@ -1502,6 +1502,83 @@
           "max_verstappen_wins_las_vegas_gp"
         ],
         "embedding_text": "Max Verstappen Wins Las Vegas GP as Norris and Piastri Complete McLaren Double Podium. Race-week or performance-related item discovered from public news metadata."
+      },
+      "tags": [
+        "Oscar Piastri",
+        "McLaren",
+        "F1",
+        "race_win"
+      ]
+    },
+    {
+      "id": "piastri-2026-11-29-auto-a6106549cd",
+      "date": "2026-11-29",
+      "month_day": "11-29",
+      "year": 2026,
+      "title": "Antonelli wins Qatar GP amid Russell woes, Piastri on podium",
+      "title_zh": null,
+      "summary": "Race-week or performance-related item discovered from public news metadata.",
+      "summary_zh": null,
+      "type": "race_win",
+      "source": "Speedcafe.com",
+      "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-kimi-antonelli-mercedes-win-victory-george-russell-oscar-piastri/",
+      "verification": {
+        "status": "needs_review",
+        "source_type": "media",
+        "primary_source": false
+      },
+      "candidate": {
+        "status": "pending",
+        "score": 85,
+        "signals": [
+          "race_win",
+          "podium_or_pole"
+        ],
+        "source_count": 1,
+        "sources": [
+          "Speedcafe.com"
+        ],
+        "source_item_ids": [
+          "piasnews-fc8e74e1600381d0"
+        ],
+        "discovered_at": "2026-11-30T03:54:49.455961Z",
+        "origin": "deterministic_recent_news_rules",
+        "reviewed_at": null,
+        "reviewed_by": null,
+        "decision_reason": null
+      },
+      "selection": {
+        "review_status": "pending",
+        "include": null,
+        "historical_value": 85,
+        "peak_attention": null,
+        "lasting_significance": null,
+        "career_impact": null,
+        "fan_recognition": null,
+        "inclusion_reason": "Automatically nominated from signals: race_win, podium_or_pole.",
+        "inclusion_reason_zh": null
+      },
+      "semantic": {
+        "event_kind": "race_win",
+        "themes": [
+          "race_win",
+          "podium_or_pole"
+        ],
+        "entities": [
+          "Oscar Piastri",
+          "McLaren"
+        ],
+        "competition": "Formula 1",
+        "season": 2026,
+        "round": null,
+        "circuit": null,
+        "session": null,
+        "outcome": "Antonelli wins Qatar GP amid Russell woes, Piastri on podium",
+        "strong_keys": [
+          "race_win",
+          "antonelli_wins_qatar_gp_amid_russell"
+        ],
+        "embedding_text": "Antonelli wins Qatar GP amid Russell woes, Piastri on podium. Race-week or performance-related item discovered from public news metadata."
       },
       "tags": [
         "Oscar Piastri",

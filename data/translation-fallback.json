@@ -1,9 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-26T03:33:51.600488Z",
-  "status": "healthy",
-  "pending_count": 0,
+  "generated_at": "2026-11-30T03:54:48.099709Z",
+  "status": "action_required",
+  "pending_count": 1,
   "ignored_non_text_count": 0,
   "workbench_path": "../immersive/translation-workbench.html",
-  "items": []
+  "items": [
+    {
+      "key": "social:piasnews-social-e4834ef9d6a1787a:summary:478b359c4a62a73ebc472d76",
+      "dataset": "social",
+      "item_id": "piasnews-social-e4834ef9d6a1787a",
+      "target_field": "summary_zh",
+      "source_text": "oscar 🤜🏻🤛🏻 kimi https://t.co/LTXMRwhUK6",
+      "source_url": "https://x.com/laurogeitabat/status/2127058880177844375",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    }
+  ]
 }
