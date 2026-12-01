@@ -1,71 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T03:20:49.121448Z",
+  "generated_at": "2026-12-01T06:22:02.249960Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
   "formula": "max(source_heat) + 0.25*second + 0.10*third; capped at 100",
   "event_count": 10,
   "events": [
-    {
-      "event_id": "evt-session-result-2026-round-22-race",
-      "rule_id": null,
-      "hot_word_zh": "Oscar 在卡塔尔站正赛获得第3名",
-      "hot_word_en": "Oscar finishes P3 in the Qatar Grand Prix",
-      "first_seen_at": "2026-11-30T03:51:47.781148Z",
-      "last_seen_at": "2026-11-30T03:51:47.781148Z",
-      "anchor_item_id": "session-result-2026-round-22-race",
-      "image_url": null,
-      "video_url": null,
-      "video_poster_url": null,
-      "review_needed": false,
-      "review_needed_reason": null,
-      "official_heat": 0,
-      "media_heat": 100,
-      "fan_heat": 0,
-      "heat": 100,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 1,
-        "fan": 0
-      },
-      "pinned_rank": 1,
-      "hidden": false,
-      "hard_rule": {
-        "type": "session_result",
-        "race_id": "2026-round-22",
-        "session": "race",
-        "position": 3,
-        "status": "classified",
-        "provisional": false,
-        "source_item_id": "session-result-2026-round-22-race",
-        "source": "OpenF1",
-        "latest": true
-      },
-      "items": [
-        {
-          "item_id": "session-result-2026-round-22-race",
-          "dataset": "session_result",
-          "source_type": "media",
-          "source": "OpenF1",
-          "title": "Oscar finishes P3 in the Qatar Grand Prix",
-          "title_zh": "Oscar 在卡塔尔站正赛获得第3名",
-          "summary": "Structured session result for Oscar Piastri.",
-          "summary_zh": "Oscar Piastri 的结构化场次成绩。",
-          "url": "https://api.openf1.org/v1/session_result?session_key=11428&driver_number=81",
-          "published_at": "2026-11-30T03:51:47.781148Z",
-          "image_url": null,
-          "video_url": null,
-          "video_poster_url": null,
-          "heat_contribution": 100,
-          "metrics": {}
-        }
-      ],
-      "rank": 1
-    },
     {
       "event_id": "evt-2026-11-30-4f6cc1664381",
       "rule_id": null,
@@ -86,21 +27,21 @@
           "source_type": "official",
           "source": "@OscarPiastri",
           "title": "X post from @OscarPiastri: Keeping that 100% podium record in Qatar alive",
-          "title_zh": "X 发帖 @OscarPiastri：保持卡塔尔100%的讲台记录",
+          "title_zh": "X 发帖 @OscarPiastri：在卡塔尔保持100%领奖台纪录",
           "summary": "Keeping that 100% podium record in Qatar alive https://t.co/qEPvMUxhfX",
-          "summary_zh": "保持卡塔尔100%的讲台记录",
+          "summary_zh": "在卡塔尔保持100%领奖台纪录",
           "url": "https://x.com/OscarPiastri/status/2127107939030753405",
           "published_at": "2026-11-29T18:30:27Z",
           "image_url": "https://pbs.twimg.com/media/HYUBZA3WUAAi1ta.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HYUBZA3WUAAi1ta.jpg",
-          "heat_contribution": 11.1399,
+          "heat_contribution": 11.146,
           "metrics": {
-            "likes": 108186,
-            "retweets": 16554,
-            "replies": 1332,
+            "likes": 108843,
+            "retweets": 16649,
+            "replies": 1336,
             "quotes": 0,
-            "views": 774357,
+            "views": 781828,
             "bookmarks": 0
           }
         },
@@ -118,10 +59,10 @@
           "image_url": "https://pbs.twimg.com/media/HYUBZA3WUAAi1ta.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HYUBZA3WUAAi1ta.jpg",
-          "heat_contribution": 9.6091,
+          "heat_contribution": 9.6148,
           "metrics": {
             "likes": 0,
-            "retweets": 16554,
+            "retweets": 16649,
             "replies": 0,
             "quotes": 0,
             "views": 71,
@@ -142,13 +83,13 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 7.3218,
+          "heat_contribution": 7.4154,
           "metrics": {
             "likes": 0,
-            "retweets": 1007,
+            "retweets": 1106,
             "replies": 0,
             "quotes": 0,
-            "views": 183,
+            "views": 187,
             "bookmarks": 0
           }
         }
@@ -168,7 +109,7 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 2
+      "rank": 1
     },
     {
       "event_id": "evt-2026-11-30-a42c1b349df0",
@@ -198,13 +139,13 @@
           "image_url": "https://pbs.twimg.com/media/HYZPEnfXkAEBksw.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HYZPEnfXkAEBksw.jpg",
-          "heat_contribution": 10.4154,
+          "heat_contribution": 10.5058,
           "metrics": {
-            "likes": 32321,
-            "retweets": 4566,
-            "replies": 370,
+            "likes": 35405,
+            "retweets": 5010,
+            "replies": 378,
             "quotes": 0,
-            "views": 192705,
+            "views": 214431,
             "bookmarks": 0
           }
         },
@@ -222,13 +163,13 @@
           "image_url": "https://pbs.twimg.com/media/HYZPEnfXkAEBksw.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HYZPEnfXkAEBksw.jpg",
-          "heat_contribution": 8.8321,
+          "heat_contribution": 8.9249,
           "metrics": {
             "likes": 0,
-            "retweets": 4566,
+            "retweets": 5010,
             "replies": 0,
             "quotes": 0,
-            "views": 92,
+            "views": 94,
             "bookmarks": 0
           }
         },
@@ -246,21 +187,21 @@
           "image_url": "https://pbs.twimg.com/media/HYZPEnfXkAEBksw.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HYZPEnfXkAEBksw.jpg",
-          "heat_contribution": 8.8321,
+          "heat_contribution": 8.9249,
           "metrics": {
             "likes": 0,
-            "retweets": 4566,
+            "retweets": 5010,
             "replies": 0,
             "quotes": 0,
-            "views": 61,
+            "views": 65,
             "bookmarks": 0
           }
         }
       ],
       "official_heat": 67,
       "media_heat": 0,
-      "fan_heat": 65,
-      "heat": 83,
+      "fan_heat": 66,
+      "heat": 84,
       "source_labels": [
         "官",
         "粉"
@@ -272,7 +213,7 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 3
+      "rank": 2
     },
     {
       "event_id": "evt-2026-11-29-d54158eb103c",
@@ -302,13 +243,13 @@
           "image_url": "https://pbs.twimg.com/media/HYUcP6JWUAANNq8.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HYUcP6JWUAANNq8.jpg",
-          "heat_contribution": 9.3911,
+          "heat_contribution": 9.4081,
           "metrics": {
-            "likes": 17469,
-            "retweets": 2333,
-            "replies": 68,
+            "likes": 17678,
+            "retweets": 2364,
+            "replies": 69,
             "quotes": 0,
-            "views": 428501,
+            "views": 446742,
             "bookmarks": 0
           }
         },
@@ -326,13 +267,13 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 7.6505,
+          "heat_contribution": 7.6636,
           "metrics": {
             "likes": 0,
-            "retweets": 2333,
+            "retweets": 2364,
             "replies": 0,
             "quotes": 0,
-            "views": 200,
+            "views": 202,
             "bookmarks": 0
           }
         }
@@ -352,7 +293,7 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 4
+      "rank": 3
     },
     {
       "event_id": "evt-2026-11-09-fae161411ff3-5825e00b",
@@ -433,7 +374,7 @@
           "image_url": "https://cdn.racingnews365.com/2026/Piastri/XPB_1458367_HiRes.jpg?v=1795976416&width=1800&height=945&quality=75&crop=5129%2C2693%2C0%2C363",
           "video_url": null,
           "video_poster_url": "https://cdn.racingnews365.com/2026/Piastri/XPB_1458367_HiRes.jpg?v=1795976416&width=1800&height=945&quality=75&crop=5129%2C2693%2C0%2C363",
-          "heat_contribution": 0.75,
+          "heat_contribution": 0.45,
           "metrics": {}
         },
         {
@@ -1169,9 +1110,9 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 67,
+      "media_heat": 66,
       "fan_heat": 0,
-      "heat": 67,
+      "heat": 66,
       "source_labels": [
         "媒"
       ],
@@ -1182,10 +1123,10 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 5
+      "rank": 4
     },
     {
-      "event_id": "evt-2026-11-29-5c58f3b970ab",
+      "event_id": "evt-2026-11-29-5c58f3b970ab-5c58f3b9",
       "rule_id": null,
       "hot_word_zh": "2023 🥈 2024 🥉 2025 🥈 2026 🥉 恭喜，Oscar！",
       "hot_word_en": "2023 🥈 2024 🥉 2025 🥈 2026 🥉 Congrats, Oscar! 👏 #F1 #QatarGP (📸 @OscarPiastri)",
@@ -1212,13 +1153,13 @@
           "image_url": "https://pbs.twimg.com/media/HYUnL3mXsAEl3JQ.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HYUnL3mXsAEl3JQ.jpg",
-          "heat_contribution": 9.6161,
+          "heat_contribution": 9.6285,
           "metrics": {
-            "likes": 23821,
-            "retweets": 2941,
-            "replies": 57,
+            "likes": 24108,
+            "retweets": 2988,
+            "replies": 58,
             "quotes": 0,
-            "views": 346616,
+            "views": 350026,
             "bookmarks": 0
           }
         }
@@ -1237,7 +1178,7 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 6
+      "rank": 5
     },
     {
       "event_id": "evt-2026-11-28-e7a7cc325a43",
@@ -1292,43 +1233,43 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 7
+      "rank": 6
     },
     {
-      "event_id": "evt-2026-11-29-afb466e7e9cb",
+      "event_id": "evt-2026-11-29-636a3d888490",
       "rule_id": null,
-      "hot_word_zh": "他们三个震惊于新闻发布会这么快就结束了，kimi 和 oscar 在庆祝 😭😭😭",
-      "hot_word_en": "the three of them shocked that the press conference was ending so soon and kimi and oscar celebrating 😭😭😭",
-      "first_seen_at": "2026-11-29T19:22:36Z",
-      "last_seen_at": "2026-11-29T19:22:36Z",
-      "anchor_item_id": "piasnews-social-99dcb202f2ea7e55",
+      "hot_word_zh": "问：“赛车有多快？” oscar：“……没那么快 😁” 救命 😭😭😭😭😭",
+      "hot_word_en": "Q: \"how fast was the car?\" oscar: \".......it wasn't that fast 😁\" HELP 😭😭😭😭😭",
+      "first_seen_at": "2026-11-29T19:24:55Z",
+      "last_seen_at": "2026-11-29T19:24:55Z",
+      "anchor_item_id": "piasnews-social-0a495afeb3db48cf",
       "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2127120888705204225/vid/avc1/450x270/lRl0TwNN4F0OrQQD.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2127120888705204225/img/nLQf7iDOzFbA2H8i.jpg",
+      "video_url": "https://video.twimg.com/amplify_video/2127121489472225280/vid/avc1/426x270/XzB5SGjHJqVKqp7J.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2127121489472225280/img/hwH5EKsThsUVUFYC.jpg",
       "review_needed": false,
       "review_needed_reason": null,
       "items": [
         {
-          "item_id": "piasnews-social-99dcb202f2ea7e55",
+          "item_id": "piasnews-social-0a495afeb3db48cf",
           "dataset": "social",
           "source_type": "fan",
           "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: the three of them shocked that the press conference was ending so soon and kimi and oscar celeb…",
-          "title_zh": "X 发帖 @laurogeitabat：他们三个震惊于新闻发布会这么快就结束了，kimi 和 oscar 在庆祝 😭😭😭",
-          "summary": "the three of them shocked that the press conference was ending so soon and kimi and oscar celebrating 😭😭😭 https://t.co/1JiD4SKAeL",
-          "summary_zh": "他们三个震惊于新闻发布会这么快就结束了，kimi 和 oscar 在庆祝 😭😭😭",
-          "url": "https://x.com/laurogeitabat/status/2127121063246958608",
-          "published_at": "2026-11-29T19:22:36Z",
+          "title": "X post from @laurogeitabat: Q: \"how fast was the car?\" oscar: \".......it wasn't that fast 😁\" HELP 😭😭😭😭😭",
+          "title_zh": "X 发帖 @laurogeitabat：问：“赛车有多快？” oscar：“……没那么快 😁” 救命 😭😭😭😭😭",
+          "summary": "Q: \"how fast was the car?\" oscar: \".......it wasn't that fast 😁\" HELP 😭😭😭😭😭 https://t.co/1oDbYm0Oqa",
+          "summary_zh": "问：“赛车有多快？” oscar：“……没那么快 😁” 救命 😭😭😭😭😭",
+          "url": "https://x.com/laurogeitabat/status/2127121647542972663",
+          "published_at": "2026-11-29T19:24:55Z",
           "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2127120888705204225/vid/avc1/450x270/lRl0TwNN4F0OrQQD.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2127120888705204225/img/nLQf7iDOzFbA2H8i.jpg",
-          "heat_contribution": 8.4876,
+          "video_url": "https://video.twimg.com/amplify_video/2127121489472225280/vid/avc1/426x270/XzB5SGjHJqVKqp7J.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2127121489472225280/img/hwH5EKsThsUVUFYC.jpg",
+          "heat_contribution": 8.3783,
           "metrics": {
-            "likes": 8205,
-            "retweets": 704,
-            "replies": 4,
+            "likes": 7571,
+            "retweets": 803,
+            "replies": 2,
             "quotes": 0,
-            "views": 115941,
+            "views": 48453,
             "bookmarks": 0
           }
         }
@@ -1347,10 +1288,10 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 8
+      "rank": 7
     },
     {
-      "event_id": "evt-2026-11-29-e401b4f314b8",
+      "event_id": "evt-2026-11-29-e401b4f314b8-e401b4f3",
       "rule_id": null,
       "hot_word_zh": "发车格前三排两两成对 👀 1-2 Mercedes（Russell、Antonelli）3…",
       "hot_word_en": "Two by two on the front three rows of the grid 👀 1-2 Mercedes (Russell, Antonelli) 3-4 McLaren (Norris, Piast…",
@@ -1402,10 +1343,296 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 9
+      "rank": 8
     },
     {
       "event_id": "evt-2026-11-30-530c55aeeeea",
+      "rule_id": null,
+      "hot_word_zh": "Bernie Collins表示，Lando Norris和Oscar Piastri正在…",
+      "hot_word_en": "Lando Norris and Oscar Piastri are paying for McLaren’s Qatar upgrade decision, says Bernie Collins",
+      "first_seen_at": "2026-11-25T09:00:00Z",
+      "last_seen_at": "2026-11-30T11:46:02Z",
+      "anchor_item_id": "piasnews-b989096c6501d80c",
+      "image_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1796033785563-oscar-piastri-mclaren.png?alt=media&token=fb12966f-098b-4510-8c7a-cb68d257dcf6",
+      "video_url": null,
+      "video_poster_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1796033785563-oscar-piastri-mclaren.png?alt=media&token=fb12966f-098b-4510-8c7a-cb68d257dcf6",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-a174cf1263e69330",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Formula Live Pulse",
+          "title": "Oscar Piastri admits McLaren's Qatar tyre strategy backfired",
+          "title_zh": "Oscar Piastri承认McLaren在卡塔尔的轮胎策略适得其反",
+          "summary": "Quote or interview-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+          "url": "https://blog.f1livepulse.com/oscar-piastri-admits-mclaren-s-qatar-tyre-strategy-backfired",
+          "published_at": "2026-11-30T11:46:02Z",
+          "image_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1796033785563-oscar-piastri-mclaren.png?alt=media&token=fb12966f-098b-4510-8c7a-cb68d257dcf6",
+          "video_url": null,
+          "video_poster_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1796033785563-oscar-piastri-mclaren.png?alt=media&token=fb12966f-098b-4510-8c7a-cb68d257dcf6",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-2c0f19ef78f6c5d6",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "news.gp",
+          "title": "“The best we could have done,” says Piastri about his P3 finish in Qatar",
+          "title_zh": "“这已是我们能做到的最好成绩，”Piastri谈及卡塔尔站P3完赛",
+          "summary": "Quote or interview-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+          "url": "https://www.news.gp/en/the-best-we-could-have-done-says-piastri-about-his-p3-finish-in-qatar",
+          "published_at": "2026-11-30T08:26:00Z",
+          "image_url": "https://newsgpcdn.vshcdn.net/i/images/7638/screenshot-2026-11-30-at-09-25-42-2026-qatar-grand-prix-race-report_f.png",
+          "video_url": null,
+          "video_poster_url": "https://newsgpcdn.vshcdn.net/i/images/7638/screenshot-2026-11-30-at-09-25-42-2026-qatar-grand-prix-race-report_f.png",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-9245db25198a5289",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "F1 Oversteer",
+          "title": "Oscar Piastri admits he’s slightly relieved McLaren didn’t have the best car in 2026",
+          "title_zh": "Oscar Piastri坦言，McLaren在2026年没有最好的赛车，他略感欣慰",
+          "summary": "Quote or interview-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+          "url": "https://www.f1oversteer.com/news/oscar-piastri-admits-hes-slightly-relieved-mclaren-didnt-have-the-best-car-in-2026/",
+          "published_at": "2026-11-30T08:00:00Z",
+          "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/11/GettyImages-2306991751-2048x1365.jpg",
+          "video_url": null,
+          "video_poster_url": "https://cdn1.f1oversteer.com/uploads/37/2026/11/GettyImages-2306991751-2048x1365.jpg",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-343431cabffb6311",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Fox Sports",
+          "title": "'Shocker': Piastri's perfect reply to viral interview dig... and cooldown room jab for Lando",
+          "title_zh": "“太惊人了”：Piastri对爆红采访调侃的完美回应……以及冷却室里对Lando的暗讽",
+          "summary": "Quote or interview-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+          "url": "https://www.foxsports.com.au/en-AU/news/motorsport/oscar-piastri-third-at-qatar-grand-prix-cheeky-lando-norris-dig/1h8vg8jrfvzjq1x9nknwvjwkfm",
+          "published_at": "2026-11-29T22:06:00Z",
+          "image_url": "https://images.daznservices.com/di/library/foxtel_news/25/fe/oscar-piastri_1gpyj9hzwvhpt14qga646tvpon.jpg?t=770268626",
+          "video_url": null,
+          "video_poster_url": "https://images.daznservices.com/di/library/foxtel_news/25/fe/oscar-piastri_1gpyj9hzwvhpt14qga646tvpon.jpg?t=770268626",
+          "heat_contribution": 0.45,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-3290256e5bc4e3e4",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "F1i.com",
+          "title": "Piastri admits Qatar P3 ‘definitely the best we could have done’",
+          "title_zh": "Piastri 承认卡塔尔 P3“绝对是我们能做到的最好成绩”",
+          "summary": "Quote or interview-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+          "url": "https://f1i.com/news/579283-piastri-admits-qatar-p3-definitely-the-best-we-could-have-done.html/amp",
+          "published_at": "2026-11-29T20:16:09Z",
+          "image_url": "https://f1i.com/wp-content/uploads/2026/11/2307400459-1201x800-5b2df79.jpg",
+          "video_url": null,
+          "video_poster_url": "https://f1i.com/wp-content/uploads/2026/11/2307400459-1201x800-5b2df79.jpg",
+          "heat_contribution": 0.45,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-ee202b24e6cbc8ad",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Auto Action",
+          "title": "F1-Oscar Piastri-2026-Qatar Grand Prix",
+          "title_zh": "F1-Oscar Piastri-2026-卡塔尔大奖赛",
+          "summary": "Race-week or performance-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
+          "url": "https://autoaction.com.au/2026/11/30/piastri-sets-up-winner-takes-third-abu-dhabi-showdown/image-2-41/",
+          "published_at": "2026-11-29T19:31:21Z",
+          "image_url": "https://autoaction.com.au/2026/11/30/piastri-sets-up-winner-takes-third-abu-dhabi-showdown/image-2-41",
+          "video_url": null,
+          "video_poster_url": "https://autoaction.com.au/2026/11/30/piastri-sets-up-winner-takes-third-abu-dhabi-showdown/image-2-41",
+          "heat_contribution": 0.45,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-f646c179de2d5751",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Grande Prêmio",
+          "title": "Piastri admits McLaren could not challenge Mercedes in Qatar",
+          "title_zh": "Piastri承认McLaren在卡塔尔无法挑战Mercedes",
+          "summary": "Quote or interview-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+          "url": "https://grandepremio.com/en/f1/piastri-admits-third-was-mclarens-limit-in-qatar-we-were-nowhere-quick-enough/",
+          "published_at": "2026-11-29T18:00:00Z",
+          "image_url": "https://grandepremio.com/wp-content/uploads/2026/11/F1-2026-CATAR-LUSAIL-CORRIDA-MCLAREN-OSCAR-PIASTRI-7-1200x630.jpg",
+          "video_url": null,
+          "video_poster_url": "https://grandepremio.com/wp-content/uploads/2026/11/F1-2026-CATAR-LUSAIL-CORRIDA-MCLAREN-OSCAR-PIASTRI-7-1200x630.jpg",
+          "heat_contribution": 0.45,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-caec8c39da2c80b7",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "F1 Oversteer",
+          "title": "Oscar Piastri admits he’s ‘looking forward’ to season-end as he opens up on split from Mark Webber",
+          "title_zh": "Oscar Piastri 坦言“期待”赛季结束，并首度谈及与 Mark Webber 分道扬镳",
+          "summary": "Quote or interview-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+          "url": "https://www.f1oversteer.com/news/oscar-piastri-admits-hes-looking-forward-to-season-end-as-he-opens-up-on-split-from-mark-webber/",
+          "published_at": "2026-11-29T07:00:00Z",
+          "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/11/GettyImages-2245631583-1-2048x1456.jpg",
+          "video_url": null,
+          "video_poster_url": "https://cdn1.f1oversteer.com/uploads/37/2026/11/GettyImages-2245631583-1-2048x1456.jpg",
+          "heat_contribution": 0.45,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-6c94f85828787218",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Auto Action",
+          "title": "F1-Oscar Piastri-2026-Qatar Grand Prix-Qualifying",
+          "title_zh": "F1-Oscar Piastri-2026-卡塔尔大奖赛-排位赛",
+          "summary": "Race-week or performance-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
+          "url": "https://autoaction.com.au/2026/11/29/mclarens-second-row-lockout-the-best-we-could-have-done/screenshot-38/",
+          "published_at": "2026-11-28T23:09:48Z",
+          "image_url": "https://autoaction.com.au/2026/11/29/mclarens-second-row-lockout-the-best-we-could-have-done/screenshot-38",
+          "video_url": null,
+          "video_poster_url": "https://autoaction.com.au/2026/11/29/mclarens-second-row-lockout-the-best-we-could-have-done/screenshot-38",
+          "heat_contribution": 0.2,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-b989096c6501d80c",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "F1 Oversteer",
+          "title": "Lando Norris and Oscar Piastri are paying for McLaren’s Qatar upgrade decision, says Bernie Collins",
+          "title_zh": "Bernie Collins表示，Lando Norris和Oscar Piastri正在为McLaren在卡塔尔的升级决定付出代价",
+          "summary": "Quote or interview-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+          "url": "https://www.f1oversteer.com/news/lando-norris-and-oscar-piastri-are-paying-for-mclarens-qatar-upgrade-decision-says-bernie-collins/",
+          "published_at": "2026-11-28T17:00:00Z",
+          "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/11/GettyImages-2307119897-2048x1365.jpg",
+          "video_url": null,
+          "video_poster_url": "https://cdn1.f1oversteer.com/uploads/37/2026/11/GettyImages-2307119897-2048x1365.jpg",
+          "heat_contribution": 0.2,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-de3034e3eeaf038e",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Auto Action",
+          "title": "F1-Oscar Piastri-2026-Qatar Grand Prix-FP2",
+          "title_zh": "F1-Oscar Piastri-2026-卡塔尔大奖赛-二练",
+          "summary": "Race-week or performance-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
+          "url": "https://autoaction.com.au/2026/11/28/mclaren-holds-back-floor-upgrade-as-piastri-assesses-qatar-pace/screenshot-37/",
+          "published_at": "2026-11-28T00:29:13Z",
+          "image_url": "https://autoaction.com.au/2026/11/28/mclaren-holds-back-floor-upgrade-as-piastri-assesses-qatar-pace/screenshot-37",
+          "video_url": null,
+          "video_poster_url": "https://autoaction.com.au/2026/11/28/mclaren-holds-back-floor-upgrade-as-piastri-assesses-qatar-pace/screenshot-37",
+          "heat_contribution": 0.0,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-1d3b3dd49888d93d",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Auto Action",
+          "title": "F1-Oscar Piastri-2026-Qatar Grand Prix-Previews",
+          "title_zh": "F1-Oscar Piastri-2026-卡塔尔大奖赛-前瞻",
+          "summary": "Race-week or performance-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
+          "url": "https://autoaction.com.au/2026/11/27/piastri-reflects-on-challenging-season-as-mclaren-eyes-strong-finish/image-1-41",
+          "published_at": "2026-11-27T00:26:56Z",
+          "image_url": "https://autoaction.com.au/2026/11/27/piastri-reflects-on-challenging-season-as-mclaren-eyes-strong-finish/image-1-41",
+          "video_url": null,
+          "video_poster_url": "https://autoaction.com.au/2026/11/27/piastri-reflects-on-challenging-season-as-mclaren-eyes-strong-finish/image-1-41",
+          "heat_contribution": 0.0,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-8838d11569a61e34",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Speedcafe.com",
+          "title": "Piastri looks to continue impressive Qatar form",
+          "title_zh": "Piastri期待延续在卡塔尔的出色状态",
+          "summary": "Oscar Piastri-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+          "url": "https://speedcafe.com/f1-news-2026-qatar-grand-prix-oscar-piastri-thoughts-hopes-strong-form-las-vegas-podium-result-comments/",
+          "published_at": "2026-11-26T19:54:11Z",
+          "image_url": "https://speedcafe.com/wp-content/uploads/2026/11/XPB_1456567_HiRes.jpg",
+          "video_url": null,
+          "video_poster_url": "https://speedcafe.com/wp-content/uploads/2026/11/XPB_1456567_HiRes.jpg",
+          "heat_contribution": 0.0,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-c5f39a9908acb05c",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Foro3D",
+          "title": "Piastri rejects McLaren warnings and defends his management in Las Vegas",
+          "title_zh": "Piastri 拒绝 McLaren 的警告，并在拉斯维加斯为自己的管理方式辩护",
+          "summary": "Quote or interview-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+          "url": "https://foro3d.com/en/2026/noviembre/piastri-rechaza-advertencias-de-mclaren-y-defiende-su-gestion-en-las-v.html",
+          "published_at": "2026-11-26T11:34:10Z",
+          "image_url": "https://foro3d.com/2026/noviembre/imagenes/piastri-rechaza-advertencias-de-mclaren-y-defiende-su-gestion-en-las-v.webp",
+          "video_url": null,
+          "video_poster_url": "https://foro3d.com/2026/noviembre/imagenes/piastri-rechaza-advertencias-de-mclaren-y-defiende-su-gestion-en-las-v.webp",
+          "heat_contribution": 0.0,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-74b99bb64006731a",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "GPblog",
+          "title": "Piastri admits he still isn't fully comfortable in his McLaren",
+          "title_zh": "Piastri 承认他在自己的 McLaren 中仍不完全自在",
+          "summary": "Quote or interview-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+          "url": "https://www.gpblog.com/en/news/piastri-rules-out-progress-in-key-area-despite-las-vegas-podium",
+          "published_at": "2026-11-25T09:00:00Z",
+          "image_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-07%2Fpiastri-gb-6a4e391d93b7c.jpg",
+          "video_url": null,
+          "video_poster_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-07%2Fpiastri-gb-6a4e391d93b7c.jpg",
+          "heat_contribution": 0.0,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 41,
+      "fan_heat": 0,
+      "heat": 41,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 10,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 9
+    },
+    {
+      "event_id": "evt-2026-11-30-530c55aeeeea-6979020f",
       "rule_id": null,
       "hot_word_zh": "卡塔尔大奖赛车手评分：Russell运气不佳，Piastri触及McLaren上限，Aud…",
       "hot_word_en": "Qatar GP driver ratings: Russell misfortune, Piastri hits McLaren ceiling, Audi aggression pays off",
@@ -1433,6 +1660,23 @@
           "video_url": null,
           "video_poster_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F30043125%2Fqatar-gp-driver-ratings.jpg",
           "heat_contribution": 0.75,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-7a5b525c87658a73",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Yahoo Sports",
+          "title": "F1 Qatar Grand Prix: Antonelli, Piastri, Hamilton, and Other Drivers React",
+          "title_zh": "F1 卡塔尔大奖赛：Antonelli、Piastri、Hamilton 及其他车手反应",
+          "summary": "Race-week or performance-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
+          "url": "https://sports.yahoo.com/f1/articles/f1-qatar-grand-prix-antonelli-031511298.html",
+          "published_at": "2026-11-30T03:15:11Z",
+          "image_url": "https://s.yimg.com/lo/mysterio/api/3334879e8d7808bc9f1ac4aa986af2a075eb570fd93f30a202ec34a938742672/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_formula_1_814%2Fe49a45402f1147b27302618d9fd65d59.jpg",
+          "video_url": null,
+          "video_poster_url": "https://s.yimg.com/lo/mysterio/api/3334879e8d7808bc9f1ac4aa986af2a075eb570fd93f30a202ec34a938742672/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_formula_1_814%2Fe49a45402f1147b27302618d9fd65d59.jpg",
+          "heat_contribution": 0.45,
           "metrics": {}
         },
         {
@@ -1466,23 +1710,6 @@
           "image_url": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar/2307406555.webp",
           "video_url": null,
           "video_poster_url": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar/2307406555.webp",
-          "heat_contribution": 0.45,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-ee202b24e6cbc8ad",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Auto Action",
-          "title": "F1-Oscar Piastri-2026-Qatar Grand Prix",
-          "title_zh": "F1-Oscar Piastri-2026-卡塔尔大奖赛",
-          "summary": "Race-week or performance-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
-          "url": "https://autoaction.com.au/2026/11/30/piastri-sets-up-winner-takes-third-abu-dhabi-showdown/image-2-41/",
-          "published_at": "2026-11-29T19:31:21Z",
-          "image_url": "https://autoaction.com.au/2026/11/30/piastri-sets-up-winner-takes-third-abu-dhabi-showdown/image-2-41",
-          "video_url": null,
-          "video_poster_url": "https://autoaction.com.au/2026/11/30/piastri-sets-up-winner-takes-third-abu-dhabi-showdown/image-2-41",
           "heat_contribution": 0.45,
           "metrics": {}
         },
@@ -1538,23 +1765,6 @@
           "metrics": {}
         },
         {
-          "item_id": "piasnews-6c94f85828787218",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Auto Action",
-          "title": "F1-Oscar Piastri-2026-Qatar Grand Prix-Qualifying",
-          "title_zh": "F1-Oscar Piastri-2026-卡塔尔大奖赛-排位赛",
-          "summary": "Race-week or performance-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
-          "url": "https://autoaction.com.au/2026/11/29/mclarens-second-row-lockout-the-best-we-could-have-done/screenshot-38/",
-          "published_at": "2026-11-28T23:09:48Z",
-          "image_url": "https://autoaction.com.au/2026/11/29/mclarens-second-row-lockout-the-best-we-could-have-done/screenshot-38",
-          "video_url": null,
-          "video_poster_url": "https://autoaction.com.au/2026/11/29/mclarens-second-row-lockout-the-best-we-could-have-done/screenshot-38",
-          "heat_contribution": 0.2,
-          "metrics": {}
-        },
-        {
           "item_id": "piasnews-e9bfa3f4eb5f7873",
           "dataset": "items",
           "source_type": "media",
@@ -1589,40 +1799,6 @@
           "metrics": {}
         },
         {
-          "item_id": "piasnews-de3034e3eeaf038e",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Auto Action",
-          "title": "F1-Oscar Piastri-2026-Qatar Grand Prix-FP2",
-          "title_zh": "F1-Oscar Piastri-2026-卡塔尔大奖赛-二练",
-          "summary": "Race-week or performance-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
-          "url": "https://autoaction.com.au/2026/11/28/mclaren-holds-back-floor-upgrade-as-piastri-assesses-qatar-pace/screenshot-37/",
-          "published_at": "2026-11-28T00:29:13Z",
-          "image_url": "https://autoaction.com.au/2026/11/28/mclaren-holds-back-floor-upgrade-as-piastri-assesses-qatar-pace/screenshot-37",
-          "video_url": null,
-          "video_poster_url": "https://autoaction.com.au/2026/11/28/mclaren-holds-back-floor-upgrade-as-piastri-assesses-qatar-pace/screenshot-37",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-1d3b3dd49888d93d",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Auto Action",
-          "title": "F1-Oscar Piastri-2026-Qatar Grand Prix-Previews",
-          "title_zh": "F1-Oscar Piastri-2026-卡塔尔大奖赛-前瞻",
-          "summary": "Race-week or performance-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
-          "url": "https://autoaction.com.au/2026/11/27/piastri-reflects-on-challenging-season-as-mclaren-eyes-strong-finish/image-1-41",
-          "published_at": "2026-11-27T00:26:56Z",
-          "image_url": "https://autoaction.com.au/2026/11/27/piastri-reflects-on-challenging-season-as-mclaren-eyes-strong-finish/image-1-41",
-          "video_url": null,
-          "video_poster_url": "https://autoaction.com.au/2026/11/27/piastri-reflects-on-challenging-season-as-mclaren-eyes-strong-finish/image-1-41",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        },
-        {
           "item_id": "piasnews-60ee531efb0227af",
           "dataset": "items",
           "source_type": "media",
@@ -1641,9 +1817,9 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 38,
+      "media_heat": 37,
       "fan_heat": 0,
-      "heat": 38,
+      "heat": 37,
       "source_labels": [
         "媒"
       ],
@@ -1657,51 +1833,51 @@
       "rank": 10
     }
   ],
-  "review_needed_count": 7,
+  "review_needed_count": 8,
   "review_needed_events": [
     {
-      "event_id": "evt-2026-11-29-636a3d888490",
+      "event_id": "evt-2026-11-29-afb466e7e9cb-afb466e7",
       "rule_id": null,
-      "hot_word_zh": "问：“赛车有多快？” oscar：“……没那么快 😁” 救命 😭😭😭😭😭",
-      "hot_word_en": "Q: \"how fast was the car?\" oscar: \".......it wasn't that fast 😁\" HELP 😭😭😭😭😭",
-      "first_seen_at": "2026-11-29T19:24:55Z",
-      "last_seen_at": "2026-11-29T19:24:55Z",
-      "anchor_item_id": "piasnews-social-0a495afeb3db48cf",
+      "hot_word_zh": "他们三个震惊于新闻发布会这么快就结束了，kimi 和 oscar 在庆祝 😭😭😭",
+      "hot_word_en": "the three of them shocked that the press conference was ending so soon and kimi and oscar celebrating 😭😭😭",
+      "first_seen_at": "2026-11-29T19:22:36Z",
+      "last_seen_at": "2026-11-29T19:22:36Z",
+      "anchor_item_id": "piasnews-social-99dcb202f2ea7e55",
       "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2127121489472225280/vid/avc1/426x270/XzB5SGjHJqVKqp7J.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2127121489472225280/img/hwH5EKsThsUVUFYC.jpg",
+      "video_url": "https://video.twimg.com/amplify_video/2127120888705204225/vid/avc1/450x270/lRl0TwNN4F0OrQQD.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2127120888705204225/img/nLQf7iDOzFbA2H8i.jpg",
       "review_needed": true,
       "review_needed_reason": "fan_account_public_cap",
       "items": [
         {
-          "item_id": "piasnews-social-0a495afeb3db48cf",
+          "item_id": "piasnews-social-99dcb202f2ea7e55",
           "dataset": "social",
           "source_type": "fan",
           "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: Q: \"how fast was the car?\" oscar: \".......it wasn't that fast 😁\" HELP 😭😭😭😭😭",
-          "title_zh": "X 发帖 @laurogeitabat：问：“赛车有多快？” oscar：“……没那么快 😁” 救命 😭😭😭😭😭",
-          "summary": "Q: \"how fast was the car?\" oscar: \".......it wasn't that fast 😁\" HELP 😭😭😭😭😭 https://t.co/1oDbYm0Oqa",
-          "summary_zh": "问：“赛车有多快？” oscar：“……没那么快 😁” 救命 😭😭😭😭😭",
-          "url": "https://x.com/laurogeitabat/status/2127121647542972663",
-          "published_at": "2026-11-29T19:24:55Z",
+          "title": "X post from @laurogeitabat: the three of them shocked that the press conference was ending so soon and kimi and oscar celeb…",
+          "title_zh": "X 发帖 @laurogeitabat：他们三个震惊于新闻发布会这么快就结束了，kimi 和 oscar 在庆祝 😭😭😭",
+          "summary": "the three of them shocked that the press conference was ending so soon and kimi and oscar celebrating 😭😭😭 https://t.co/1JiD4SKAeL",
+          "summary_zh": "他们三个震惊于新闻发布会这么快就结束了，kimi 和 oscar 在庆祝 😭😭😭",
+          "url": "https://x.com/laurogeitabat/status/2127121063246958608",
+          "published_at": "2026-11-29T19:22:36Z",
           "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2127121489472225280/vid/avc1/426x270/XzB5SGjHJqVKqp7J.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2127121489472225280/img/hwH5EKsThsUVUFYC.jpg",
-          "heat_contribution": 8.3604,
+          "video_url": "https://video.twimg.com/amplify_video/2127120888705204225/vid/avc1/450x270/lRl0TwNN4F0OrQQD.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2127120888705204225/img/nLQf7iDOzFbA2H8i.jpg",
+          "heat_contribution": 8.5008,
           "metrics": {
-            "likes": 7436,
-            "retweets": 789,
-            "replies": 2,
+            "likes": 8315,
+            "retweets": 713,
+            "replies": 4,
             "quotes": 0,
-            "views": 47601,
+            "views": 117569,
             "bookmarks": 0
           }
         }
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 43,
-      "heat": 43,
+      "fan_heat": 44,
+      "heat": 44,
       "source_labels": [
         "粉"
       ],
@@ -1745,21 +1921,21 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2127456167773224960/vid/avc1/320x426/Rkfuvq_ddq43RwO4.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2127456167773224960/img/gE5iYgfQbQ69bN1d.jpg",
-          "heat_contribution": 7.8766,
+          "heat_contribution": 7.9768,
           "metrics": {
-            "likes": 2606,
-            "retweets": 332,
+            "likes": 2845,
+            "retweets": 381,
             "replies": 2,
             "quotes": 0,
-            "views": 23592,
+            "views": 26898,
             "bookmarks": 0
           }
         }
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 41,
-      "heat": 41,
+      "fan_heat": 42,
+      "heat": 42,
       "source_labels": [
         "粉"
       ],
@@ -1861,13 +2037,13 @@
           "image_url": "https://pbs.twimg.com/media/HYUSDAzW8AAK1S_.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HYUSDAzW8AAK1S_.jpg",
-          "heat_contribution": 7.5787,
+          "heat_contribution": 7.5793,
           "metrics": {
-            "likes": 3416,
+            "likes": 3418,
             "retweets": 340,
             "replies": 7,
             "quotes": 0,
-            "views": 22752,
+            "views": 22803,
             "bookmarks": 0
           }
         }
@@ -2059,13 +2235,13 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2127125177112629248/vid/avc1/336x270/6MDmXNyeJYSaeMaJ.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2127125177112629248/img/vsAMhaisnvH_CDuo.jpg",
-          "heat_contribution": 7.2366,
+          "heat_contribution": 7.2398,
           "metrics": {
-            "likes": 2264,
-            "retweets": 325,
+            "likes": 2269,
+            "retweets": 326,
             "replies": 0,
             "quotes": 0,
-            "views": 17138,
+            "views": 17408,
             "bookmarks": 0
           }
         }
@@ -2074,6 +2250,64 @@
       "media_heat": 0,
       "fan_heat": 38,
       "heat": 38,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-11-30-381c4a3cafde",
+      "rule_id": null,
+      "hot_word_zh": "问：“你是如何走出错失世界冠军的失望的？” Oscar：“我经历了非常艰难的日子，因为我倾…",
+      "hot_word_en": "Q: \"how did you get over the disappointment of losing the wdc?",
+      "first_seen_at": "2026-11-30T00:22:30Z",
+      "last_seen_at": "2026-11-30T00:22:30Z",
+      "anchor_item_id": "piasnews-social-13b40b26b08dbf88",
+      "image_url": "https://pbs.twimg.com/media/HYVR-AXXUAAl4Jg.jpg",
+      "video_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HYVR-AXXUAAl4Jg.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-13b40b26b08dbf88",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: Q: \"how did you get over the disappointment of losing the wdc?\" OP: \"i went through very diffic…",
+          "title_zh": "X 发帖 @laurogeitabat：问：“你是如何走出错失世界冠军的失望的？” Oscar：“我经历了非常艰难的日子，因为我倾尽全力去实现梦想。我仍有一些遗憾，但如果2026年拥有最好的赛车，那会更痛苦，因为适应并不容易。”",
+          "summary": "Q: \"how did you get over the disappointment of losing the wdc?\" OP: \"i went through very difficult days, because i gave it my all to make my dream come true. i still have a few regrets, but it would've been more painful to have the best car in 2026 bc adapting hasn't been easy.\" https://t.co/CmFK1ugA5z",
+          "summary_zh": "问：“你是如何走出错失世界冠军的失望的？” Oscar：“我经历了非常艰难的日子，因为我倾尽全力去实现梦想。我仍有一些遗憾，但如果2026年拥有最好的赛车，那会更痛苦，因为适应并不容易。”",
+          "url": "https://x.com/laurogeitabat/status/2127196535150584229",
+          "published_at": "2026-11-30T00:22:30Z",
+          "image_url": "https://pbs.twimg.com/media/HYVR-AXXUAAl4Jg.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HYVR-AXXUAAl4Jg.jpg",
+          "heat_contribution": 6.9935,
+          "metrics": {
+            "likes": 1805,
+            "retweets": 149,
+            "replies": 0,
+            "quotes": 0,
+            "views": 31586,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 37,
+      "heat": 37,
       "source_labels": [
         "粉"
       ],

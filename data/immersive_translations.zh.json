@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T03:20:47.871090Z",
+  "generated_at": "2026-12-01T06:22:00.483232Z",
   "translations": {
     "items:piasnews-c737d48bbb43316c:title:d9e3645926bcd7002e87023f": {
       "dataset": "items",
@@ -5377,6 +5377,138 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-01T03:20:46.736204Z"
+    },
+    "items:piasnews-e894c7954a8e9b88:title:14ec49f51047e578339b5967": {
+      "dataset": "items",
+      "item_id": "piasnews-e894c7954a8e9b88",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri reveals level McLaren must hit in Red Bull multi-million dollar showdown",
+      "zh": "Oscar Piastri 揭示 McLaren 在与 Red Bull 的千万美元对决中必须达到的水平",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549183Z"
+    },
+    "items:piasnews-e894c7954a8e9b88:summary:70784e7f6008a4a7ae397845": {
+      "dataset": "items",
+      "item_id": "piasnews-e894c7954a8e9b88",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Rumor or speculative report; treat as unverified unless confirmed by official sources.",
+      "zh": "传闻或推测性报道；除非官方消息源确认，否则视为未经证实。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549192Z"
+    },
+    "items:piasnews-450e25a25bf91c47:title:6f45bea06c2ab4c4b4fb96c5": {
+      "dataset": "items",
+      "item_id": "piasnews-450e25a25bf91c47",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "What's on line in Piastri's last roll of dice... and power move to silence Lando after podium jab",
+      "zh": "Piastri 最后一搏的赌注……以及领奖台嘲讽后让 Lando 闭嘴的强势之举",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549198Z"
+    },
+    "items:piasnews-450e25a25bf91c47:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-450e25a25bf91c47",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549204Z"
+    },
+    "items:piasnews-7a5b525c87658a73:title:3c498d6e137331a3a5732ffc": {
+      "dataset": "items",
+      "item_id": "piasnews-7a5b525c87658a73",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "F1 Qatar Grand Prix: Antonelli, Piastri, Hamilton, and Other Drivers React",
+      "zh": "F1 卡塔尔大奖赛：Antonelli、Piastri、Hamilton 及其他车手反应",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549209Z"
+    },
+    "items:piasnews-7a5b525c87658a73:summary:7f7c735e99427ccf70333fad": {
+      "dataset": "items",
+      "item_id": "piasnews-7a5b525c87658a73",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549213Z"
+    },
+    "items:piasnews-797bedb998bb5998:title:1ee7e55d30f9eea21b32d8fb": {
+      "dataset": "items",
+      "item_id": "piasnews-797bedb998bb5998",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "'Positive' Piastri podiums again, champ dominates",
+      "zh": "“积极的”Piastri 再次登上领奖台，冠军车手统治全场",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549218Z"
+    },
+    "items:piasnews-797bedb998bb5998:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-797bedb998bb5998",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549225Z"
+    },
+    "items:piasnews-caec8c39da2c80b7:title:07b3a7865671e130ce34b196": {
+      "dataset": "items",
+      "item_id": "piasnews-caec8c39da2c80b7",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri admits he’s ‘looking forward’ to season-end as he opens up on split from Mark Webber",
+      "zh": "Oscar Piastri 坦言“期待”赛季结束，并首度谈及与 Mark Webber 分道扬镳",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549230Z"
+    },
+    "items:piasnews-caec8c39da2c80b7:summary:0d864a8260f8519601fd9ae1": {
+      "dataset": "items",
+      "item_id": "piasnews-caec8c39da2c80b7",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Quote or interview-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549233Z"
+    },
+    "social:piasnews-social-7938f2f1e1d30558:summary:c57bf4801382b91cb6b30fa9": {
+      "dataset": "social",
+      "item_id": "piasnews-social-7938f2f1e1d30558",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Keeping that 100% podium record in Qatar alive https://t.co/qEPvMUxhfX",
+      "zh": "在卡塔尔保持100%领奖台纪录",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T06:21:59.549236Z"
     }
   },
   "retention_days": 8
