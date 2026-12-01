@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T06:22:00.483232Z",
+  "generated_at": "2026-12-01T09:22:12.051466Z",
   "translations": {
     "items:piasnews-c737d48bbb43316c:title:d9e3645926bcd7002e87023f": {
       "dataset": "items",
@@ -5509,6 +5509,42 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-01T06:21:59.549236Z"
+    },
+    "social:piasnews-social-32fdf1eeb9110000:summary:1026e6f5248d59a8c9153511": {
+      "dataset": "social",
+      "item_id": "piasnews-social-32fdf1eeb9110000",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "new lego mini f1 car blind boxes are coming on april 2027! https://t.co/dKX1DKFFNu",
+      "zh": "新的乐高迷你F1赛车盲盒将于2027年4月推出！",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T09:22:11.011898Z"
+    },
+    "social:piasnews-social-3d70bd8c67ac45b0:summary:9aef1598273bbfde665efa67": {
+      "dataset": "social",
+      "item_id": "piasnews-social-3d70bd8c67ac45b0",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Q: \"when you're finished with racing, what do you want to have been good at?\" oscar: \"ideally winning races & championships. but just knowing i gave myself the best chance, that's the biggest thing for me. trying to constantly improve and make myself a better driver and person.\" https://t.co/IoXKr3zs9V",
+      "zh": "问：“当你结束赛车生涯时，你希望自己在哪些方面表现出色？”Oscar：“理想情况下是赢得比赛和冠军。但仅仅是知道自己给了自己最好的机会，这对我来说是最重要的。努力不断进步，让自己成为更好的车手和更好的人。”",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T09:22:11.011906Z"
+    },
+    "social:piasnews-social-d176f114966f23e1:summary:8d16d7e9ca055f08091ff790": {
+      "dataset": "social",
+      "item_id": "piasnews-social-d176f114966f23e1",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @deodeokgui: hehe ☺️ https://t.co/aP3rrFXnHk",
+      "zh": "RT @deodeokgui：嘿嘿 ☺️",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T09:22:11.011911Z"
     }
   },
   "retention_days": 8
