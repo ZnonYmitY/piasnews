@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T09:22:12.051466Z",
+  "generated_at": "2026-12-01T12:23:14.968438Z",
   "translations": {
     "items:piasnews-c737d48bbb43316c:title:d9e3645926bcd7002e87023f": {
       "dataset": "items",
@@ -5545,6 +5545,54 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-01T09:22:11.011911Z"
+    },
+    "items:piasnews-a1a9a2596965a8d1:title:bcca6cee4d2dcb7260bbf2c5": {
+      "dataset": "items",
+      "item_id": "piasnews-a1a9a2596965a8d1",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Piastri warns McLaren must beat its best to catch Red Bull",
+      "zh": "Piastri 警告 McLaren 必须发挥最佳水平才能追上 Red Bull",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T12:23:13.904582Z"
+    },
+    "items:piasnews-a1a9a2596965a8d1:summary:70784e7f6008a4a7ae397845": {
+      "dataset": "items",
+      "item_id": "piasnews-a1a9a2596965a8d1",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Rumor or speculative report; treat as unverified unless confirmed by official sources.",
+      "zh": "传闻或推测性报道；除非官方消息源确认，否则视为未经证实。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T12:23:13.904591Z"
+    },
+    "social:piasnews-social-28995878f4ef7921:summary:14a4a4f606e3f0266bb79b86": {
+      "dataset": "social",
+      "item_id": "piasnews-social-28995878f4ef7921",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @TracingInsights: 2026 Season Start Ratings (Lap 1 - lights out to 50kph, sprints + races + restarts) 🥇Lewis Hamilton - 8.68/10 🥈Franco…",
+      "zh": "RT @TracingInsights：2026 赛季起步评分（第 1 圈——从灯灭到 50 公里/小时，冲刺赛 + 正赛 + 重新起步）🥇Lewis Hamilton - 8.68/10 🥈Franco…",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T12:23:13.904597Z"
+    },
+    "social:piasnews-social-17f45665990e2c43:summary:b2c1c1b9d46b4626e18885b6": {
+      "dataset": "social",
+      "item_id": "piasnews-social-17f45665990e2c43",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "complaining about filming christmas content just for him to be joyful as fuck he's such a drama queen 😭😭😭 https://t.co/OMcKa0gh1x",
+      "zh": "抱怨拍圣诞内容，结果他开心得要命，他真是个戏精 😭😭😭",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-01T12:23:13.904601Z"
     }
   },
   "retention_days": 8
