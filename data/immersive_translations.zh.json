@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T06:20:02.068308Z",
+  "generated_at": "2026-12-03T09:21:06.878048Z",
   "translations": {
     "items:piasnews-696f273e9e9b3a6d:title:d2bfd9c4a5cda2333788a0fb": {
       "dataset": "items",
@@ -4705,6 +4705,114 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-03T03:14:35.658955Z"
+    },
+    "items:piasnews-381dbf6cc9435de9:title:088a33fa564305dca6147a07": {
+      "dataset": "items",
+      "item_id": "piasnews-381dbf6cc9435de9",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri eyes Le Mans after F1, but not the Indy 500",
+      "zh": "Oscar Piastri 在 F1 之后瞄准勒芒，但不是印地500",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T09:21:05.958580Z"
+    },
+    "items:piasnews-381dbf6cc9435de9:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-381dbf6cc9435de9",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的团队或赛车性能相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T09:21:05.958589Z"
+    },
+    "social:piasnews-social-77f21c11dec6416f:summary:c9ada9ebe1363acc928c769e": {
+      "dataset": "social",
+      "item_id": "piasnews-social-77f21c11dec6416f",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "he looks so distressed 😭😩 but there's always time for a highfive with fans 🫶🏻 https://t.co/1syrrNU6y6",
+      "zh": "他看起来好难受 😭😩 但总还是有时间和车迷击掌 🫶🏻",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T09:21:05.958594Z"
+    },
+    "social:piasnews-social-f3ba23f8012065dd:summary:f4f23d46d22fe5b817d4b236": {
+      "dataset": "social",
+      "item_id": "piasnews-social-f3ba23f8012065dd",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "oscar's new bit being \"well i just gave you this CRUCIAL piece of information about myself and it took EFFORT and COURAGE to do that so you better be fucking GRATEFUL\" and the information in question is he didn't like steak as a kid and some stats from his spotify wrapped 😭 https://t.co/sWO9EnBj6N",
+      "zh": "oscar 的新段子是“好吧，我刚给了你们关于我自己的这条关键信息，我可是费了劲、鼓了勇气才做到的，所以你们最好他妈的感恩戴德”，而所谓的信息就是他小时候不喜欢吃牛排，还有他 spotify wrapped 里的一些数据 😭",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T09:21:05.958599Z"
+    },
+    "social:piasnews-social-540636ba9672835e:summary:ec6b8af52d1a551a8af79b09": {
+      "dataset": "social",
+      "item_id": "piasnews-social-540636ba9672835e",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "oscar discovering in real time that his spotify wrapped is beginners level 😭😭 lando: \"29000 minutes\" oscar: \"how many?!?\" lando: \"29000!\" admin: \"yours was low!\" oscar: \"is it? is 5000 low?\" https://t.co/JfIokZ6MOh",
+      "zh": "oscar 实时发现自己的 spotify wrapped 是入门水平 😭😭 lando：“29000 分钟” oscar：“多少？！？” lando：“29000！” 管理员：“你的算少的了！” oscar：“是吗？5000 算少吗？”",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T09:21:05.958603Z"
+    },
+    "social:piasnews-social-55a2b9c3234619e3:summary:7317dc58084b8ed4e92a5630": {
+      "dataset": "social",
+      "item_id": "piasnews-social-55a2b9c3234619e3",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "it's the second time this year oscar's wearing a micro BEE bird tshirt 🥹 https://t.co/faYpyxMhqm",
+      "zh": "这是今年第二次 oscar 穿那件 micro BEE bird T 恤了 🥹",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T09:21:05.958607Z"
+    },
+    "social:piasnews-social-19ec860a51aa8533:summary:b1b344c07cf26f9b09e4c662": {
+      "dataset": "social",
+      "item_id": "piasnews-social-19ec860a51aa8533",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "oscar has arrived for the last media day of the year 😁 https://t.co/8Lay03ABPh",
+      "zh": "oscar 已经抵达，参加今年最后一个媒体日 😁",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T09:21:05.958612Z"
+    },
+    "social:piasnews-social-09121e9426aa8df8:summary:3edaf2bb9e180ca491c4cfed": {
+      "dataset": "social",
+      "item_id": "piasnews-social-09121e9426aa8df8",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "\"what is my listening age? i de-aged a little bit! i have the musical taste of a 17 year old. “more youthful, like someone who just shaved off their beard”. that hits home because i can't grow a beard.\" HELP 😭😭😭 https://t.co/4S3u8txLSf",
+      "zh": "“我的收听年龄是多少？我变年轻了一点！我的音乐品味是 17 岁的。‘更年轻，就像刚刮掉胡子的人’。这话说到我心坎里了，因为我长不出胡子。” 救命 😭😭😭",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T09:21:05.958620Z"
+    },
+    "social:piasnews-social-fb5e994b5d830194:summary:da70a635aea31909cb065ec4": {
+      "dataset": "social",
+      "item_id": "piasnews-social-fb5e994b5d830194",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "mcladmin ending the year with a bang and giving us oscar's spotify wrapped !!!! zak brown give them a raise right now https://t.co/tVleGv20ap",
+      "zh": "mcladmin 以一声巨响结束这一年，还给了我们 oscar 的 spotify wrapped！！！！zak brown 现在就给他们加薪",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T09:21:05.958625Z"
     }
   },
   "retention_days": 8

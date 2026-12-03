@@ -1,9 +1,23 @@
 {
-  "generated_at": "2026-12-03T06:17:19.831161Z",
+  "generated_at": "2026-12-03T09:18:15.873501Z",
   "window_days": 7,
-  "total_items": 99,
-  "latest_date": "2026-12-02",
+  "total_items": 100,
+  "latest_date": "2026-12-03",
   "days": [
+    {
+      "date": "2026-12-03",
+      "total_new_items": 1,
+      "official_new_items": 0,
+      "media_new_items": 1,
+      "x_new_items": 0,
+      "rumor_new_items": 0,
+      "sources": {
+        "Formula Live Pulse": 1
+      },
+      "categories": {
+        "team": 1
+      }
+    },
     {
       "date": "2026-12-02",
       "total_new_items": 7,
@@ -220,14 +234,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 42
+      "items": 38
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 29
+      "items": 27
     },
     {
       "query": "\"OP81\" when:3d",
@@ -241,14 +255,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22qualifying%22+when%3A3d",
       "ok": true,
-      "items": 11
+      "items": 9
     },
     {
       "query": "\"Oscar Piastri\" \"race\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 23
+      "items": 17
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
@@ -260,13 +274,13 @@
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 42,
-      "kept": 31,
+      "checked": 38,
+      "kept": 28,
       "results": {
         "outside_window": 3,
-        "publisher_date_missing": 2,
+        "publisher_date_missing": 1,
         "publisher_unavailable": 6,
-        "verified": 31
+        "verified": 28
       }
     },
     {
@@ -275,7 +289,7 @@
       "discovery_days": 3,
       "retention_days": 7,
       "previous_items": 99,
-      "kept": 99
+      "kept": 100
     }
   ]
 }
