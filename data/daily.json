@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T09:18:15.873501Z",
+  "generated_at": "2026-12-03T12:19:51.318924Z",
   "window_days": 7,
-  "total_items": 100,
+  "total_items": 101,
   "latest_date": "2026-12-03",
   "days": [
     {
@@ -20,9 +20,9 @@
     },
     {
       "date": "2026-12-02",
-      "total_new_items": 7,
+      "total_new_items": 8,
       "official_new_items": 0,
-      "media_new_items": 7,
+      "media_new_items": 8,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
@@ -30,31 +30,33 @@
         "Formula Live Pulse": 1,
         "Fox Sports": 1,
         "PlanetF1": 2,
-        "SPEEDWEEK.com": 1
+        "SPEEDWEEK.com": 1,
+        "SheerLuxe": 1
       },
       "categories": {
         "other": 2,
         "race": 1,
-        "team": 4
+        "team": 5
       }
     },
     {
       "date": "2026-12-01",
-      "total_new_items": 9,
+      "total_new_items": 10,
       "official_new_items": 0,
-      "media_new_items": 9,
+      "media_new_items": 10,
       "x_new_items": 0,
       "rumor_new_items": 2,
       "sources": {
         "F1 Oversteer": 4,
         "Formula Live Pulse": 2,
         "Fox Sports": 1,
+        "Nextgen-Auto.com": 1,
         "PlanetF1": 1,
         "RacingNews365": 1
       },
       "categories": {
         "interview": 1,
-        "other": 1,
+        "other": 2,
         "race": 1,
         "rumor": 2,
         "team": 4
@@ -187,13 +189,13 @@
     },
     {
       "date": "2026-11-26",
-      "total_new_items": 8,
+      "total_new_items": 7,
       "official_new_items": 0,
-      "media_new_items": 8,
+      "media_new_items": 7,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
-        "Foro3D": 2,
+        "Foro3D": 1,
         "Grande Prêmio": 1,
         "Paddock News 24": 2,
         "PlanetF1": 1,
@@ -201,7 +203,6 @@
         "Yahoo Sports": 1
       },
       "categories": {
-        "interview": 1,
         "other": 3,
         "team": 4
       }
@@ -234,14 +235,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 38
+      "items": 31
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 27
+      "items": 23
     },
     {
       "query": "\"OP81\" when:3d",
@@ -255,32 +256,32 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22qualifying%22+when%3A3d",
       "ok": true,
-      "items": 9
+      "items": 10
     },
     {
       "query": "\"Oscar Piastri\" \"race\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 17
+      "items": 16
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22interview%22+when%3A3d",
       "ok": true,
-      "items": 7
+      "items": 6
     },
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 38,
-      "kept": 28,
+      "checked": 31,
+      "kept": 17,
       "results": {
         "outside_window": 3,
         "publisher_date_missing": 1,
-        "publisher_unavailable": 6,
-        "verified": 28
+        "publisher_unavailable": 10,
+        "verified": 17
       }
     },
     {
@@ -288,8 +289,8 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 99,
-      "kept": 100
+      "previous_items": 100,
+      "kept": 101
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T09:21:06.878048Z",
+  "generated_at": "2026-12-03T12:22:16.626556Z",
   "translations": {
     "items:piasnews-696f273e9e9b3a6d:title:d2bfd9c4a5cda2333788a0fb": {
       "dataset": "items",
@@ -4813,6 +4813,90 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-03T09:21:05.958625Z"
+    },
+    "items:piasnews-37ef71b9488c5dbd:title:b7ff6fee9feab4b0d9157ee3": {
+      "dataset": "items",
+      "item_id": "piasnews-37ef71b9488c5dbd",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri Takes Us Inside McLaren HQ | F1 Simulator Challenge",
+      "zh": "Oscar Piastri 带我们走进 McLaren 总部 | F1 模拟器挑战",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T12:22:16.017261Z"
+    },
+    "items:piasnews-37ef71b9488c5dbd:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-37ef71b9488c5dbd",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的团队或赛车性能相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T12:22:16.017268Z"
+    },
+    "items:piasnews-6b6681d3dde4d42f:title:0ca0f3332a43faa343642975": {
+      "dataset": "items",
+      "item_id": "piasnews-6b6681d3dde4d42f",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Stella sees Piastri revival after ’difficult days’",
+      "zh": "Stella 认为 Piastri 在“艰难的日子”后迎来复苏",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T12:22:16.017272Z"
+    },
+    "items:piasnews-6b6681d3dde4d42f:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-6b6681d3dde4d42f",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T12:22:16.017275Z"
+    },
+    "social:piasnews-social-5023717e0badc0cc:summary:8e140bbd210b22f46e4fbbb9": {
+      "dataset": "social",
+      "item_id": "piasnews-social-5023717e0badc0cc",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @Formula2: When @OscarPiastri made history 😮‍💨 With a P3 finish in the first Sprint Race, the Australian became the 2021 F2 champion 🥳…",
+      "zh": "RT @Formula2：当 @OscarPiastri 创造历史时 😮‍💨 在首场冲刺赛中以 P3 完赛，这位澳大利亚车手成为 2021 年 F2 冠军 🥳…",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T12:22:16.017278Z"
+    },
+    "social:piasnews-social-4cfedde0dd59240f:summary:c2c1291506a186aa39d318d1": {
+      "dataset": "social",
+      "item_id": "piasnews-social-4cfedde0dd59240f",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @McLarenF1: It’s ok, we’re also teary about our last media day (defs not the dust 👀) #McLarenF1 | #AbuDhabiGP 🇦🇪 https://t.co/0zmR4G4HGV",
+      "zh": "RT @McLarenF1：没关系，我们对我们最后一次媒体日也泪目了（绝对不是灰尘 👀）#McLarenF1 | #AbuDhabiGP 🇦🇪",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T12:22:16.017281Z"
+    },
+    "social:piasnews-social-7e5b8d4d49786ed6:summary:7434a6dff3f99123d029572f": {
+      "dataset": "social",
+      "item_id": "piasnews-social-7e5b8d4d49786ed6",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @McLarenF1: Last media day of the year 🥲 #McLarenF1 | #AbuDhabiGP 🇦🇪 https://t.co/7yDAwMYeP2",
+      "zh": "RT @McLarenF1：今年最后一次媒体日 🥲 #McLarenF1 | #AbuDhabiGP 🇦🇪",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-03T12:22:16.017286Z"
     }
   },
   "retention_days": 8
