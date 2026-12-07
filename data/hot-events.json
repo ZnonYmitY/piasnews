@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T03:53:51.700492Z",
+  "generated_at": "2026-12-07T06:33:56.699700Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
@@ -686,7 +686,7 @@
           "image_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06192719%2Foscar-piastri-mclaren-abu-dhabi-2026-planetf1.jpg",
           "video_url": null,
           "video_poster_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06192719%2Foscar-piastri-mclaren-abu-dhabi-2026-planetf1.jpg",
-          "heat_contribution": 1.0,
+          "heat_contribution": 0.75,
           "metrics": {}
         },
         {
@@ -703,7 +703,7 @@
           "image_url": "https://media.nationthailand.com/uploads/images/md/2026/12/unq0eKGm5XqEJEmAwIPN.webp",
           "video_url": null,
           "video_poster_url": "https://media.nationthailand.com/uploads/images/md/2026/12/unq0eKGm5XqEJEmAwIPN.webp",
-          "heat_contribution": 1.0,
+          "heat_contribution": 0.75,
           "metrics": {}
         },
         {
@@ -1201,9 +1201,9 @@
         }
       ],
       "official_heat": 12,
-      "media_heat": 98,
+      "media_heat": 95,
       "fan_heat": 0,
-      "heat": 100,
+      "heat": 98,
       "source_labels": [
         "官",
         "媒"
@@ -1298,6 +1298,61 @@
       "rank": 3
     },
     {
+      "event_id": "evt-2026-12-06-386cde9da433",
+      "rule_id": null,
+      "hot_word_zh": "LAP LEADERS QQ Kimi 1-15 乔治 16-18 Oscar 19-34…",
+      "hot_word_en": "LAP LEADERS 👀 Kimi 1-15 George 16-18 Oscar 19-34 Lewis 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1 #AbuDhabiGP",
+      "first_seen_at": "2026-12-06T20:06:00Z",
+      "last_seen_at": "2026-12-06T20:06:00Z",
+      "anchor_item_id": "piasnews-social-25b1fcda64be4d25",
+      "image_url": "https://pbs.twimg.com/media/HY4U3IkWwAAFk5u.jpg",
+      "video_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HY4U3IkWwAAFk5u.jpg",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-social-25b1fcda64be4d25",
+          "dataset": "social",
+          "source_type": "official",
+          "source": "@F1",
+          "title": "X post from @F1: LAP LEADERS 👀 Kimi 1-15 George 16-18 Oscar 19-34 Lewis 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1…",
+          "title_zh": "X 发帖 @F1：LAP LEADERS QQ Kimi 1-15 乔治 16-18 Oscar 19-34 刘易斯 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1 #阿布达比GP",
+          "summary": "LAP LEADERS 👀 Kimi 1-15 George 16-18 Oscar 19-34 Lewis 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1 #AbuDhabiGP https://t.co/vpYI5bzQPR",
+          "summary_zh": "LAP LEADERS QQ Kimi 1-15 乔治 16-18 Oscar 19-34 刘易斯 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1 #阿布达比GP",
+          "url": "https://x.com/F1/status/2129668700596793829",
+          "published_at": "2026-12-06T20:06:00Z",
+          "image_url": "https://pbs.twimg.com/media/HY4U3IkWwAAFk5u.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HY4U3IkWwAAFk5u.jpg",
+          "heat_contribution": 9.2763,
+          "metrics": {
+            "likes": 8844,
+            "retweets": 638,
+            "replies": 46,
+            "quotes": 0,
+            "views": 398337,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 60,
+      "media_heat": 0,
+      "fan_heat": 0,
+      "heat": 60,
+      "source_labels": [
+        "官"
+      ],
+      "source_counts": {
+        "official": 1,
+        "media": 0,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 4
+    },
+    {
       "event_id": "evt-2026-11-30-86cc45f83096",
       "rule_id": null,
       "hot_word_zh": "Max Verstappen超越Oscar Piastri赢得阿布扎比大奖赛赛季收官战：1…",
@@ -1342,7 +1397,7 @@
           "image_url": "https://static.ffx.io/images/$zoom_0.3639%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_586%2C$y_66/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/614a25929789f4eb5163875fcfce5a20c8650f66c4d8c6ae5b7eb4ff907f61e2",
           "video_url": null,
           "video_poster_url": "https://static.ffx.io/images/$zoom_0.3639%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_586%2C$y_66/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/614a25929789f4eb5163875fcfce5a20c8650f66c4d8c6ae5b7eb4ff907f61e2",
-          "heat_contribution": 1.0,
+          "heat_contribution": 0.75,
           "metrics": {}
         },
         {
@@ -1653,9 +1708,9 @@
         }
       ],
       "official_heat": 12,
-      "media_heat": 57,
+      "media_heat": 55,
       "fan_heat": 0,
-      "heat": 60,
+      "heat": 58,
       "source_labels": [
         "官",
         "媒"
@@ -1663,61 +1718,6 @@
       "source_counts": {
         "official": 1,
         "media": 14,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 4
-    },
-    {
-      "event_id": "evt-2026-12-06-386cde9da433-386cde9d",
-      "rule_id": null,
-      "hot_word_zh": "LAP LEADERS QQ Kimi 1-15 乔治 16-18 Oscar 19-34…",
-      "hot_word_en": "LAP LEADERS 👀 Kimi 1-15 George 16-18 Oscar 19-34 Lewis 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1 #AbuDhabiGP",
-      "first_seen_at": "2026-12-06T20:06:00Z",
-      "last_seen_at": "2026-12-06T20:06:00Z",
-      "anchor_item_id": "piasnews-social-25b1fcda64be4d25",
-      "image_url": "https://pbs.twimg.com/media/HY4U3IkWwAAFk5u.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HY4U3IkWwAAFk5u.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-social-25b1fcda64be4d25",
-          "dataset": "social",
-          "source_type": "official",
-          "source": "@F1",
-          "title": "X post from @F1: LAP LEADERS 👀 Kimi 1-15 George 16-18 Oscar 19-34 Lewis 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1…",
-          "title_zh": "X 发帖 @F1：LAP LEADERS QQ Kimi 1-15 乔治 16-18 Oscar 19-34 刘易斯 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1 #阿布达比GP",
-          "summary": "LAP LEADERS 👀 Kimi 1-15 George 16-18 Oscar 19-34 Lewis 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1 #AbuDhabiGP https://t.co/vpYI5bzQPR",
-          "summary_zh": "LAP LEADERS QQ Kimi 1-15 乔治 16-18 Oscar 19-34 刘易斯 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1 #阿布达比GP",
-          "url": "https://x.com/F1/status/2129668700596793829",
-          "published_at": "2026-12-06T20:06:00Z",
-          "image_url": "https://pbs.twimg.com/media/HY4U3IkWwAAFk5u.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HY4U3IkWwAAFk5u.jpg",
-          "heat_contribution": 9.2763,
-          "metrics": {
-            "likes": 8844,
-            "retweets": 638,
-            "replies": 46,
-            "quotes": 0,
-            "views": 398337,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 60,
-      "media_heat": 0,
-      "fan_heat": 0,
-      "heat": 60,
-      "source_labels": [
-        "官"
-      ],
-      "source_counts": {
-        "official": 1,
-        "media": 0,
         "fan": 0
       },
       "pinned_rank": null,
@@ -1752,7 +1752,7 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2129674307613650944/vid/avc1/320x320/6-XcZ2Hzuy65PMYi.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2129674307613650944/img/_IJBsSWK4MR75tBg.jpg",
-          "heat_contribution": 8.9041,
+          "heat_contribution": 8.6165,
           "metrics": {
             "likes": 4333,
             "retweets": 349,
@@ -1763,10 +1763,10 @@
           }
         }
       ],
-      "official_heat": 58,
+      "official_heat": 56,
       "media_heat": 0,
       "fan_heat": 0,
-      "heat": 58,
+      "heat": 56,
       "source_labels": [
         "官"
       ],
@@ -1859,6 +1859,116 @@
       "rank": 7
     },
     {
+      "event_id": "evt-2026-12-06-01fa0525d8e3",
+      "rule_id": null,
+      "hot_word_zh": "Wendy感谢Oscar对记者的好意:\"这就是我作为一个人的样子.",
+      "hot_word_en": "wendy thanked oscar for being kind to journalists 🥹🫶🏻 oscar: \"it's just how i am as a person.",
+      "first_seen_at": "2026-12-06T18:35:58Z",
+      "last_seen_at": "2026-12-06T18:35:58Z",
+      "anchor_item_id": "piasnews-social-e0b5da066c3bf16c",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2129646017515507712/vid/avc1/320x390/w-u_c8Iy0g-_clbH.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2129646017515507712/img/ja8zGHDQWFepO3jt.jpg",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-social-e0b5da066c3bf16c",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: wendy thanked oscar for being kind to journalists 🥹🫶🏻 oscar: \"it's just how i am as a person. t…",
+          "title_zh": "X 发帖 @laurogeitabat：Wendy感谢Oscar对记者的好意:\"这就是我作为一个人的样子. 这个赛季一直很艰难,我在许多点上都感到沮丧,但没有理由成为别人的坏人. 这对我来说是永远不会改变的。\" 🎥:WendyW.",
+          "summary": "wendy thanked oscar for being kind to journalists 🥹🫶🏻 oscar: \"it's just how i am as a person. this season's been tough and i've been frustrated at a lot of points, but there's no reason to be a bad person to other people. that's never going to change for me.\" 🎥: WendyW https://t.co/v8XP24oCYz",
+          "summary_zh": "Wendy感谢Oscar对记者的好意:\"这就是我作为一个人的样子. 这个赛季一直很艰难,我在许多点上都感到沮丧,但没有理由成为别人的坏人. 这对我来说是永远不会改变的。\" 🎥:WendyW.",
+          "url": "https://x.com/laurogeitabat/status/2129646045097508897",
+          "published_at": "2026-12-06T18:35:58Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2129646017515507712/vid/avc1/320x390/w-u_c8Iy0g-_clbH.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2129646017515507712/img/ja8zGHDQWFepO3jt.jpg",
+          "heat_contribution": 8.9951,
+          "metrics": {
+            "likes": 7558,
+            "retweets": 1037,
+            "replies": 18,
+            "quotes": 0,
+            "views": 106443,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 47,
+      "heat": 47,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 8
+    },
+    {
+      "event_id": "evt-2026-12-06-18b600aca31b",
+      "rule_id": null,
+      "hot_word_zh": "他的笑容越来越大,",
+      "hot_word_en": "the way his smile gets bigger with each one 🥹 so, so, so deserved !!!!",
+      "first_seen_at": "2026-12-06T18:44:36Z",
+      "last_seen_at": "2026-12-06T18:44:36Z",
+      "anchor_item_id": "piasnews-social-03f8f95cee58a0fe",
+      "image_url": "https://pbs.twimg.com/media/HY4Hv9ZXwAAuZJp.jpg",
+      "video_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HY4Hv9ZXwAAuZJp.jpg",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-social-03f8f95cee58a0fe",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: the way his smile gets bigger with each one 🥹 so, so, so deserved !!!!",
+          "title_zh": "X 发帖 @laurogeitabat：他的笑容越来越大,",
+          "summary": "the way his smile gets bigger with each one 🥹 so, so, so deserved !!!! https://t.co/sfz4M63P4x",
+          "summary_zh": "他的笑容越来越大,",
+          "url": "https://x.com/laurogeitabat/status/2129648217033966018",
+          "published_at": "2026-12-06T18:44:36Z",
+          "image_url": "https://pbs.twimg.com/media/HY4Hv9ZXwAAuZJp.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HY4Hv9ZXwAAuZJp.jpg",
+          "heat_contribution": 9.0286,
+          "metrics": {
+            "likes": 8270,
+            "retweets": 1192,
+            "replies": 6,
+            "quotes": 0,
+            "views": 44384,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 47,
+      "heat": 47,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 9
+    },
+    {
       "event_id": "evt-2026-12-06-22ca267c1b52",
       "rule_id": null,
       "hot_word_zh": "Piastri认为更早进站本可助他在阿布扎比击败Verstappen",
@@ -1920,7 +2030,7 @@
           "image_url": "https://grandepremio.com/wp-content/uploads/2026/12/f1-2026-emirados-arabes-unidos-abu-dhabi-corrida-mclaren-oscar-piastri-04-1200x630.jpg",
           "video_url": null,
           "video_poster_url": "https://grandepremio.com/wp-content/uploads/2026/12/f1-2026-emirados-arabes-unidos-abu-dhabi-corrida-mclaren-oscar-piastri-04-1200x630.jpg",
-          "heat_contribution": 1.0,
+          "heat_contribution": 0.75,
           "metrics": {}
         },
         {
@@ -2027,9 +2137,9 @@
         }
       ],
       "official_heat": 26,
-      "media_heat": 42,
+      "media_heat": 40,
       "fan_heat": 0,
-      "heat": 48,
+      "heat": 46,
       "source_labels": [
         "官",
         "媒"
@@ -2038,116 +2148,6 @@
         "official": 2,
         "media": 7,
         "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 8
-    },
-    {
-      "event_id": "evt-2026-12-06-01fa0525d8e3",
-      "rule_id": null,
-      "hot_word_zh": "Wendy感谢Oscar对记者的好意:\"这就是我作为一个人的样子.",
-      "hot_word_en": "wendy thanked oscar for being kind to journalists 🥹🫶🏻 oscar: \"it's just how i am as a person.",
-      "first_seen_at": "2026-12-06T18:35:58Z",
-      "last_seen_at": "2026-12-06T18:35:58Z",
-      "anchor_item_id": "piasnews-social-e0b5da066c3bf16c",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2129646017515507712/vid/avc1/320x390/w-u_c8Iy0g-_clbH.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2129646017515507712/img/ja8zGHDQWFepO3jt.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-social-e0b5da066c3bf16c",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: wendy thanked oscar for being kind to journalists 🥹🫶🏻 oscar: \"it's just how i am as a person. t…",
-          "title_zh": "X 发帖 @laurogeitabat：Wendy感谢Oscar对记者的好意:\"这就是我作为一个人的样子. 这个赛季一直很艰难,我在许多点上都感到沮丧,但没有理由成为别人的坏人. 这对我来说是永远不会改变的。\" 🎥:WendyW.",
-          "summary": "wendy thanked oscar for being kind to journalists 🥹🫶🏻 oscar: \"it's just how i am as a person. this season's been tough and i've been frustrated at a lot of points, but there's no reason to be a bad person to other people. that's never going to change for me.\" 🎥: WendyW https://t.co/v8XP24oCYz",
-          "summary_zh": "Wendy感谢Oscar对记者的好意:\"这就是我作为一个人的样子. 这个赛季一直很艰难,我在许多点上都感到沮丧,但没有理由成为别人的坏人. 这对我来说是永远不会改变的。\" 🎥:WendyW.",
-          "url": "https://x.com/laurogeitabat/status/2129646045097508897",
-          "published_at": "2026-12-06T18:35:58Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2129646017515507712/vid/avc1/320x390/w-u_c8Iy0g-_clbH.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2129646017515507712/img/ja8zGHDQWFepO3jt.jpg",
-          "heat_contribution": 8.9951,
-          "metrics": {
-            "likes": 7558,
-            "retweets": 1037,
-            "replies": 18,
-            "quotes": 0,
-            "views": 106443,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 47,
-      "heat": 47,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 9
-    },
-    {
-      "event_id": "evt-2026-12-06-18b600aca31b",
-      "rule_id": null,
-      "hot_word_zh": "他的笑容越来越大,",
-      "hot_word_en": "the way his smile gets bigger with each one 🥹 so, so, so deserved !!!!",
-      "first_seen_at": "2026-12-06T18:44:36Z",
-      "last_seen_at": "2026-12-06T18:44:36Z",
-      "anchor_item_id": "piasnews-social-03f8f95cee58a0fe",
-      "image_url": "https://pbs.twimg.com/media/HY4Hv9ZXwAAuZJp.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HY4Hv9ZXwAAuZJp.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-social-03f8f95cee58a0fe",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: the way his smile gets bigger with each one 🥹 so, so, so deserved !!!!",
-          "title_zh": "X 发帖 @laurogeitabat：他的笑容越来越大,",
-          "summary": "the way his smile gets bigger with each one 🥹 so, so, so deserved !!!! https://t.co/sfz4M63P4x",
-          "summary_zh": "他的笑容越来越大,",
-          "url": "https://x.com/laurogeitabat/status/2129648217033966018",
-          "published_at": "2026-12-06T18:44:36Z",
-          "image_url": "https://pbs.twimg.com/media/HY4Hv9ZXwAAuZJp.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HY4Hv9ZXwAAuZJp.jpg",
-          "heat_contribution": 9.0286,
-          "metrics": {
-            "likes": 8270,
-            "retweets": 1192,
-            "replies": 6,
-            "quotes": 0,
-            "views": 44384,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 47,
-      "heat": 47,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
       },
       "pinned_rank": null,
       "hidden": false,
