@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:54:49.455961Z",
+  "generated_at": "2026-12-07T03:37:13.149937Z",
   "schema_version": 1,
   "description": "History candidates awaiting or recording human review decisions.",
   "candidates": [
@@ -1579,6 +1579,327 @@
           "antonelli_wins_qatar_gp_amid_russell"
         ],
         "embedding_text": "Antonelli wins Qatar GP amid Russell woes, Piastri on podium. Race-week or performance-related item discovered from public news metadata."
+      },
+      "tags": [
+        "Oscar Piastri",
+        "McLaren",
+        "F1",
+        "race_win"
+      ]
+    },
+    {
+      "id": "piastri-2026-12-06-auto-a09c7607cf",
+      "date": "2026-12-06",
+      "month_day": "12-06",
+      "year": 2026,
+      "title": "Max Verstappen charges past Oscar Piastri to win Abu Dhabi season finale",
+      "title_zh": null,
+      "summary": "Team or car-performance item discovered from public news metadata.",
+      "summary_zh": null,
+      "type": "race_win",
+      "source": "Speedway Digest",
+      "url": "https://speedwaydigest.com/index.php/news/racing-news/895917-max-verstappen-charges-past-oscar-piastri-to-win-abu-dhabi-season-finale/",
+      "verification": {
+        "status": "needs_review",
+        "source_type": "media",
+        "primary_source": false
+      },
+      "candidate": {
+        "status": "pending",
+        "score": 75,
+        "signals": [
+          "race_win",
+          "coverage_3_plus_sources"
+        ],
+        "source_count": 3,
+        "sources": [
+          "Mashable India",
+          "Speedway Digest",
+          "懂球帝"
+        ],
+        "source_item_ids": [
+          "piasnews-a3c4582a212d2475",
+          "piasnews-aa3d103cac4ff54d",
+          "piasnews-cc937f20fda936fa"
+        ],
+        "discovered_at": "2026-12-07T03:37:13.149937Z",
+        "origin": "deterministic_recent_news_rules",
+        "reviewed_at": null,
+        "reviewed_by": null,
+        "decision_reason": null
+      },
+      "selection": {
+        "review_status": "pending",
+        "include": null,
+        "historical_value": 70,
+        "peak_attention": null,
+        "lasting_significance": null,
+        "career_impact": null,
+        "fan_recognition": null,
+        "inclusion_reason": "Automatically nominated from signals: race_win, coverage_3_plus_sources.",
+        "inclusion_reason_zh": null
+      },
+      "semantic": {
+        "event_kind": "race_win",
+        "themes": [
+          "race_win"
+        ],
+        "entities": [
+          "Oscar Piastri",
+          "McLaren"
+        ],
+        "competition": "Formula 1",
+        "season": 2026,
+        "round": null,
+        "circuit": null,
+        "session": null,
+        "outcome": "Max Verstappen charges past Oscar Piastri to win Abu Dhabi season finale",
+        "strong_keys": [
+          "race_win",
+          "max_verstappen_charges_past_win_abu"
+        ],
+        "embedding_text": "Max Verstappen charges past Oscar Piastri to win Abu Dhabi season finale. Team or car-performance item discovered from public news metadata."
+      },
+      "tags": [
+        "Oscar Piastri",
+        "McLaren",
+        "F1",
+        "race_win"
+      ]
+    },
+    {
+      "id": "piastri-2026-12-06-auto-4ea64a04b5",
+      "date": "2026-12-06",
+      "month_day": "12-06",
+      "year": 2026,
+      "title": "Verstappen snatches Abu Dhabi win from Piastri with daring late overtake",
+      "title_zh": null,
+      "summary": "Oscar Piastri-related item discovered from public news metadata.",
+      "summary_zh": null,
+      "type": "race_win",
+      "source": "Brisbane Times",
+      "url": "https://www.brisbanetimes.com.au/sport/racing/verstappen-snatches-abu-dhabi-win-from-piastri-with-daring-late-overtake-20261207-p61k8t.html",
+      "verification": {
+        "status": "needs_review",
+        "source_type": "media",
+        "primary_source": false
+      },
+      "candidate": {
+        "status": "pending",
+        "score": 75,
+        "signals": [
+          "race_win",
+          "coverage_3_plus_sources"
+        ],
+        "source_count": 3,
+        "sources": [
+          "Brisbane Times",
+          "Crash.net",
+          "cwibc.co.id"
+        ],
+        "source_item_ids": [
+          "piasnews-403551832697f990",
+          "piasnews-8e019324997a125c",
+          "piasnews-9d2a0ba794c17399"
+        ],
+        "discovered_at": "2026-12-07T03:37:13.149937Z",
+        "origin": "deterministic_recent_news_rules",
+        "reviewed_at": null,
+        "reviewed_by": null,
+        "decision_reason": null
+      },
+      "selection": {
+        "review_status": "pending",
+        "include": null,
+        "historical_value": 70,
+        "peak_attention": null,
+        "lasting_significance": null,
+        "career_impact": null,
+        "fan_recognition": null,
+        "inclusion_reason": "Automatically nominated from signals: race_win, coverage_3_plus_sources.",
+        "inclusion_reason_zh": null
+      },
+      "semantic": {
+        "event_kind": "race_win",
+        "themes": [
+          "race_win"
+        ],
+        "entities": [
+          "Oscar Piastri",
+          "McLaren"
+        ],
+        "competition": "Formula 1",
+        "season": 2026,
+        "round": null,
+        "circuit": null,
+        "session": null,
+        "outcome": "Verstappen snatches Abu Dhabi win from Piastri with daring late overtake",
+        "strong_keys": [
+          "race_win",
+          "verstappen_snatches_abu_dhabi_win_daring"
+        ],
+        "embedding_text": "Verstappen snatches Abu Dhabi win from Piastri with daring late overtake. Oscar Piastri-related item discovered from public news metadata."
+      },
+      "tags": [
+        "Oscar Piastri",
+        "McLaren",
+        "F1",
+        "race_win"
+      ]
+    },
+    {
+      "id": "piastri-2026-12-06-auto-9990b22c10",
+      "date": "2026-12-06",
+      "month_day": "12-06",
+      "year": 2026,
+      "title": "‘I wish it ended two laps earlier’ – Oscar Piastri shares mixed emotions after losing Abu Dhabi win",
+      "title_zh": null,
+      "summary": "Team or car-performance item discovered from public news metadata.",
+      "summary_zh": null,
+      "type": "race_win",
+      "source": "Formula 1",
+      "url": "https://www.formula1.com/en/latest/article/i-wish-it-ended-two-laps-earlier-piastri-shares-mixed-emotions-after-losing-abu-dhabi-win.1Zg0ubselQX71dgHzxpc4w",
+      "verification": {
+        "status": "needs_review",
+        "source_type": "official",
+        "primary_source": true
+      },
+      "candidate": {
+        "status": "pending",
+        "score": 100,
+        "signals": [
+          "official_source",
+          "race_win",
+          "coverage_3_plus_sources"
+        ],
+        "source_count": 3,
+        "sources": [
+          "Formula 1",
+          "Formula Live Pulse",
+          "Grande Prêmio"
+        ],
+        "source_item_ids": [
+          "piasnews-2a5b3fd70557e2c1",
+          "piasnews-2cbe8512914d9a8a",
+          "piasnews-67ed418609264738"
+        ],
+        "discovered_at": "2026-12-07T03:37:13.149937Z",
+        "origin": "deterministic_recent_news_rules",
+        "reviewed_at": null,
+        "reviewed_by": null,
+        "decision_reason": null
+      },
+      "selection": {
+        "review_status": "pending",
+        "include": null,
+        "historical_value": 100,
+        "peak_attention": null,
+        "lasting_significance": null,
+        "career_impact": null,
+        "fan_recognition": null,
+        "inclusion_reason": "Automatically nominated from signals: official_source, race_win, coverage_3_plus_sources.",
+        "inclusion_reason_zh": null
+      },
+      "semantic": {
+        "event_kind": "race_win",
+        "themes": [
+          "race_win"
+        ],
+        "entities": [
+          "Oscar Piastri",
+          "McLaren"
+        ],
+        "competition": "Formula 1",
+        "season": 2026,
+        "round": null,
+        "circuit": null,
+        "session": null,
+        "outcome": "‘I wish it ended two laps earlier’ – Oscar Piastri shares mixed emotions after losing Abu Dhabi win",
+        "strong_keys": [
+          "race_win",
+          "i_wish_it_ended_two_laps"
+        ],
+        "embedding_text": "‘I wish it ended two laps earlier’ – Oscar Piastri shares mixed emotions after losing Abu Dhabi win. Team or car-performance item discovered from public news metadata."
+      },
+      "tags": [
+        "Oscar Piastri",
+        "McLaren",
+        "F1",
+        "race_win"
+      ]
+    },
+    {
+      "id": "piastri-2026-12-06-auto-abd0844c76",
+      "date": "2026-12-06",
+      "month_day": "12-06",
+      "year": 2026,
+      "title": "Max Verstappen wins season ending Abu Dhabi GP from Piastri and Antonelli",
+      "title_zh": null,
+      "summary": "Race-week or performance-related item discovered from public news metadata.",
+      "summary_zh": null,
+      "type": "race_win",
+      "source": "Motorsport Technology",
+      "url": "https://motorsport.tech/formula-1/max-verstappen-wins-season-ending-abu-dhabi-gp-from-piastri-and-antonelli",
+      "verification": {
+        "status": "needs_review",
+        "source_type": "media",
+        "primary_source": false
+      },
+      "candidate": {
+        "status": "pending",
+        "score": 75,
+        "signals": [
+          "race_win",
+          "coverage_3_plus_sources"
+        ],
+        "source_count": 3,
+        "sources": [
+          "DIVEBOMB Motorsport",
+          "Motorsport Technology",
+          "Sky Sports"
+        ],
+        "source_item_ids": [
+          "piasnews-47cbefbafe7d00aa",
+          "piasnews-7414e870b3430b0c",
+          "piasnews-fa60521c42e69883"
+        ],
+        "discovered_at": "2026-12-07T03:37:13.149937Z",
+        "origin": "deterministic_recent_news_rules",
+        "reviewed_at": null,
+        "reviewed_by": null,
+        "decision_reason": null
+      },
+      "selection": {
+        "review_status": "pending",
+        "include": null,
+        "historical_value": 70,
+        "peak_attention": null,
+        "lasting_significance": null,
+        "career_impact": null,
+        "fan_recognition": null,
+        "inclusion_reason": "Automatically nominated from signals: race_win, coverage_3_plus_sources.",
+        "inclusion_reason_zh": null
+      },
+      "semantic": {
+        "event_kind": "race_win",
+        "themes": [
+          "race_win"
+        ],
+        "entities": [
+          "Oscar Piastri",
+          "McLaren"
+        ],
+        "competition": "Formula 1",
+        "season": 2026,
+        "round": null,
+        "circuit": null,
+        "session": null,
+        "outcome": "Max Verstappen wins season ending Abu Dhabi GP from Piastri and Antonelli",
+        "strong_keys": [
+          "race_win",
+          "max_verstappen_wins_season_ending_abu"
+        ],
+        "embedding_text": "Max Verstappen wins season ending Abu Dhabi GP from Piastri and Antonelli. Race-week or performance-related item discovered from public news metadata."
       },
       "tags": [
         "Oscar Piastri",

@@ -1,11 +1,961 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T03:40:38.007360Z",
+  "generated_at": "2026-12-07T03:37:11.701739Z",
   "status": "action_required",
-  "pending_count": 14,
+  "pending_count": 109,
   "ignored_non_text_count": 0,
   "workbench_path": "../immersive/translation-workbench.html",
   "items": [
+    {
+      "key": "items:piasnews-206a9dc098a74fe0:title:326552c61a86d787477b1d25",
+      "dataset": "items",
+      "item_id": "piasnews-206a9dc098a74fe0",
+      "target_field": "title_zh",
+      "source_text": "David Croft isn’t buying McLaren’s explanation for questionable Oscar Piastri strategy in Abu Dhabi",
+      "source_url": "https://www.f1oversteer.com/news/david-croft-isnt-buying-mclarens-explanation-for-questionable-oscar-piastri-strategy-in-abu-dhabi/",
+      "source_name": "F1 Oversteer",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-206a9dc098a74fe0:summary:26b5911fbd1b8158d42ac2a8",
+      "dataset": "items",
+      "item_id": "piasnews-206a9dc098a74fe0",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "source_url": "https://www.f1oversteer.com/news/david-croft-isnt-buying-mclarens-explanation-for-questionable-oscar-piastri-strategy-in-abu-dhabi/",
+      "source_name": "F1 Oversteer",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-53e0cee783a32a0d:title:51ea89b4647c9054c48b5cce",
+      "dataset": "items",
+      "item_id": "piasnews-53e0cee783a32a0d",
+      "target_field": "title_zh",
+      "source_text": "McLaren stands behind Piastri’s Abu Dhabi pit calls: ‘We nailed it’",
+      "source_url": "https://f1i.com/news/579905-mclaren-stands-behind-piastris-abu-dhabi-pit-calls-we-nailed-it.html/amp",
+      "source_name": "F1i.com",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-53e0cee783a32a0d:summary:26b5911fbd1b8158d42ac2a8",
+      "dataset": "items",
+      "item_id": "piasnews-53e0cee783a32a0d",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "source_url": "https://f1i.com/news/579905-mclaren-stands-behind-piastris-abu-dhabi-pit-calls-we-nailed-it.html/amp",
+      "source_name": "F1i.com",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-908d16fe2de8412f:title:03ad61313785a6489b76e138",
+      "dataset": "items",
+      "item_id": "piasnews-908d16fe2de8412f",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri Lost It With McLaren During Unaired X-Rated Abu Dhabi GP Radio Message",
+      "source_url": "https://www.givemesport.com/oscar-piastri-unaired-radio-message-mclaren-abu-dhabi-grand-prix-f1/",
+      "source_name": "GiveMeSport",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-908d16fe2de8412f:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-908d16fe2de8412f",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://www.givemesport.com/oscar-piastri-unaired-radio-message-mclaren-abu-dhabi-grand-prix-f1/",
+      "source_name": "GiveMeSport",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-11392e69c2d57e9d:title:39241f48aa75018d05e30647",
+      "dataset": "items",
+      "item_id": "piasnews-11392e69c2d57e9d",
+      "target_field": "title_zh",
+      "source_text": "Verstappen edges Piastri in thrilling Abu Dhabi Grand Prix victory",
+      "source_url": "https://sporty.com/news/verstappen-edges-piastri-in-thrilling-abu-dhabi-grand-prix-victory/1m9txs65hivtj1rgl7fl1v45gy",
+      "source_name": "Sporty TV",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-11392e69c2d57e9d:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-11392e69c2d57e9d",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://sporty.com/news/verstappen-edges-piastri-in-thrilling-abu-dhabi-grand-prix-victory/1m9txs65hivtj1rgl7fl1v45gy",
+      "source_name": "Sporty TV",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-47cbefbafe7d00aa:title:2e9622bd2f891dd85f1f21c7",
+      "dataset": "items",
+      "item_id": "piasnews-47cbefbafe7d00aa",
+      "target_field": "title_zh",
+      "source_text": "Max Verstappen wins season ending Abu Dhabi GP from Piastri and Antonelli",
+      "source_url": "https://motorsport.tech/formula-1/max-verstappen-wins-season-ending-abu-dhabi-gp-from-piastri-and-antonelli",
+      "source_name": "Motorsport Technology",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-47cbefbafe7d00aa:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-47cbefbafe7d00aa",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://motorsport.tech/formula-1/max-verstappen-wins-season-ending-abu-dhabi-gp-from-piastri-and-antonelli",
+      "source_name": "Motorsport Technology",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-2cbe8512914d9a8a:title:1de64620c8d2a0ad78b7f3a0",
+      "dataset": "items",
+      "item_id": "piasnews-2cbe8512914d9a8a",
+      "target_field": "title_zh",
+      "source_text": "'I wish it had ended two laps earlier': Piastri rues late heartbreak in Abu Dhabi",
+      "source_url": "https://grandepremio.com/en/f1/piastri-rues-missed-abu-dhabi-victory-but-celebrates-best-f1-race-of-2026/",
+      "source_name": "Grande Prêmio",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-2cbe8512914d9a8a:summary:73c687deab0b33e8260654ec",
+      "dataset": "items",
+      "item_id": "piasnews-2cbe8512914d9a8a",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "source_url": "https://grandepremio.com/en/f1/piastri-rues-missed-abu-dhabi-victory-but-celebrates-best-f1-race-of-2026/",
+      "source_name": "Grande Prêmio",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-e85844d57a508ec8:title:d59ba4ab3d7d8566e1a7d03d",
+      "dataset": "items",
+      "item_id": "piasnews-e85844d57a508ec8",
+      "target_field": "title_zh",
+      "source_text": "Motor racing-Verstappen passes Piastri on penultimate lap to win in Abu Dhabi",
+      "source_url": "https://www.devdiscourse.com/article/international/4017353-motor-racing-verstappen-passes-piastri-on-penultimate-lap-to-win-in-abu-dhabi?amp=",
+      "source_name": "Devdiscourse",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-e85844d57a508ec8:summary:73c687deab0b33e8260654ec",
+      "dataset": "items",
+      "item_id": "piasnews-e85844d57a508ec8",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "source_url": "https://www.devdiscourse.com/article/international/4017353-motor-racing-verstappen-passes-piastri-on-penultimate-lap-to-win-in-abu-dhabi?amp=",
+      "source_name": "Devdiscourse",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-10f5d18544a00f80:title:9e8121566fb4729501720b18",
+      "dataset": "items",
+      "item_id": "piasnews-10f5d18544a00f80",
+      "target_field": "title_zh",
+      "source_text": "F1: Verstappen denies Piastri late glory to clinch record sixth Abu Dhabi GP title",
+      "source_url": "https://m.rediff.com/amp/sports/report/f1-verstappen-denies-piastri-late-glory-to-clinch-record-sixth-abu-dhabi-gp-title/20261206.htm",
+      "source_name": "Rediff.com",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-10f5d18544a00f80:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-10f5d18544a00f80",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://m.rediff.com/amp/sports/report/f1-verstappen-denies-piastri-late-glory-to-clinch-record-sixth-abu-dhabi-gp-title/20261206.htm",
+      "source_name": "Rediff.com",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-26584ab28e4a67bd:title:5450354f44363ba77aa294e3",
+      "dataset": "items",
+      "item_id": "piasnews-26584ab28e4a67bd",
+      "target_field": "title_zh",
+      "source_text": "Piastri's Abu Dhabi P2 Seals McLaren Third Over Red Bull by One Point",
+      "source_url": "https://m.dongqiudi.com/en/news/351027",
+      "source_name": "懂球帝",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-26584ab28e4a67bd:summary:70784e7f6008a4a7ae397845",
+      "dataset": "items",
+      "item_id": "piasnews-26584ab28e4a67bd",
+      "target_field": "summary_zh",
+      "source_text": "Rumor or speculative report; treat as unverified unless confirmed by official sources.",
+      "source_url": "https://m.dongqiudi.com/en/news/351027",
+      "source_name": "懂球帝",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-fa60521c42e69883:title:31e0464057cd11bb9c020c76",
+      "dataset": "items",
+      "item_id": "piasnews-fa60521c42e69883",
+      "target_field": "title_zh",
+      "source_text": "Abu Dhabi GP: Max Verstappen wins thrilling 2026 Formula 1 season-finale from Oscar Piastri and Kimi Antonelli",
+      "source_url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "source_name": "Sky Sports",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-fa60521c42e69883:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-fa60521c42e69883",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "source_name": "Sky Sports",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-d6ca857beda06358:title:41a44938dc3d36780c070293",
+      "dataset": "items",
+      "item_id": "piasnews-d6ca857beda06358",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri rages at 'useless' McLaren messages in untelevised Abu Dhabi Grand Prix radio",
+      "source_url": "https://www.f1oversteer.com/news/oscar-piastri-rages-at-useless-mclaren-messages-in-untelevised-abu-dhabi-grand-prix-radio/",
+      "source_name": "F1 Oversteer",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-d6ca857beda06358:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-d6ca857beda06358",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://www.f1oversteer.com/news/oscar-piastri-rages-at-useless-mclaren-messages-in-untelevised-abu-dhabi-grand-prix-radio/",
+      "source_name": "F1 Oversteer",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-71d63d6b1ba77a16:title:a713c5d31a0d136041cb0021",
+      "dataset": "items",
+      "item_id": "piasnews-71d63d6b1ba77a16",
+      "target_field": "title_zh",
+      "source_text": "Emotional Verstappen passes Piastri for thrilling win",
+      "source_url": "https://www.aol.co.uk/articles/emotional-verstappen-passes-piastri-thrilling-145536000.html",
+      "source_name": "AOL.co.uk",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-71d63d6b1ba77a16:summary:73c687deab0b33e8260654ec",
+      "dataset": "items",
+      "item_id": "piasnews-71d63d6b1ba77a16",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "source_url": "https://www.aol.co.uk/articles/emotional-verstappen-passes-piastri-thrilling-145536000.html",
+      "source_name": "AOL.co.uk",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-033999e3bb5a2d71:title:537fecb62d042d6004ea856d",
+      "dataset": "items",
+      "item_id": "piasnews-033999e3bb5a2d71",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri shares F1 wish as 'big deal' for McLaren hangs in the balance",
+      "source_url": "https://racingnews365.com/oscar-piastri-shares-f1-wish-as-big-deal-for-mclaren-hangs-in-the-balance",
+      "source_name": "RacingNews365",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-033999e3bb5a2d71:summary:26b5911fbd1b8158d42ac2a8",
+      "dataset": "items",
+      "item_id": "piasnews-033999e3bb5a2d71",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "source_url": "https://racingnews365.com/oscar-piastri-shares-f1-wish-as-big-deal-for-mclaren-hangs-in-the-balance",
+      "source_name": "RacingNews365",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-e941e9aab0440adc:title:7290d32d1f95877770435e6d",
+      "dataset": "items",
+      "item_id": "piasnews-e941e9aab0440adc",
+      "target_field": "title_zh",
+      "source_text": "Verstappen passes Piastri to win his final race with Lambiase",
+      "source_url": "https://www.racefans.net/2026/12/06/verstappen-passes-piastri-to-win-his-final-race-with-lambiase/",
+      "source_name": "RaceFans",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-e941e9aab0440adc:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-e941e9aab0440adc",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://www.racefans.net/2026/12/06/verstappen-passes-piastri-to-win-his-final-race-with-lambiase/",
+      "source_name": "RaceFans",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-ba4570d1773b5a93:title:91008c413879fbbfe6a00bb4",
+      "dataset": "items",
+      "item_id": "piasnews-ba4570d1773b5a93",
+      "target_field": "title_zh",
+      "source_text": "Verstappen storms to sensational victory over Piastri in Abu Dhabi thriller",
+      "source_url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+      "source_name": "Formula 1",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-ba4570d1773b5a93:summary:73c687deab0b33e8260654ec",
+      "dataset": "items",
+      "item_id": "piasnews-ba4570d1773b5a93",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "source_url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+      "source_name": "Formula 1",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-633ea2e627f455ba:title:b278efcf0f0c27f4d8abd59c",
+      "dataset": "items",
+      "item_id": "piasnews-633ea2e627f455ba",
+      "target_field": "title_zh",
+      "source_text": "Late heartbreak for Piastri as Verstappen wins Abu Dhabi GP",
+      "source_url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-max-verstappen-red-bull-win-victory-oscar-piastri-kimi-antonelli/",
+      "source_name": "Speedcafe.com",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-633ea2e627f455ba:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-633ea2e627f455ba",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-max-verstappen-red-bull-win-victory-oscar-piastri-kimi-antonelli/",
+      "source_name": "Speedcafe.com",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-4d151f9a38438e27:title:42ec05bfb568c4679ce4ca0a",
+      "dataset": "items",
+      "item_id": "piasnews-4d151f9a38438e27",
+      "target_field": "title_zh",
+      "source_text": "Second-place finisher Oscar Piastri came very close to victory in Abu Dhabi: \"By far the best race of my season\"",
+      "source_url": "https://www.autohebdof1.com/news/f1/Second-place-went-to-Oscar-Piastri--who-came-very-close-to-victory-in-Abu-Dhabi--the-best-race-of-my-season-by-far..html",
+      "source_name": "https://www.autohebdof1.com/",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-4d151f9a38438e27:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-4d151f9a38438e27",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://www.autohebdof1.com/news/f1/Second-place-went-to-Oscar-Piastri--who-came-very-close-to-victory-in-Abu-Dhabi--the-best-race-of-my-season-by-far..html",
+      "source_name": "https://www.autohebdof1.com/",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-9ea87d7e6a3e4f3b:title:c87202c156cbd06a19cf7fa1",
+      "dataset": "items",
+      "item_id": "piasnews-9ea87d7e6a3e4f3b",
+      "target_field": "title_zh",
+      "source_text": "Abu Dhabi GP 2026 results: Verstappen wins late from Piastri",
+      "source_url": "https://blog.f1livepulse.com/abu-dhabi-gp-2026-race-debrief-verstappen-wins-piastri-antonelli",
+      "source_name": "Formula Live Pulse",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-9ea87d7e6a3e4f3b:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-9ea87d7e6a3e4f3b",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://blog.f1livepulse.com/abu-dhabi-gp-2026-race-debrief-verstappen-wins-piastri-antonelli",
+      "source_name": "Formula Live Pulse",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-ea83baf96dfeaddc:title:e3983271a3e0e9684731898b",
+      "dataset": "items",
+      "item_id": "piasnews-ea83baf96dfeaddc",
+      "target_field": "title_zh",
+      "source_text": "Max Verstappen denies Oscar Piastri in Abu Dhabi with ‘falling apart’ Red Bull",
+      "source_url": "https://www.planetf1.com/news/abu-dhabi-grand-prix-2026-race-report",
+      "source_name": "PlanetF1",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-ea83baf96dfeaddc:summary:70784e7f6008a4a7ae397845",
+      "dataset": "items",
+      "item_id": "piasnews-ea83baf96dfeaddc",
+      "target_field": "summary_zh",
+      "source_text": "Rumor or speculative report; treat as unverified unless confirmed by official sources.",
+      "source_url": "https://www.planetf1.com/news/abu-dhabi-grand-prix-2026-race-report",
+      "source_name": "PlanetF1",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-7414e870b3430b0c:title:931a934691b16ab790b1d0cf",
+      "dataset": "items",
+      "item_id": "piasnews-7414e870b3430b0c",
+      "target_field": "title_zh",
+      "source_text": "Verstappen storms to victory from Piastri and Antonelli in Abu Dhabi season finale",
+      "source_url": "https://www.dive-bomb.com/article/verstappen-storms-to-victory-from-piastri-and-antonelli-in-abu-dhabi-season-finale",
+      "source_name": "DIVEBOMB Motorsport",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-7414e870b3430b0c:summary:73c687deab0b33e8260654ec",
+      "dataset": "items",
+      "item_id": "piasnews-7414e870b3430b0c",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "source_url": "https://www.dive-bomb.com/article/verstappen-storms-to-victory-from-piastri-and-antonelli-in-abu-dhabi-season-finale",
+      "source_name": "DIVEBOMB Motorsport",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-403551832697f990:title:43de8b47620b9fafc6ab6a02",
+      "dataset": "items",
+      "item_id": "piasnews-403551832697f990",
+      "target_field": "title_zh",
+      "source_text": "Max Verstappen wins thrilling Abu Dhabi GP with daring Oscar Piastri overtake",
+      "source_url": "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake",
+      "source_name": "Crash.net",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-403551832697f990:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-403551832697f990",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://www.crash.net/f1/race-report/1112207/1/max-verstappen-wins-thrilling-abu-dhabi-gp-daring-oscar-piastri-overtake",
+      "source_name": "Crash.net",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-990caac676e60b4b:title:6ea50af929251045d32c6107",
+      "dataset": "items",
+      "item_id": "piasnews-990caac676e60b4b",
+      "target_field": "title_zh",
+      "source_text": "Abu Dhabi Grand Prix: Max Verstappen wins by overtaking Oscar Piastri at the last minute!",
+      "source_url": "https://www.autohebdof1.com/news/f1/Dabou-Dhabi-Grand-Prix%3A-Max-Verstappen-wins-by-overtaking-Oscar-Piastri-at-the-last-minute.html",
+      "source_name": "https://www.autohebdof1.com/",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-990caac676e60b4b:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-990caac676e60b4b",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://www.autohebdof1.com/news/f1/Dabou-Dhabi-Grand-Prix%3A-Max-Verstappen-wins-by-overtaking-Oscar-Piastri-at-the-last-minute.html",
+      "source_name": "https://www.autohebdof1.com/",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-b3c79d081c6a77b9:title:77027c251c9339fc87d321ec",
+      "dataset": "items",
+      "item_id": "piasnews-b3c79d081c6a77b9",
+      "target_field": "title_zh",
+      "source_text": "Stella: Piastri's McLaren driving puzzle is solved, but 2026 car difficulties will remain",
+      "source_url": "https://m.dongqiudi.com/en/news/348752",
+      "source_name": "懂球帝",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-b3c79d081c6a77b9:summary:26b5911fbd1b8158d42ac2a8",
+      "dataset": "items",
+      "item_id": "piasnews-b3c79d081c6a77b9",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "source_url": "https://m.dongqiudi.com/en/news/348752",
+      "source_name": "懂球帝",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-189264e97ed55fb0:title:ad072196e7be9a692aca9290",
+      "dataset": "items",
+      "item_id": "piasnews-189264e97ed55fb0",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri Concedes McLaren Needs Outside Help in Abu Dhabi To Fight Red Bull for Third",
+      "source_url": "https://sports.yahoo.com/f1/articles/oscar-piastri-concedes-mclaren-needs-083525281.html",
+      "source_name": "Yahoo Sports",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-189264e97ed55fb0:summary:70784e7f6008a4a7ae397845",
+      "dataset": "items",
+      "item_id": "piasnews-189264e97ed55fb0",
+      "target_field": "summary_zh",
+      "source_text": "Rumor or speculative report; treat as unverified unless confirmed by official sources.",
+      "source_url": "https://sports.yahoo.com/f1/articles/oscar-piastri-concedes-mclaren-needs-083525281.html",
+      "source_name": "Yahoo Sports",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-1f346acf16879f5a:title:178c69ea83d0e6421f3c735a",
+      "dataset": "items",
+      "item_id": "piasnews-1f346acf16879f5a",
+      "target_field": "title_zh",
+      "source_text": "'Completely f***ed': Proof Mad Max finally has teammate threat; Piastri peaking despite frustrations - Talking Pts",
+      "source_url": "https://www.foxsports.com.au/en-AU/news/motorsport/f1-2026-abu-dhabi-grand-prix-qualifying-talking-points-analysis/10drtqk5umcmk1u68tuugjvgh0",
+      "source_name": "Fox Sports",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-1f346acf16879f5a:summary:73c687deab0b33e8260654ec",
+      "dataset": "items",
+      "item_id": "piasnews-1f346acf16879f5a",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "source_url": "https://www.foxsports.com.au/en-AU/news/motorsport/f1-2026-abu-dhabi-grand-prix-qualifying-talking-points-analysis/10drtqk5umcmk1u68tuugjvgh0",
+      "source_name": "Fox Sports",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-76108b8b0fcb8af0:title:ad4b66eb60269ad4bec6ff97",
+      "dataset": "items",
+      "item_id": "piasnews-76108b8b0fcb8af0",
+      "target_field": "title_zh",
+      "source_text": "Piastri reveals his game plan to get the better of Verstappen in Abu Dhabi",
+      "source_url": "https://www.gpblog.com/en/news/piastri-reveals-his-game-plan-to-get-the-better-of-verstappen-in-abu-dhabi",
+      "source_name": "GPblog",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-76108b8b0fcb8af0:summary:73c687deab0b33e8260654ec",
+      "dataset": "items",
+      "item_id": "piasnews-76108b8b0fcb8af0",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "source_url": "https://www.gpblog.com/en/news/piastri-reveals-his-game-plan-to-get-the-better-of-verstappen-in-abu-dhabi",
+      "source_name": "GPblog",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-f73f04156f030890:title:90a6d406bedd17ab12fd3257",
+      "dataset": "items",
+      "item_id": "piasnews-f73f04156f030890",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri in the media pen at the 2026 Abu Dhabi Grand Prix",
+      "source_url": "https://autoaction.com.au/2026/12/06/oscar-piastri-verstappen-abu-dhabi-grand-prix-2026/f1-oscar-piastri-qualifying-media-pen-2026-abu-dhabi-gettyimages/",
+      "source_name": "Auto Action",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-f73f04156f030890:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-f73f04156f030890",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://autoaction.com.au/2026/12/06/oscar-piastri-verstappen-abu-dhabi-grand-prix-2026/f1-oscar-piastri-qualifying-media-pen-2026-abu-dhabi-gettyimages/",
+      "source_name": "Auto Action",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-4aa640230ca5e414:summary:c1b874974b425eb72884ae6b",
+      "dataset": "social",
+      "item_id": "piasnews-social-4aa640230ca5e414",
+      "target_field": "summary_zh",
+      "source_text": "RT @Meowastri: Really glad we ended this season on a better note than where we began 😭 https://t.co/5hBCRmgk2i",
+      "source_url": "https://x.com/laurogeitabat/status/2129716659321475174",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-9a2cc402b1c83d0c:summary:ded14c978766113add33e7aa",
+      "dataset": "social",
+      "item_id": "piasnews-social-9a2cc402b1c83d0c",
+      "target_field": "summary_zh",
+      "source_text": "RT @okx: Podium under the Abu Dhabi lights. Our partners @McLarenF1 and their driver, Oscar Piastri delivered again. Papaya fam, drop yo…",
+      "source_url": "https://x.com/laurogeitabat/status/2129711501946622438",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-7cda7dd90b9fc531:summary:5c9e47bb8817766413debfc8",
+      "dataset": "social",
+      "item_id": "piasnews-social-7cda7dd90b9fc531",
+      "target_field": "summary_zh",
+      "source_text": "Wait for Oscar's quip 😂 #F1 #AbuDhabiGP https://t.co/QavXSG5bao",
+      "source_url": "https://x.com/F1/status/2129697641735000527",
+      "source_name": "@F1",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-52c1b183a8ff93d8:summary:63da7d9aac6c78317e8a4dbc",
+      "dataset": "social",
+      "item_id": "piasnews-social-52c1b183a8ff93d8",
+      "target_field": "summary_zh",
+      "source_text": "RT @f1bydata: Fast is one thing. Fast every single lap is another. Abu Dhabi GP 2026, PIA was the only driver in the \"fast and steady\" cor…",
+      "source_url": "https://x.com/laurogeitabat/status/2129693969118269873",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-7bf5e71c7ae99cd0:summary:3cf0110712d5f0a966f8aaf9",
+      "dataset": "social",
+      "item_id": "piasnews-social-7bf5e71c7ae99cd0",
+      "target_field": "summary_zh",
+      "source_text": "i'm crying at this slide on my boxboxd wrapped https://t.co/BH3mMBaDzW",
+      "source_url": "https://x.com/laurogeitabat/status/2129691237674602803",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-87bfecde9b786525:summary:59ad726daae63511abbe993c",
+      "dataset": "social",
+      "item_id": "piasnews-social-87bfecde9b786525",
+      "target_field": "summary_zh",
+      "source_text": "RT @f1bydata: Abu Dhabi GP 2026 · Pace vs consistency PIA leads the fast and steady group at Yas Marina PIA was steadiest overall, with a…",
+      "source_url": "https://x.com/laurogeitabat/status/2129686531958796432",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-fb7667b2f6dde6e5:summary:ec39b7e38c32f6016786a551",
+      "dataset": "social",
+      "item_id": "piasnews-social-fb7667b2f6dde6e5",
+      "target_field": "summary_zh",
+      "source_text": "RT @ZBrownCEO: We come to the end of a long and difficult season full of learnings, but one where this team worked together continuously th…",
+      "source_url": "https://x.com/laurogeitabat/status/2129677281182536134",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-8c490031adffc4d7:summary:32f9bbccde318a2aededa1d2",
+      "dataset": "social",
+      "item_id": "piasnews-social-8c490031adffc4d7",
+      "target_field": "summary_zh",
+      "source_text": "RT @CroftyF1: Second update - McLaren withdraw notice of Intention to appeal - could possibly lodge a right of review petition",
+      "source_url": "https://x.com/laurogeitabat/status/2129669192484110606",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-25b1fcda64be4d25:summary:4d1b14940f66adacf9c861cf",
+      "dataset": "social",
+      "item_id": "piasnews-social-25b1fcda64be4d25",
+      "target_field": "summary_zh",
+      "source_text": "LAP LEADERS 👀 Kimi 1-15 George 16-18 Oscar 19-34 Lewis 35 Lando 36-51 Oscar 52-56 Max 57-58 #F1 #AbuDhabiGP https://t.co/vpYI5bzQPR",
+      "source_url": "https://x.com/F1/status/2129668700596793829",
+      "source_name": "@F1",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-f4c478113c3a9194:summary:92931ab8e1a43d686d9c9dd7",
+      "dataset": "social",
+      "item_id": "piasnews-social-f4c478113c3a9194",
+      "target_field": "summary_zh",
+      "source_text": "RT @F1: Ending the season on a high 📈 🇺🇸 🥉 🇶🇦 🥉 🇦🇪 🥈 👏 @OscarPiastri #F1 #AbuDhabiGP https://t.co/jyrH27IbLT",
+      "source_url": "https://x.com/laurogeitabat/status/2129668266704388474",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-95f28e92c9fd40fb:summary:3197707e34b40f7e4354e1da",
+      "dataset": "social",
+      "item_id": "piasnews-social-95f28e92c9fd40fb",
+      "target_field": "summary_zh",
+      "source_text": "\"it's refreshing to be more comfortable in the car. we can harness the work we've done over the year and roll it into 2027. thank you to the team for all of their work. it's been tough and it's not the end result we wanted, but we've pushed through and we've come out stronger.\" https://t.co/2A3Ou1pZ7i",
+      "source_url": "https://x.com/laurogeitabat/status/2129668156507521177",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-29dfe9c69431e033:summary:bb92ccec154f0111fe383a4e",
+      "dataset": "social",
+      "item_id": "piasnews-social-29dfe9c69431e033",
+      "target_field": "summary_zh",
+      "source_text": "it ain't over folks mclaren might request a review 👀",
+      "source_url": "https://x.com/laurogeitabat/status/2129665494584377684",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-117c3f31edfd3fd7:summary:8bd1968ce310a9dda07046a9",
+      "dataset": "social",
+      "item_id": "piasnews-social-117c3f31edfd3fd7",
+      "target_field": "summary_zh",
+      "source_text": "another angle of the bunny hop to reach lily! such cuties 🥰 https://t.co/TpVa5B8Ka1",
+      "source_url": "https://x.com/laurogeitabat/status/2129657843225960957",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-984e92ba0920bd70:summary:8d1af606d4038cde818738c3",
+      "dataset": "social",
+      "item_id": "piasnews-social-984e92ba0920bd70",
+      "target_field": "summary_zh",
+      "source_text": "mandatory pedro acosta comment on oscar's podium selfie 😭🫶🏻 https://t.co/UZ8RTmoK2v",
+      "source_url": "https://x.com/laurogeitabat/status/2129650421270454371",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-61a08291b0e24c70:summary:2a8445142c9f2d2501771146",
+      "dataset": "social",
+      "item_id": "piasnews-social-61a08291b0e24c70",
+      "target_field": "summary_zh",
+      "source_text": "\"i felt very good today. it's the best i've felt in a race for a very long time. i'm excited to go on to next year.\" AND WE WILL BE THERE !!! 🎥: WendyW https://t.co/w0OHecqQP1",
+      "source_url": "https://x.com/laurogeitabat/status/2129650085285777471",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-03f8f95cee58a0fe:summary:78da378d3ab6a872f89dc24a",
+      "dataset": "social",
+      "item_id": "piasnews-social-03f8f95cee58a0fe",
+      "target_field": "summary_zh",
+      "source_text": "the way his smile gets bigger with each one 🥹 so, so, so deserved !!!! https://t.co/sfz4M63P4x",
+      "source_url": "https://x.com/laurogeitabat/status/2129648217033966018",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-a6bdf0c313df0aa6:summary:3f2a19ab64349838954c8d30",
+      "dataset": "social",
+      "item_id": "piasnews-social-a6bdf0c313df0aa6",
+      "target_field": "summary_zh",
+      "source_text": "RT @OscarPiastri: 3/3 triple header podiums https://t.co/nXEgroxFSx",
+      "source_url": "https://x.com/laurogeitabat/status/2129647943573483913",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-df42339f0a83982f:summary:2fb442ba07fcd214cc84d72a",
+      "dataset": "social",
+      "item_id": "piasnews-social-df42339f0a83982f",
+      "target_field": "summary_zh",
+      "source_text": "3/3 triple header podiums https://t.co/nXEgroxFSx",
+      "source_url": "https://x.com/OscarPiastri/status/2129647833863114972",
+      "source_name": "@OscarPiastri",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-2d89b1659ebbfb44:summary:1afaa7d53487fcbdc858bae0",
+      "dataset": "social",
+      "item_id": "piasnews-social-2d89b1659ebbfb44",
+      "target_field": "summary_zh",
+      "source_text": "honestly wendy has been such a discovery for me this year and i'm glad we have professional and kindhearted journalists like her in the paddock!! if you're reading this, thank you so much for treating oscar with respect and thinking of so many cool questions for him 🫶🏻",
+      "source_url": "https://x.com/laurogeitabat/status/2129646859937288606",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-e0b5da066c3bf16c:summary:3340e9c31d3ab4be3a764801",
+      "dataset": "social",
+      "item_id": "piasnews-social-e0b5da066c3bf16c",
+      "target_field": "summary_zh",
+      "source_text": "wendy thanked oscar for being kind to journalists 🥹🫶🏻 oscar: \"it's just how i am as a person. this season's been tough and i've been frustrated at a lot of points, but there's no reason to be a bad person to other people. that's never going to change for me.\" 🎥: WendyW https://t.co/v8XP24oCYz",
+      "source_url": "https://x.com/laurogeitabat/status/2129646045097508897",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-ba741fd3ee145a9b:summary:57f92491cf2a65561c48215f",
+      "dataset": "social",
+      "item_id": "piasnews-social-ba741fd3ee145a9b",
+      "target_field": "summary_zh",
+      "source_text": "oscar at the final press conference of the year with max, tom and kimi 🤗 https://t.co/DeJfbAKncp",
+      "source_url": "https://x.com/laurogeitabat/status/2129643048418120138",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-c10561f92f286011:summary:38dfa767ed998469f8d958b2",
+      "dataset": "social",
+      "item_id": "piasnews-social-c10561f92f286011",
+      "target_field": "summary_zh",
+      "source_text": "anyways, i'm just glad we get a break now. hopefully next year treats us all better and we can all also be a little kinder to each other. it's been a pleasure following along to this cursed season and supporting oscar with you all 🫡 hope you all have a wonderful break! 🫶🏻",
+      "source_url": "https://x.com/laurogeitabat/status/2129639244339839357",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-a6fefd657f2f6d1e:summary:3ca57bd218c770f88f4f902b",
+      "dataset": "social",
+      "item_id": "piasnews-social-a6fefd657f2f6d1e",
+      "target_field": "summary_zh",
+      "source_text": "he's worked his ass off, hasn't let the outside noise get to him (and there's been a lot of it !!!), and it's been so rewarding watching him improve little by little. and look at him! back 2 back 2 back podiums with a car that doesn't suit him at all. not bad i'd say 😉",
+      "source_url": "https://x.com/laurogeitabat/status/2129639241659334712",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-cd4cd38b638bb5dd:summary:4ae1275967484f453653f18e",
+      "dataset": "social",
+      "item_id": "piasnews-social-cd4cd38b638bb5dd",
+      "target_field": "summary_zh",
+      "source_text": "that's racing done for the year 🙏🏻 i can't lie, i'm really glad it's over. this year has been draining, and seeing oscar struggle so much has been painful on top of last year. BUT !!! this year has also been a showcase of how resilient he is.",
+      "source_url": "https://x.com/laurogeitabat/status/2129639238480072822",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-7d0dc5444d820a76:summary:8dc2e3bff8b51a850d03758f",
+      "dataset": "social",
+      "item_id": "piasnews-social-7d0dc5444d820a76",
+      "target_field": "summary_zh",
+      "source_text": "lando gets a 5s penalty. mclaren drop down to p4 in the constructors' championship.",
+      "source_url": "https://x.com/laurogeitabat/status/2129631217016529207",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-74da32e98b54c9dd:summary:00cc9446eba4ff9272770fb0",
+      "dataset": "social",
+      "item_id": "piasnews-social-74da32e98b54c9dd",
+      "target_field": "summary_zh",
+      "source_text": "RT @McLarenF1_News: 🗣️ More from Oscar Piastri on the race: I: \"Well, Oscar, what a finale. Closing laps there. Take us into the cockpit o…",
+      "source_url": "https://x.com/laurogeitabat/status/2129629785437425857",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-a9b8da7cf3d137bf:summary:85e2178bdb196efdaf330bc4",
+      "dataset": "social",
+      "item_id": "piasnews-social-a9b8da7cf3d137bf",
+      "target_field": "summary_zh",
+      "source_text": "RT @FDataAnalysis: RACE PACE #AbuDhabiGP #F1 Pit-equated (McL saved ~21s or 0.362s/lap by pitting once) 1) 🟩ANT 2) 🟧PIA +0.030 s/lap 3) 🟦V…",
+      "source_url": "https://x.com/laurogeitabat/status/2129626028989431866",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-8c94e7a1ee4df07a:summary:f9d0b0d2fda1efda99346ecd",
+      "dataset": "social",
+      "item_id": "piasnews-social-8c94e7a1ee4df07a",
+      "target_field": "summary_zh",
+      "source_text": "oscar piasTHREE IN A ROW ✨ https://t.co/kuM6hfO14y",
+      "source_url": "https://x.com/laurogeitabat/status/2129624066176819628",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-1187391f41309a1b:summary:9c05b7fecd2e23da09a67e8d",
+      "dataset": "social",
+      "item_id": "piasnews-social-1187391f41309a1b",
+      "target_field": "summary_zh",
+      "source_text": "RT @McLarenF1: Three in a row 👊 #McLarenF1 | #AbuDhabiGP 🇦🇪 https://t.co/LU6VdD6LR0",
+      "source_url": "https://x.com/laurogeitabat/status/2129621330102464955",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-a4c243a63a5e7b2f:summary:2b459fee45c64991b9a55555",
+      "dataset": "social",
+      "item_id": "piasnews-social-a4c243a63a5e7b2f",
+      "target_field": "summary_zh",
+      "source_text": "RT @oscarists: let’s serve with papa https://t.co/bKuyWtatr9",
+      "source_url": "https://x.com/laurogeitabat/status/2129617359421776070",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-26622b03d1165454:summary:fa8d2b50aadc5e6a671a47e8",
+      "dataset": "social",
+      "item_id": "piasnews-social-26622b03d1165454",
+      "target_field": "summary_zh",
+      "source_text": "OSCAR AND LILY ARE THE MOST PRECIOUS 😭😭💘 https://t.co/9Vf9rKIzgI",
+      "source_url": "https://x.com/oscarsspiastree/status/2129615847094468753",
+      "source_name": "@oscarsspiastree",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-0e8e39ded220c9e3:summary:acab01f51f20615139a9497c",
+      "dataset": "social",
+      "item_id": "piasnews-social-0e8e39ded220c9e3",
+      "target_field": "summary_zh",
+      "source_text": "OSCAR AND LILY CELEBRATING 🥹 https://t.co/bHDmUz4TQS",
+      "source_url": "https://x.com/laurogeitabat/status/2129615525978243197",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-8fcb45bd8f422197:summary:aa788270915adb6dbc4be9e2",
+      "dataset": "social",
+      "item_id": "piasnews-social-8fcb45bd8f422197",
+      "target_field": "summary_zh",
+      "source_text": "\"i think actually we nailed it with oscar. we don't have any regret from this point of view.\" 🤦🏻‍♀️🤦🏻‍♀️🤦🏻‍♀️🤦🏻‍♀️ https://t.co/Q7YMYi30vB",
+      "source_url": "https://x.com/laurogeitabat/status/2129615411901612148",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-ac671bbf77859bc8:summary:e3ac666bc9cb9dcc0bfbe2bc",
+      "dataset": "social",
+      "item_id": "piasnews-social-ac671bbf77859bc8",
+      "target_field": "summary_zh",
+      "source_text": "the press conference started with oscgiggles everyone be blessed ✨ https://t.co/Km8c2LcQaG",
+      "source_url": "https://x.com/laurogeitabat/status/2129612311954391186",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-2878b1e5911c4602:summary:02afbe7c387dddd2864396e5",
+      "dataset": "social",
+      "item_id": "piasnews-social-2878b1e5911c4602",
+      "target_field": "summary_zh",
+      "source_text": "🗣️ thanks oscar! have a good christmas! \"☺️☺️☺️. thank youu!\" https://t.co/tOMep2S91U",
+      "source_url": "https://x.com/oscarsspiastree/status/2129601728127340962",
+      "source_name": "@oscarsspiastree",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-f09a2900b0bbd2c7:summary:93934f0e5c023ff4b17ef7fa",
+      "dataset": "social",
+      "item_id": "piasnews-social-f09a2900b0bbd2c7",
+      "target_field": "summary_zh",
+      "source_text": "Q: do you think if you came in before Lando it would've made the difference? \"...I don't know. We'll never know. Obviously it wasn't, wasn't ideal from that side of things. So I'm sure we'll review it as a team definitely but it's difficult to know because I was gaining a little bit in the slipstream from that. But yeah, we'll never know.\"",
+      "source_url": "https://x.com/oscarsspiastree/status/2129601285447897552",
+      "source_name": "@oscarsspiastree",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-916efbc718c7e3ed:summary:033db71f526a41b6ff942e2e",
+      "dataset": "social",
+      "item_id": "piasnews-social-916efbc718c7e3ed",
+      "target_field": "summary_zh",
+      "source_text": "Q: How are you feeling after today? \"i think mostly happy. Obviously I would've loved to have hung on for the win but yeah I don't think there was much more left in the tank. Obviously I would've done a little bit differently if I had my time again to defend against max but I don't think there was too much more I could've done. I think the next lap I would've been in a lot of trouble anyway. Tried my absolute best. I think from 5th to end up 2nd is a really strong result.\"",
+      "source_url": "https://x.com/oscarsspiastree/status/2129600296368111822",
+      "source_name": "@oscarsspiastree",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-5e1a13418d73fba2:summary:80839f568a89be7e1067f9d3",
+      "dataset": "social",
+      "item_id": "piasnews-social-5e1a13418d73fba2",
+      "target_field": "summary_zh",
+      "source_text": "the strongest way to end the season. forever and always proud 💘 https://t.co/Qho1RRutLx",
+      "source_url": "https://x.com/oscarsspiastree/status/2129595137269318034",
+      "source_name": "@oscarsspiastree",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-6322fcbbda926be8:summary:d641b491b3d07caba035695c",
+      "dataset": "social",
+      "item_id": "piasnews-social-6322fcbbda926be8",
+      "target_field": "summary_zh",
+      "source_text": "three podiums in a row babyyyy https://t.co/RUuRKY78Vr",
+      "source_url": "https://x.com/oscarsspiastree/status/2129591294431297639",
+      "source_name": "@oscarsspiastree",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-94c69d14fde580aa:summary:5631694379f21b9ce687a969",
+      "dataset": "social",
+      "item_id": "piasnews-social-94c69d14fde580aa",
+      "target_field": "summary_zh",
+      "source_text": "P✌🏻 to end the season! https://t.co/BlGij7VrQF",
+      "source_url": "https://x.com/oscarsspiastree/status/2129589329810915348",
+      "source_name": "@oscarsspiastree",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "social:piasnews-social-3f5057cab65c9829:summary:a54410c75404633ffcee95d5",
+      "dataset": "social",
+      "item_id": "piasnews-social-3f5057cab65c9829",
+      "target_field": "summary_zh",
+      "source_text": "Q: I saw you high fiving your mechanics, you don't look too disappointed with 2nd? \"well, I am. I would've loved to hang on for the win obviously but for us finishing 3rd in the constructors was a big deal. And we achieved our first objective today which was that so big congrats to the team! it's not been the easiest of years for all of us, including myself but I think that was by far the best race I've had all year. I wish it ended 2 laps earlier but that's okay. I'm very happy with that performance and I think we surprised ourselves with how much pace we had today. obviously the strategy was great as well. well done to the team and I'm looking forward to next year!\"",
+      "source_url": "https://x.com/oscarsspiastree/status/2129588576652279907",
+      "source_name": "@oscarsspiastree",
+      "reason": "llm_mapping_missing"
+    },
     {
       "key": "social:piasnews-social-1801b3a146a51352:summary:36c97b2abef2c4bd445b4a28",
       "dataset": "social",
