@@ -1,31 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T08:01:39.168640Z",
+  "generated_at": "2026-12-09T07:24:37.259704Z",
   "status": "action_required",
-  "pending_count": 91,
+  "pending_count": 93,
   "ignored_non_text_count": 0,
   "workbench_path": "../immersive/translation-workbench.html",
   "items": [
-    {
-      "key": "items:piasnews-e941e9aab0440adc:title:7290d32d1f95877770435e6d",
-      "dataset": "items",
-      "item_id": "piasnews-e941e9aab0440adc",
-      "target_field": "title_zh",
-      "source_text": "Verstappen passes Piastri to win his final race with Lambiase",
-      "source_url": "https://www.racefans.net/2026/12/06/verstappen-passes-piastri-to-win-his-final-race-with-lambiase/",
-      "source_name": "RaceFans",
-      "reason": "llm_mapping_missing"
-    },
-    {
-      "key": "items:piasnews-e941e9aab0440adc:summary:7f7c735e99427ccf70333fad",
-      "dataset": "items",
-      "item_id": "piasnews-e941e9aab0440adc",
-      "target_field": "summary_zh",
-      "source_text": "Race-week or performance-related item discovered from public news metadata.",
-      "source_url": "https://www.racefans.net/2026/12/06/verstappen-passes-piastri-to-win-his-final-race-with-lambiase/",
-      "source_name": "RaceFans",
-      "reason": "llm_mapping_missing"
-    },
     {
       "key": "items:piasnews-ba4570d1773b5a93:title:91008c413879fbbfe6a00bb4",
       "dataset": "items",
@@ -44,6 +24,26 @@
       "source_text": "Oscar Piastri-related item discovered from public news metadata.",
       "source_url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
       "source_name": "Formula 1",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-a84857de39594d88:title:39ee2ac27d401b4e5b973498",
+      "dataset": "items",
+      "item_id": "piasnews-a84857de39594d88",
+      "target_field": "title_zh",
+      "source_text": "Verstappen passes Piastri on penultimate lap to win Abu Dhabi GP, McLaren takes third",
+      "source_url": "https://m.dongqiudi.com/en/news/350902",
+      "source_name": "懂球帝",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-a84857de39594d88:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-a84857de39594d88",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://m.dongqiudi.com/en/news/350902",
+      "source_name": "懂球帝",
       "reason": "llm_mapping_missing"
     },
     {
@@ -204,6 +204,26 @@
       "source_text": "Race-week or performance-related item discovered from public news metadata.",
       "source_url": "https://africa.espn.com/f1/story/_/id/50673285/max-verstappen-abu-dhabi-grand-prix-formula-1",
       "source_name": "ESPN",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-205062145ecb3d34:title:8dbdb1888929b56e94810d2f",
+      "dataset": "items",
+      "item_id": "piasnews-205062145ecb3d34",
+      "target_field": "title_zh",
+      "source_text": "Max Verstappen wins Abu Dhabi Grand Prix after last-gasp move on Oscar Piastri",
+      "source_url": "https://www.f1oversteer.com/races/max-verstappen-wins-abu-dhabi-grand-prix-after-last-gasp-move-on-oscar-piastri/",
+      "source_name": "F1 Oversteer",
+      "reason": "llm_mapping_missing"
+    },
+    {
+      "key": "items:piasnews-205062145ecb3d34:summary:7f7c735e99427ccf70333fad",
+      "dataset": "items",
+      "item_id": "piasnews-205062145ecb3d34",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "source_url": "https://www.f1oversteer.com/races/max-verstappen-wins-abu-dhabi-grand-prix-after-last-gasp-move-on-oscar-piastri/",
+      "source_name": "F1 Oversteer",
       "reason": "llm_mapping_missing"
     },
     {
