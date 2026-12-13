@@ -1,21 +1,39 @@
 {
-  "generated_at": "2026-12-12T11:21:05.665049Z",
+  "generated_at": "2026-12-13T03:14:36.668717Z",
   "window_days": 7,
-  "total_items": 200,
-  "latest_date": "2026-12-12",
+  "total_items": 188,
+  "latest_date": "2026-12-13",
   "days": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "total_new_items": 1,
       "official_new_items": 0,
       "media_new_items": 1,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
-        "www.suaralandak.co.id": 1
+        "GPblog": 1
       },
       "categories": {
         "team": 1
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "total_new_items": 5,
+      "official_new_items": 0,
+      "media_new_items": 5,
+      "x_new_items": 0,
+      "rumor_new_items": 0,
+      "sources": {
+        "Formula Live Pulse": 1,
+        "PlanetF1": 1,
+        "RacingNews365": 1,
+        "Wisevoter": 1,
+        "www.suaralandak.co.id": 1
+      },
+      "categories": {
+        "team": 5
       }
     },
     {
@@ -158,9 +176,9 @@
     },
     {
       "date": "2026-12-06",
-      "total_new_items": 78,
+      "total_new_items": 75,
       "official_new_items": 3,
-      "media_new_items": 75,
+      "media_new_items": 72,
       "x_new_items": 0,
       "rumor_new_items": 4,
       "sources": {
@@ -179,7 +197,7 @@
         "Federation Internationale de l'Automobile": 1,
         "Formula 1": 2,
         "Formula Live Pulse": 3,
-        "Fox Sports": 7,
+        "Fox Sports": 5,
         "Fullview": 1,
         "GPblog": 1,
         "GiveMeSport": 1,
@@ -190,7 +208,7 @@
         "NewsCord": 1,
         "Nine.com.au": 1,
         "Peradaban.id": 1,
-        "PlanetF1": 4,
+        "PlanetF1": 3,
         "RaceFans": 3,
         "RacingNews365": 1,
         "Rediff.com": 1,
@@ -210,39 +228,10 @@
       },
       "categories": {
         "interview": 1,
-        "other": 22,
-        "race": 31,
+        "other": 21,
+        "race": 30,
         "rumor": 4,
-        "team": 20
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "total_new_items": 14,
-      "official_new_items": 1,
-      "media_new_items": 13,
-      "x_new_items": 0,
-      "rumor_new_items": 2,
-      "sources": {
-        "7NEWS": 1,
-        "ABC News & Headlines – Australian Broadcasting Corporation": 1,
-        "Auto Action": 2,
-        "DIVEBOMB Motorsport": 1,
-        "Dosya Haber": 1,
-        "Formula 1": 1,
-        "Fox Sports": 1,
-        "GPblog": 1,
-        "Grande Prêmio": 1,
-        "RaceFans": 1,
-        "Speedcafe.com": 1,
-        "Yahoo Sports": 1,
-        "https://www.autohebdof1.com/": 1
-      },
-      "categories": {
-        "other": 3,
-        "race": 5,
-        "rumor": 2,
-        "team": 4
+        "team": 19
       }
     }
   ],
@@ -273,14 +262,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 31
+      "items": 32
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 29
+      "items": 30
     },
     {
       "query": "\"OP81\" when:3d",
@@ -294,7 +283,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22qualifying%22+when%3A3d",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "query": "\"Oscar Piastri\" \"race\" when:3d",
@@ -308,17 +297,18 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22interview%22+when%3A3d",
       "ok": true,
-      "items": 3
+      "items": 1
     },
     {
       "stage": "publisher_date_verification",
       "ok": true,
       "checked": 30,
-      "kept": 22,
+      "kept": 11,
       "results": {
         "outside_window": 2,
-        "publisher_unavailable": 6,
-        "verified": 22
+        "publisher_date_missing": 2,
+        "publisher_unavailable": 15,
+        "verified": 11
       }
     },
     {
@@ -327,7 +317,7 @@
       "discovery_days": 3,
       "retention_days": 7,
       "previous_items": 200,
-      "kept": 200
+      "kept": 188
     }
   ]
 }
