@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:29:09.522555Z",
+  "generated_at": "2026-12-14T10:21:10.662477Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
@@ -517,7 +517,7 @@
       "rank": 2
     },
     {
-      "event_id": "evt-2026-12-13-c8f57f73eb99-c8f57f73",
+      "event_id": "evt-2026-12-13-c8f57f73eb99",
       "rule_id": null,
       "hot_word_zh": "Lando 和 Oscar 🤝 正在追赶 Kimi 的 Mercedes！😮‍💨 #F1",
       "hot_word_en": "Lando and Oscar 🤝 chasing down Kimi's Mercedes! 😮‍💨 #F1",
@@ -880,6 +880,71 @@
       "rank": 6
     },
     {
+      "event_id": "evt-2026-12-13-98503a460875",
+      "rule_id": null,
+      "hot_word_zh": "Oscar Piastri 获得关键的 F1 职业生涯建议：“开始四处看看”",
+      "hot_word_en": "Oscar Piastri handed crucial F1 career advice: ‘Start to look around’",
+      "first_seen_at": "2026-12-13T17:32:06Z",
+      "last_seen_at": "2026-12-14T00:29:34.480000Z",
+      "anchor_item_id": "piasnews-f2dbfba22e0c35fa",
+      "image_url": "https://static.ffx.io/images/$zoom_0.1849%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/7beba0b1060141c03fe7b7ebad3cd73f3f490dff43a9ffe3f21691e178a8eb02",
+      "video_url": null,
+      "video_poster_url": "https://static.ffx.io/images/$zoom_0.1849%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/7beba0b1060141c03fe7b7ebad3cd73f3f490dff43a9ffe3f21691e178a8eb02",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-b2d585b1684dad66",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Nine.com.au",
+          "title": "‘Look around’: Former F1 team boss urges Piastri to plot McLaren exit",
+          "title_zh": "“四处看看”：前F1车队老板敦促Piastri谋划离开McLaren",
+          "summary": "Team or car-performance item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "url": "https://www.nine.com.au/sport/motorsport/f1-news-oscar-piastri-mclaren-contract-comments-guenther-steiner-team-availability-20261214-p61m5g.html",
+          "published_at": "2026-12-14T00:29:34.480000Z",
+          "image_url": "https://static.ffx.io/images/$zoom_0.1849%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/7beba0b1060141c03fe7b7ebad3cd73f3f490dff43a9ffe3f21691e178a8eb02",
+          "video_url": null,
+          "video_poster_url": "https://static.ffx.io/images/$zoom_0.1849%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/7beba0b1060141c03fe7b7ebad3cd73f3f490dff43a9ffe3f21691e178a8eb02",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-f2dbfba22e0c35fa",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Motorsport Week",
+          "title": "Oscar Piastri handed crucial F1 career advice: ‘Start to look around’",
+          "title_zh": "Oscar Piastri 获得关键的 F1 职业生涯建议：“开始四处看看”",
+          "summary": "Team or car-performance item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "url": "https://www.motorsportweek.com/2026/12/13/oscar-piastri-handed-crucial-f1-career-advice-start-to-look-around/",
+          "published_at": "2026-12-13T17:32:06Z",
+          "image_url": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1.webp",
+          "video_url": null,
+          "video_poster_url": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1.webp",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 19,
+      "fan_heat": 0,
+      "heat": 19,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 2,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 7
+    },
+    {
       "event_id": "evt-2026-12-06-52e36c06bb51",
       "rule_id": null,
       "hot_word_zh": "Juan Pablo Montoya 看到明确迹象：Lando Norris 希望 Max…",
@@ -924,7 +989,7 @@
           "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111687315203.jpg",
           "video_url": null,
           "video_poster_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111687315203.jpg",
-          "heat_contribution": 0.75,
+          "heat_contribution": 0.45,
           "metrics": {}
         },
         {
@@ -1140,9 +1205,9 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 19,
+      "media_heat": 18,
       "fan_heat": 0,
-      "heat": 19,
+      "heat": 18,
       "source_labels": [
         "媒"
       ],
@@ -1150,71 +1215,6 @@
         "official": 0,
         "media": 7,
         "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 7
-    },
-    {
-      "event_id": "evt-2026-12-13-98503a460875",
-      "rule_id": null,
-      "hot_word_zh": "Oscar Piastri 获得关键的 F1 职业生涯建议：“开始四处看看”",
-      "hot_word_en": "Oscar Piastri handed crucial F1 career advice: ‘Start to look around’",
-      "first_seen_at": "2026-12-13T17:32:06Z",
-      "last_seen_at": "2026-12-14T00:29:34.480000Z",
-      "anchor_item_id": "piasnews-f2dbfba22e0c35fa",
-      "image_url": "https://static.ffx.io/images/$zoom_0.1849%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/7beba0b1060141c03fe7b7ebad3cd73f3f490dff43a9ffe3f21691e178a8eb02",
-      "video_url": null,
-      "video_poster_url": "https://static.ffx.io/images/$zoom_0.1849%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/7beba0b1060141c03fe7b7ebad3cd73f3f490dff43a9ffe3f21691e178a8eb02",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-b2d585b1684dad66",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Nine.com.au",
-          "title": "‘Look around’: Former F1 team boss urges Piastri to plot McLaren exit",
-          "title_zh": "“四处看看”：前F1车队老板敦促Piastri谋划离开McLaren",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
-          "url": "https://www.nine.com.au/sport/motorsport/f1-news-oscar-piastri-mclaren-contract-comments-guenther-steiner-team-availability-20261214-p61m5g.html",
-          "published_at": "2026-12-14T00:29:34.480000Z",
-          "image_url": "https://static.ffx.io/images/$zoom_0.1849%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/7beba0b1060141c03fe7b7ebad3cd73f3f490dff43a9ffe3f21691e178a8eb02",
-          "video_url": null,
-          "video_poster_url": "https://static.ffx.io/images/$zoom_0.1849%2C$multiply_4%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/7beba0b1060141c03fe7b7ebad3cd73f3f490dff43a9ffe3f21691e178a8eb02",
-          "heat_contribution": 0.75,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-f2dbfba22e0c35fa",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Motorsport Week",
-          "title": "Oscar Piastri handed crucial F1 career advice: ‘Start to look around’",
-          "title_zh": "Oscar Piastri 获得关键的 F1 职业生涯建议：“开始四处看看”",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
-          "url": "https://www.motorsportweek.com/2026/12/13/oscar-piastri-handed-crucial-f1-career-advice-start-to-look-around/",
-          "published_at": "2026-12-13T17:32:06Z",
-          "image_url": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1.webp",
-          "video_url": null,
-          "video_poster_url": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1.webp",
-          "heat_contribution": 0.75,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 19,
-      "fan_heat": 0,
-      "heat": 19,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 2,
-        "fan": 0
       },
       "pinned_rank": null,
       "hidden": false,
