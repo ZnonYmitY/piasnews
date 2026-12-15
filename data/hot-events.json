@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T03:25:29.632168Z",
+  "generated_at": "2026-12-15T06:22:23.740148Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
@@ -10,8 +10,8 @@
     {
       "event_id": "evt-2026-12-06-e992ad55d71b",
       "rule_id": null,
-      "hot_word_zh": "Juan Pablo Montoya 看到明确迹象：Lando Norris 希望 Max…",
-      "hot_word_en": "Juan Pablo Montoya saw clear sign Lando Norris wanted Max Verstappen to beat Oscar Piastri in Abu Dhabi",
+      "hot_word_zh": "Oscar 在阿布扎比站正赛获得第3名",
+      "hot_word_en": "Oscar finishes P3 in the Abu Dhabi Grand Prix",
       "first_seen_at": "2026-12-08T07:00:00Z",
       "last_seen_at": "2026-12-15T00:03:04Z",
       "anchor_item_id": "piasnews-8ac8b6a390c7fe30",
@@ -35,7 +35,7 @@
           "image_url": "https://cdn.suaralandak.co.id/media/images/2026/12/PEQlpHMBU2.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
           "video_url": null,
           "video_poster_url": "https://cdn.suaralandak.co.id/media/images/2026/12/PEQlpHMBU2.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "heat_contribution": 1.0,
+          "heat_contribution": 0.75,
           "metrics": {}
         },
         {
@@ -52,7 +52,7 @@
           "image_url": "https://cdn.demokratis.co.id/media/images/2026/12/oKTTf7jQ2z.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
           "video_url": null,
           "video_poster_url": "https://cdn.demokratis.co.id/media/images/2026/12/oKTTf7jQ2z.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "heat_contribution": 1.0,
+          "heat_contribution": 0.75,
           "metrics": {}
         },
         {
@@ -69,7 +69,7 @@
           "image_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/d1kVCsfWjE.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
           "video_url": null,
           "video_poster_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/d1kVCsfWjE.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "heat_contribution": 1.0,
+          "heat_contribution": 0.75,
           "metrics": {}
         },
         {
@@ -86,7 +86,7 @@
           "image_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/Or4AXauPf9.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
           "video_url": null,
           "video_poster_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/Or4AXauPf9.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "heat_contribution": 1.0,
+          "heat_contribution": 0.75,
           "metrics": {}
         },
         {
@@ -137,7 +137,7 @@
           "image_url": "https://grandepremio.com/wp-content/uploads/2026/12/f1-2026-emirados-arabes-unidos-abu-dhabi-corrida-mclaren-oscar-piastri-06-1200x630.jpg",
           "video_url": null,
           "video_poster_url": "https://grandepremio.com/wp-content/uploads/2026/12/f1-2026-emirados-arabes-unidos-abu-dhabi-corrida-mclaren-oscar-piastri-06-1200x630.jpg",
-          "heat_contribution": 0.75,
+          "heat_contribution": 0.45,
           "metrics": {}
         },
         {
@@ -290,7 +290,7 @@
           "image_url": "https://cdn.racingnews365.com/2026/Piastri/XPB_1456490_HiRes.jpg?v=1795724335&width=1200&height=630&quality=75&crop=4884%2C2564%2C0%2C346",
           "video_url": null,
           "video_poster_url": "https://cdn.racingnews365.com/2026/Piastri/XPB_1456490_HiRes.jpg?v=1795724335&width=1200&height=630&quality=75&crop=4884%2C2564%2C0%2C346",
-          "heat_contribution": 0.45,
+          "heat_contribution": 0.2,
           "metrics": {}
         },
         {
@@ -924,9 +924,9 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 73,
+      "media_heat": 65,
       "fan_heat": 0,
-      "heat": 73,
+      "heat": 65,
       "source_labels": [
         "媒"
       ],
@@ -935,8 +935,15 @@
         "media": 25,
         "fan": 0
       },
-      "pinned_rank": null,
+      "pinned_rank": 1,
       "hidden": false,
+      "hard_rule": {
+        "type": "session_result",
+        "race_id": "2026-round-23",
+        "session": "race",
+        "position": 3,
+        "source_item_id": "piasnews-a44042913a219a2e"
+      },
       "rank": 1
     },
     {
@@ -1020,7 +1027,7 @@
       "rank": 2
     },
     {
-      "event_id": "evt-2026-12-13-c8f57f73eb99",
+      "event_id": "evt-2026-12-13-c8f57f73eb99-c8f57f73",
       "rule_id": null,
       "hot_word_zh": "Lando 和 Oscar 🤝 正在追赶 Kimi 的 Mercedes！😮‍💨 #F1",
       "hot_word_en": "Lando and Oscar 🤝 chasing down Kimi's Mercedes! 😮‍💨 #F1",
@@ -1253,7 +1260,7 @@
           "image_url": "https://s.yimg.com/lo/mysterio/api/bd3d6882d2b6714caa8e911fc1874c0777403ac61e18eda5f137152fe5301df5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ff1_chronicle_874%2Fc401fbbebfa0568c91f9d85fb4eb9418.jpg",
           "video_url": null,
           "video_poster_url": "https://s.yimg.com/lo/mysterio/api/bd3d6882d2b6714caa8e911fc1874c0777403ac61e18eda5f137152fe5301df5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ff1_chronicle_874%2Fc401fbbebfa0568c91f9d85fb4eb9418.jpg",
-          "heat_contribution": 0.75,
+          "heat_contribution": 0.45,
           "metrics": {}
         },
         {
@@ -1275,9 +1282,9 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 24,
+      "media_heat": 23,
       "fan_heat": 0,
-      "heat": 24,
+      "heat": 23,
       "source_labels": [
         "媒"
       ],
@@ -1360,7 +1367,7 @@
       "rule_id": null,
       "hot_word_zh": "F1评论员称，Max Verstappen在阿布扎比对Oscar Piastri把一件事“…",
       "hot_word_en": "Max Verstappen made one thing ‘crystal clear’ against Oscar Piastri in Abu Dhabi, says F1 pundit",
-      "first_seen_at": "2026-12-08T05:45:25.391000Z",
+      "first_seen_at": "2026-12-08T11:10:00Z",
       "last_seen_at": "2026-12-13T11:05:08Z",
       "anchor_item_id": "piasnews-90d39f46fbe5ece9",
       "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111686974934.jpg",
@@ -1472,23 +1479,6 @@
           "metrics": {}
         },
         {
-          "item_id": "piasnews-cc45a8827650db8d",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "3News",
-          "title": "Verstappen beats Piastri on penultimate lap to win Abu Dhabi finale",
-          "title_zh": "Verstappen在倒数第二圈超越Piastri，赢得阿布扎比收官战",
-          "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的内容。",
-          "url": "https://3news.com/sports/verstappen-wins-abu-dhabi-grand-prix-2026",
-          "published_at": "2026-12-08T05:45:25.391000Z",
-          "image_url": "https://media.3news.com/m8g-f1-max-verstappen-celebrates-winning-the-abu-dhabi-grand-1200x630.jpg",
-          "video_url": null,
-          "video_poster_url": "https://media.3news.com/m8g-f1-max-verstappen-celebrates-winning-the-abu-dhabi-grand-1200x630.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        },
-        {
           "item_id": "piasnews-social-b811334877a28b82",
           "dataset": "social",
           "source_type": "fan",
@@ -1522,7 +1512,7 @@
       ],
       "source_counts": {
         "official": 0,
-        "media": 6,
+        "media": 5,
         "fan": 1
       },
       "pinned_rank": null,
@@ -1761,64 +1751,6 @@
       }
     },
     {
-      "event_id": "evt-2026-12-14-b293d6d376de",
-      "rule_id": null,
-      "hot_word_zh": "他们让他们看 Landoscar 视频合集，两人都尴尬得要死，看 Lando 捂着眼睛，O…",
-      "hot_word_en": "they're making them watch a landoscar video compilation and they're both dying of embarrassment look at lando…",
-      "first_seen_at": "2026-12-14T21:26:17Z",
-      "last_seen_at": "2026-12-14T21:26:17Z",
-      "anchor_item_id": "piasnews-social-b860a6250a34366c",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2132586692452265984/vid/avc1/320x568/tsaADvwM9yfU-lqn.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132586692452265984/img/Rq9mrLIkstPukyvP.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-b860a6250a34366c",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: they're making them watch a landoscar video compilation and they're both dying of embarrassment…",
-          "title_zh": "X 发帖 @laurogeitabat：他们让他们看 Landoscar 视频合集，两人都尴尬得要死，看 Lando 捂着眼睛，Oscar 用帽子遮脸 😭😭😭😭",
-          "summary": "they're making them watch a landoscar video compilation and they're both dying of embarrassment look at lando covering his eyes and oscar using his cap to hide 😭😭😭😭 https://t.co/tgB1yfEH34",
-          "summary_zh": "他们让他们看 Landoscar 视频合集，两人都尴尬得要死，看 Lando 捂着眼睛，Oscar 用帽子遮脸 😭😭😭😭",
-          "url": "https://x.com/laurogeitabat/status/2132588007089693091",
-          "published_at": "2026-12-14T21:26:17Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2132586692452265984/vid/avc1/320x568/tsaADvwM9yfU-lqn.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132586692452265984/img/Rq9mrLIkstPukyvP.jpg",
-          "heat_contribution": 7.8924,
-          "metrics": {
-            "likes": 1921,
-            "retweets": 216,
-            "replies": 5,
-            "quotes": 0,
-            "views": 30777,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 41,
-      "heat": 41,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
       "event_id": "evt-2026-12-13-8d16332b174d",
       "rule_id": null,
       "hot_word_zh": "我刚遇到Oscar Piastri了？？？这是什么人生？？？",
@@ -1877,6 +1809,64 @@
             "replies": 0,
             "quotes": 0,
             "views": 271,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 40,
+      "heat": 40,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-14-b293d6d376de",
+      "rule_id": null,
+      "hot_word_zh": "他们让他们看 Landoscar 视频合集，两人都尴尬得要死，看 Lando 捂着眼睛，O…",
+      "hot_word_en": "they're making them watch a landoscar video compilation and they're both dying of embarrassment look at lando…",
+      "first_seen_at": "2026-12-14T21:26:17Z",
+      "last_seen_at": "2026-12-14T21:26:17Z",
+      "anchor_item_id": "piasnews-social-b860a6250a34366c",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2132586692452265984/vid/avc1/320x568/tsaADvwM9yfU-lqn.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132586692452265984/img/Rq9mrLIkstPukyvP.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-b860a6250a34366c",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: they're making them watch a landoscar video compilation and they're both dying of embarrassment…",
+          "title_zh": "X 发帖 @laurogeitabat：他们让他们看 Landoscar 视频合集，两人都尴尬得要死，看 Lando 捂着眼睛，Oscar 用帽子遮脸 😭😭😭😭",
+          "summary": "they're making them watch a landoscar video compilation and they're both dying of embarrassment look at lando covering his eyes and oscar using his cap to hide 😭😭😭😭 https://t.co/tgB1yfEH34",
+          "summary_zh": "他们让他们看 Landoscar 视频合集，两人都尴尬得要死，看 Lando 捂着眼睛，Oscar 用帽子遮脸 😭😭😭😭",
+          "url": "https://x.com/laurogeitabat/status/2132588007089693091",
+          "published_at": "2026-12-14T21:26:17Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2132586692452265984/vid/avc1/320x568/tsaADvwM9yfU-lqn.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132586692452265984/img/Rq9mrLIkstPukyvP.jpg",
+          "heat_contribution": 7.6048,
+          "metrics": {
+            "likes": 1921,
+            "retweets": 216,
+            "replies": 5,
+            "quotes": 0,
+            "views": 30777,
             "bookmarks": 0
           }
         }
@@ -1993,64 +1983,6 @@
             "replies": 2,
             "quotes": 0,
             "views": 30446,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 38,
-      "heat": 38,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-14-e48c0aa9e511",
-      "rule_id": null,
-      "hot_word_zh": "“我们应该把这节目改名叫‘吐槽 Oscar 和 Lando’吧” 他们为什么要这样折磨他们…",
-      "hot_word_en": "\"we should rename this show “the roast of oscar and lando”\" why are they making them suffer was the mcl40 not…",
-      "first_seen_at": "2026-12-14T21:28:45Z",
-      "last_seen_at": "2026-12-14T21:28:45Z",
-      "anchor_item_id": "piasnews-social-793d636bc63c61cf",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2132583605822009344/vid/avc1/320x568/yW3hkwACUtJVo9m6.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132583605822009344/img/b0N6QFt2hdCwKWoM.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-793d636bc63c61cf",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: \"we should rename this show “the roast of oscar and lando”\" why are they making them suffer was…",
-          "title_zh": "X 发帖 @laurogeitabat：“我们应该把这节目改名叫‘吐槽 Oscar 和 Lando’吧” 他们为什么要这样折磨他们，MCL40 还不够吗 😭😭",
-          "summary": "\"we should rename this show “the roast of oscar and lando”\" why are they making them suffer was the mcl40 not enough 😭😭 https://t.co/yqXQJdIex8",
-          "summary_zh": "“我们应该把这节目改名叫‘吐槽 Oscar 和 Lando’吧” 他们为什么要这样折磨他们，MCL40 还不够吗 😭😭",
-          "url": "https://x.com/laurogeitabat/status/2132588630074126538",
-          "published_at": "2026-12-14T21:28:45Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2132583605822009344/vid/avc1/320x568/yW3hkwACUtJVo9m6.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132583605822009344/img/b0N6QFt2hdCwKWoM.jpg",
-          "heat_contribution": 7.2095,
-          "metrics": {
-            "likes": 1061,
-            "retweets": 88,
-            "replies": 0,
-            "quotes": 0,
-            "views": 11419,
             "bookmarks": 0
           }
         }
@@ -2225,6 +2157,64 @@
             "replies": 0,
             "quotes": 0,
             "views": 16163,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 37,
+      "heat": 37,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-14-e48c0aa9e511",
+      "rule_id": null,
+      "hot_word_zh": "“我们应该把这节目改名叫‘吐槽 Oscar 和 Lando’吧” 他们为什么要这样折磨他们…",
+      "hot_word_en": "\"we should rename this show “the roast of oscar and lando”\" why are they making them suffer was the mcl40 not…",
+      "first_seen_at": "2026-12-14T21:28:45Z",
+      "last_seen_at": "2026-12-14T21:28:45Z",
+      "anchor_item_id": "piasnews-social-793d636bc63c61cf",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2132583605822009344/vid/avc1/320x568/yW3hkwACUtJVo9m6.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132583605822009344/img/b0N6QFt2hdCwKWoM.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-793d636bc63c61cf",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: \"we should rename this show “the roast of oscar and lando”\" why are they making them suffer was…",
+          "title_zh": "X 发帖 @laurogeitabat：“我们应该把这节目改名叫‘吐槽 Oscar 和 Lando’吧” 他们为什么要这样折磨他们，MCL40 还不够吗 😭😭",
+          "summary": "\"we should rename this show “the roast of oscar and lando”\" why are they making them suffer was the mcl40 not enough 😭😭 https://t.co/yqXQJdIex8",
+          "summary_zh": "“我们应该把这节目改名叫‘吐槽 Oscar 和 Lando’吧” 他们为什么要这样折磨他们，MCL40 还不够吗 😭😭",
+          "url": "https://x.com/laurogeitabat/status/2132588630074126538",
+          "published_at": "2026-12-14T21:28:45Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2132583605822009344/vid/avc1/320x568/yW3hkwACUtJVo9m6.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132583605822009344/img/b0N6QFt2hdCwKWoM.jpg",
+          "heat_contribution": 6.922,
+          "metrics": {
+            "likes": 1061,
+            "retweets": 88,
+            "replies": 0,
+            "quotes": 0,
+            "views": 11419,
             "bookmarks": 0
           }
         }
@@ -2539,64 +2529,6 @@
       }
     },
     {
-      "event_id": "evt-2026-12-14-a5e9f745a64d",
-      "rule_id": null,
-      "hot_word_zh": "“F1 发布会时 O2 场馆座无虚席，但看到全场都是 McLaren 车迷，那完全是另一回事。",
-      "hot_word_en": "\"we had a packed o2 for the f1 launch but to see it all packed with mclaren fans is a whole different thing.",
-      "first_seen_at": "2026-12-14T22:15:07Z",
-      "last_seen_at": "2026-12-14T22:15:07Z",
-      "anchor_item_id": "piasnews-social-e789507fa372d4f7",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2132600272392265728/vid/avc1/320x270/FqlA65WKVYvMFGdK.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132600272392265728/img/oR82ZZTi37XPCqRd.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-e789507fa372d4f7",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: \"we had a packed o2 for the f1 launch but to see it all packed with mclaren fans is a whole dif…",
-          "title_zh": "X 发帖 @laurogeitabat：“F1 发布会时 O2 场馆座无虚席，但看到全场都是 McLaren 车迷，那完全是另一回事。感谢你们的到来和支持。今年不是我们期望的样子，但明年会更大更好。只是短暂休整，我们很快就会再见。”🫶🏻",
-          "summary": "\"we had a packed o2 for the f1 launch but to see it all packed with mclaren fans is a whole different thing. thank you for coming &amp; for your support. this year wasn't what we hoped for but next year will be bigger and better. it's only a short break, we'll see you in no time.\" 🫶🏻 https://t.co/BMjcTlVtOM",
-          "summary_zh": "“F1 发布会时 O2 场馆座无虚席，但看到全场都是 McLaren 车迷，那完全是另一回事。感谢你们的到来和支持。今年不是我们期望的样子，但明年会更大更好。只是短暂休整，我们很快就会再见。”🫶🏻",
-          "url": "https://x.com/laurogeitabat/status/2132600299290325299",
-          "published_at": "2026-12-14T22:15:07Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2132600272392265728/vid/avc1/320x270/FqlA65WKVYvMFGdK.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132600272392265728/img/oR82ZZTi37XPCqRd.jpg",
-          "heat_contribution": 6.5161,
-          "metrics": {
-            "likes": 520,
-            "retweets": 53,
-            "replies": 0,
-            "quotes": 0,
-            "views": 4894,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 35,
-      "heat": 35,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
       "event_id": "evt-2026-12-14-c1f595e5e5a6",
       "rule_id": null,
       "hot_word_zh": "Lando 被问到新加坡冲刺赛时 😭😭😭😭😭😭",
@@ -2887,64 +2819,6 @@
       }
     },
     {
-      "event_id": "evt-2026-12-14-263c7119981c",
-      "rule_id": null,
-      "hot_word_zh": "说 ̶茄̶子̶ Papaya 🧡 #McLarenF1",
-      "hot_word_en": "Say ̶c̶h̶e̶e̶s̶e̶ Papaya 🧡 #McLarenF1",
-      "first_seen_at": "2026-12-14T22:00:38Z",
-      "last_seen_at": "2026-12-14T22:00:38Z",
-      "anchor_item_id": "piasnews-social-f8f920c693abf36d",
-      "image_url": "https://pbs.twimg.com/media/HZiAtCsWMAEf35j.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HZiAtCsWMAEf35j.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-f8f920c693abf36d",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X repost from @laurogeitabat: RT @McLarenF1: Say ̶c̶h̶e̶e̶s̶e̶ Papaya 🧡 #McLarenF1",
-          "title_zh": "X 转帖 @laurogeitabat：RT @McLarenF1：说 ̶茄̶子̶ Papaya 🧡 #McLarenF1",
-          "summary": "RT @McLarenF1: Say ̶c̶h̶e̶e̶s̶e̶ Papaya 🧡 #McLarenF1 https://t.co/BP8AM9H66e",
-          "summary_zh": "RT @McLarenF1：说 ̶茄̶子̶ Papaya 🧡 #McLarenF1",
-          "url": "https://x.com/laurogeitabat/status/2132596654138429483",
-          "published_at": "2026-12-14T22:00:38Z",
-          "image_url": "https://pbs.twimg.com/media/HZiAtCsWMAEf35j.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZiAtCsWMAEf35j.jpg",
-          "heat_contribution": 6.3461,
-          "metrics": {
-            "likes": 0,
-            "retweets": 284,
-            "replies": 0,
-            "quotes": 0,
-            "views": 127,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 34,
-      "heat": 34,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
       "event_id": "evt-2026-12-14-fededd281981",
       "rule_id": null,
       "hot_word_zh": "谈他在日本的起步！“大家都在讨论Ferrari的起步，没人看到我们也有同样的起步。",
@@ -3061,7 +2935,7 @@
       }
     },
     {
-      "event_id": "evt-2026-12-13-c8f57f73eb99-c8f57f73",
+      "event_id": "evt-2026-12-13-c8f57f73eb99",
       "rule_id": null,
       "hot_word_zh": "lando：“女士们先生们，我们有活要干了” oscar：“而且我俩都快不行了，这挺好”…",
       "hot_word_en": "lando: \"we got work to do ladies and gents\" oscar: \"we're also both dying so that's good\" so real of them bec…",
@@ -3119,156 +2993,40 @@
       }
     },
     {
-      "event_id": "evt-2026-12-14-330eb82314f9",
+      "event_id": "evt-2026-12-14-a5e9f745a64d",
       "rule_id": null,
-      "hot_word_zh": "他一整天都处于 😁 的状态",
-      "hot_word_en": "he spent the day in a constant state of 😁",
-      "first_seen_at": "2026-12-14T22:46:40Z",
-      "last_seen_at": "2026-12-14T22:46:40Z",
-      "anchor_item_id": "piasnews-social-9308f0c59280952f",
-      "image_url": "https://pbs.twimg.com/media/HZiL4W0W4AAfoiJ.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HZiL4W0W4AAfoiJ.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-9308f0c59280952f",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: he spent the day in a constant state of 😁",
-          "title_zh": "X 发帖 @laurogeitabat：他一整天都处于 😁 的状态",
-          "summary": "he spent the day in a constant state of 😁 https://t.co/ZN9tuzIfCe",
-          "summary_zh": "他一整天都处于 😁 的状态",
-          "url": "https://x.com/laurogeitabat/status/2132608238746997080",
-          "published_at": "2026-12-14T22:46:40Z",
-          "image_url": "https://pbs.twimg.com/media/HZiL4W0W4AAfoiJ.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZiL4W0W4AAfoiJ.jpg",
-          "heat_contribution": 6.2009,
-          "metrics": {
-            "likes": 381,
-            "retweets": 40,
-            "replies": 0,
-            "quotes": 0,
-            "views": 3120,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 33,
-      "heat": 33,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-14-57081417468a",
-      "rule_id": null,
-      "hot_word_zh": "Oscar 被自己的投掷动作惊到了 😭",
-      "hot_word_en": "oscar was surprised by his own throw 😭",
-      "first_seen_at": "2026-12-14T22:44:07Z",
-      "last_seen_at": "2026-12-14T22:44:07Z",
-      "anchor_item_id": "piasnews-social-65b6daa391cf2dc1",
+      "hot_word_zh": "“F1 发布会时 O2 场馆座无虚席，但看到全场都是 McLaren 车迷，那完全是另一回事。",
+      "hot_word_en": "\"we had a packed o2 for the f1 launch but to see it all packed with mclaren fans is a whole different thing.",
+      "first_seen_at": "2026-12-14T22:15:07Z",
+      "last_seen_at": "2026-12-14T22:15:07Z",
+      "anchor_item_id": "piasnews-social-e789507fa372d4f7",
       "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2132597147354746880/vid/avc1/320x568/vsT_2UeN5hHq2pLt.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132597147354746880/img/uXzu6_TSGq39YB1u.jpg",
+      "video_url": "https://video.twimg.com/amplify_video/2132600272392265728/vid/avc1/320x270/FqlA65WKVYvMFGdK.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132600272392265728/img/oR82ZZTi37XPCqRd.jpg",
       "review_needed": true,
       "review_needed_reason": "fan_account_public_cap",
       "items": [
         {
-          "item_id": "piasnews-social-65b6daa391cf2dc1",
+          "item_id": "piasnews-social-e789507fa372d4f7",
           "dataset": "social",
           "source_type": "fan",
           "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: oscar was surprised by his own throw 😭",
-          "title_zh": "X 发帖 @laurogeitabat：Oscar 被自己的投掷动作惊到了 😭",
-          "summary": "oscar was surprised by his own throw 😭 https://t.co/Nt5xF4LXhS",
-          "summary_zh": "Oscar 被自己的投掷动作惊到了 😭",
-          "url": "https://x.com/laurogeitabat/status/2132607594850111904",
-          "published_at": "2026-12-14T22:44:07Z",
+          "title": "X post from @laurogeitabat: \"we had a packed o2 for the f1 launch but to see it all packed with mclaren fans is a whole dif…",
+          "title_zh": "X 发帖 @laurogeitabat：“F1 发布会时 O2 场馆座无虚席，但看到全场都是 McLaren 车迷，那完全是另一回事。感谢你们的到来和支持。今年不是我们期望的样子，但明年会更大更好。只是短暂休整，我们很快就会再见。”🫶🏻",
+          "summary": "\"we had a packed o2 for the f1 launch but to see it all packed with mclaren fans is a whole different thing. thank you for coming &amp; for your support. this year wasn't what we hoped for but next year will be bigger and better. it's only a short break, we'll see you in no time.\" 🫶🏻 https://t.co/BMjcTlVtOM",
+          "summary_zh": "“F1 发布会时 O2 场馆座无虚席，但看到全场都是 McLaren 车迷，那完全是另一回事。感谢你们的到来和支持。今年不是我们期望的样子，但明年会更大更好。只是短暂休整，我们很快就会再见。”🫶🏻",
+          "url": "https://x.com/laurogeitabat/status/2132600299290325299",
+          "published_at": "2026-12-14T22:15:07Z",
           "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2132597147354746880/vid/avc1/320x568/vsT_2UeN5hHq2pLt.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132597147354746880/img/uXzu6_TSGq39YB1u.jpg",
-          "heat_contribution": 6.2046,
+          "video_url": "https://video.twimg.com/amplify_video/2132600272392265728/vid/avc1/320x270/FqlA65WKVYvMFGdK.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132600272392265728/img/oR82ZZTi37XPCqRd.jpg",
+          "heat_contribution": 6.2289,
           "metrics": {
-            "likes": 387,
-            "retweets": 33,
+            "likes": 520,
+            "retweets": 53,
             "replies": 0,
             "quotes": 0,
-            "views": 4100,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 33,
-      "heat": 33,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-14-d03195c81e0b",
-      "rule_id": null,
-      "hot_word_zh": "我好想捏他",
-      "hot_word_en": "I NEED TO SQUISH HIM",
-      "first_seen_at": "2026-12-14T23:46:12Z",
-      "last_seen_at": "2026-12-14T23:46:12Z",
-      "anchor_item_id": "piasnews-social-eb48fe85272f408b",
-      "image_url": "https://pbs.twimg.com/media/HZiZg__XIAA76ut.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HZiZg__XIAA76ut.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-eb48fe85272f408b",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: I NEED TO SQUISH HIM",
-          "title_zh": "X 发帖 @laurogeitabat：我好想捏他",
-          "summary": "I NEED TO SQUISH HIM https://t.co/SEc3MYkhnE",
-          "summary_zh": "我好想捏他",
-          "url": "https://x.com/laurogeitabat/status/2132623220205289936",
-          "published_at": "2026-12-14T23:46:12Z",
-          "image_url": "https://pbs.twimg.com/media/HZiZg__XIAA76ut.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZiZg__XIAA76ut.jpg",
-          "heat_contribution": 6.2618,
-          "metrics": {
-            "likes": 424,
-            "retweets": 32,
-            "replies": 1,
-            "quotes": 0,
-            "views": 3217,
+            "views": 4894,
             "bookmarks": 0
           }
         }
@@ -3409,40 +3167,40 @@
       }
     },
     {
-      "event_id": "evt-2026-12-14-0eaf1e442a6f",
+      "event_id": "evt-2026-12-14-263c7119981c",
       "rule_id": null,
-      "hot_word_zh": "几张 oscar 在 McLaren 圣诞派对上的新照片！",
-      "hot_word_en": "a couple new pics of oscar at the mclaren christmas party!",
-      "first_seen_at": "2026-12-14T23:35:15Z",
-      "last_seen_at": "2026-12-14T23:35:15Z",
-      "anchor_item_id": "piasnews-social-e0932eb48aaab425",
-      "image_url": "https://pbs.twimg.com/media/HZiXAVLXAAEQdLO.jpg",
+      "hot_word_zh": "说 ̶茄̶子̶ Papaya 🧡 #McLarenF1",
+      "hot_word_en": "Say ̶c̶h̶e̶e̶s̶e̶ Papaya 🧡 #McLarenF1",
+      "first_seen_at": "2026-12-14T22:00:38Z",
+      "last_seen_at": "2026-12-14T22:00:38Z",
+      "anchor_item_id": "piasnews-social-f8f920c693abf36d",
+      "image_url": "https://pbs.twimg.com/media/HZiAtCsWMAEf35j.jpg",
       "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HZiXAVLXAAEQdLO.jpg",
+      "video_poster_url": "https://pbs.twimg.com/media/HZiAtCsWMAEf35j.jpg",
       "review_needed": true,
       "review_needed_reason": "fan_account_public_cap",
       "items": [
         {
-          "item_id": "piasnews-social-e0932eb48aaab425",
+          "item_id": "piasnews-social-f8f920c693abf36d",
           "dataset": "social",
           "source_type": "fan",
           "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: a couple new pics of oscar at the mclaren christmas party! 📸: petehewage",
-          "title_zh": "X 发帖 @laurogeitabat：几张 oscar 在 McLaren 圣诞派对上的新照片！📸：petehewage",
-          "summary": "a couple new pics of oscar at the mclaren christmas party! 📸: petehewage https://t.co/4tKUCyTYaj",
-          "summary_zh": "几张 oscar 在 McLaren 圣诞派对上的新照片！📸：petehewage",
-          "url": "https://x.com/laurogeitabat/status/2132620466174972114",
-          "published_at": "2026-12-14T23:35:15Z",
-          "image_url": "https://pbs.twimg.com/media/HZiXAVLXAAEQdLO.jpg",
+          "title": "X repost from @laurogeitabat: RT @McLarenF1: Say ̶c̶h̶e̶e̶s̶e̶ Papaya 🧡 #McLarenF1",
+          "title_zh": "X 转帖 @laurogeitabat：RT @McLarenF1：说 ̶茄̶子̶ Papaya 🧡 #McLarenF1",
+          "summary": "RT @McLarenF1: Say ̶c̶h̶e̶e̶s̶e̶ Papaya 🧡 #McLarenF1 https://t.co/BP8AM9H66e",
+          "summary_zh": "RT @McLarenF1：说 ̶茄̶子̶ Papaya 🧡 #McLarenF1",
+          "url": "https://x.com/laurogeitabat/status/2132596654138429483",
+          "published_at": "2026-12-14T22:00:38Z",
+          "image_url": "https://pbs.twimg.com/media/HZiAtCsWMAEf35j.jpg",
           "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZiXAVLXAAEQdLO.jpg",
-          "heat_contribution": 6.018,
+          "video_poster_url": "https://pbs.twimg.com/media/HZiAtCsWMAEf35j.jpg",
+          "heat_contribution": 6.059,
           "metrics": {
-            "likes": 320,
-            "retweets": 30,
+            "likes": 0,
+            "retweets": 284,
             "replies": 0,
             "quotes": 0,
-            "views": 2976,
+            "views": 127,
             "bookmarks": 0
           }
         }
@@ -3467,40 +3225,98 @@
       }
     },
     {
-      "event_id": "evt-2026-12-14-0f8b6c138246",
+      "event_id": "evt-2026-12-14-330eb82314f9",
       "rule_id": null,
-      "hot_word_zh": "聊天：“上 iRacing 啊” oscar：“要不是我在做营销我就上了” 他正式结束了营…",
-      "hot_word_en": "chat: \"hop on iracing\" oscar: \"i would if i wasn't doing marketing\" he's officially done with marketing commi…",
-      "first_seen_at": "2026-12-14T23:51:18Z",
-      "last_seen_at": "2026-12-14T23:51:18Z",
-      "anchor_item_id": "piasnews-social-d31a5677dcde12e4",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2132624486113357824/vid/avc1/320x512/v1gJ8sY0x6hcol_3.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132624486113357824/img/Di2QNDKYFk0F2Wgv.jpg",
+      "hot_word_zh": "他一整天都处于 😁 的状态",
+      "hot_word_en": "he spent the day in a constant state of 😁",
+      "first_seen_at": "2026-12-14T22:46:40Z",
+      "last_seen_at": "2026-12-14T22:46:40Z",
+      "anchor_item_id": "piasnews-social-9308f0c59280952f",
+      "image_url": "https://pbs.twimg.com/media/HZiL4W0W4AAfoiJ.jpg",
+      "video_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HZiL4W0W4AAfoiJ.jpg",
       "review_needed": true,
       "review_needed_reason": "fan_account_public_cap",
       "items": [
         {
-          "item_id": "piasnews-social-d31a5677dcde12e4",
+          "item_id": "piasnews-social-9308f0c59280952f",
           "dataset": "social",
           "source_type": "fan",
           "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: chat: \"hop on iracing\" oscar: \"i would if i wasn't doing marketing\" he's officially done with m…",
-          "title_zh": "X 发帖 @laurogeitabat：聊天：“上 iRacing 啊” oscar：“要不是我在做营销我就上了” 他正式结束了营销活动，在随机 iRacing 大厅里偶遇 oscar 的赛季开始了！",
-          "summary": "chat: \"hop on iracing\" oscar: \"i would if i wasn't doing marketing\" he's officially done with marketing commitments, spotting oscar on random iracing lobbies season has begun! https://t.co/bK2PCG672Y",
-          "summary_zh": "聊天：“上 iRacing 啊” oscar：“要不是我在做营销我就上了” 他正式结束了营销活动，在随机 iRacing 大厅里偶遇 oscar 的赛季开始了！",
-          "url": "https://x.com/laurogeitabat/status/2132624503175868664",
-          "published_at": "2026-12-14T23:51:18Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2132624486113357824/vid/avc1/320x512/v1gJ8sY0x6hcol_3.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132624486113357824/img/Di2QNDKYFk0F2Wgv.jpg",
-          "heat_contribution": 6.0471,
+          "title": "X post from @laurogeitabat: he spent the day in a constant state of 😁",
+          "title_zh": "X 发帖 @laurogeitabat：他一整天都处于 😁 的状态",
+          "summary": "he spent the day in a constant state of 😁 https://t.co/ZN9tuzIfCe",
+          "summary_zh": "他一整天都处于 😁 的状态",
+          "url": "https://x.com/laurogeitabat/status/2132608238746997080",
+          "published_at": "2026-12-14T22:46:40Z",
+          "image_url": "https://pbs.twimg.com/media/HZiL4W0W4AAfoiJ.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HZiL4W0W4AAfoiJ.jpg",
+          "heat_contribution": 5.9139,
           "metrics": {
-            "likes": 350,
-            "retweets": 17,
+            "likes": 381,
+            "retweets": 40,
             "replies": 0,
             "quotes": 0,
-            "views": 3789,
+            "views": 3120,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 32,
+      "heat": 32,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-14-57081417468a",
+      "rule_id": null,
+      "hot_word_zh": "Oscar 被自己的投掷动作惊到了 😭",
+      "hot_word_en": "oscar was surprised by his own throw 😭",
+      "first_seen_at": "2026-12-14T22:44:07Z",
+      "last_seen_at": "2026-12-14T22:44:07Z",
+      "anchor_item_id": "piasnews-social-65b6daa391cf2dc1",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2132597147354746880/vid/avc1/320x568/vsT_2UeN5hHq2pLt.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132597147354746880/img/uXzu6_TSGq39YB1u.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-65b6daa391cf2dc1",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: oscar was surprised by his own throw 😭",
+          "title_zh": "X 发帖 @laurogeitabat：Oscar 被自己的投掷动作惊到了 😭",
+          "summary": "oscar was surprised by his own throw 😭 https://t.co/Nt5xF4LXhS",
+          "summary_zh": "Oscar 被自己的投掷动作惊到了 😭",
+          "url": "https://x.com/laurogeitabat/status/2132607594850111904",
+          "published_at": "2026-12-14T22:44:07Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2132597147354746880/vid/avc1/320x568/vsT_2UeN5hHq2pLt.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132597147354746880/img/uXzu6_TSGq39YB1u.jpg",
+          "heat_contribution": 5.9175,
+          "metrics": {
+            "likes": 387,
+            "retweets": 33,
+            "replies": 0,
+            "quotes": 0,
+            "views": 4100,
             "bookmarks": 0
           }
         }
@@ -3559,6 +3375,64 @@
             "replies": 0,
             "quotes": 0,
             "views": 6007,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 32,
+      "heat": 32,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-14-d03195c81e0b",
+      "rule_id": null,
+      "hot_word_zh": "我好想捏他",
+      "hot_word_en": "I NEED TO SQUISH HIM",
+      "first_seen_at": "2026-12-14T23:46:12Z",
+      "last_seen_at": "2026-12-14T23:46:12Z",
+      "anchor_item_id": "piasnews-social-eb48fe85272f408b",
+      "image_url": "https://pbs.twimg.com/media/HZiZg__XIAA76ut.jpg",
+      "video_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HZiZg__XIAA76ut.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-eb48fe85272f408b",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: I NEED TO SQUISH HIM",
+          "title_zh": "X 发帖 @laurogeitabat：我好想捏他",
+          "summary": "I NEED TO SQUISH HIM https://t.co/SEc3MYkhnE",
+          "summary_zh": "我好想捏他",
+          "url": "https://x.com/laurogeitabat/status/2132623220205289936",
+          "published_at": "2026-12-14T23:46:12Z",
+          "image_url": "https://pbs.twimg.com/media/HZiZg__XIAA76ut.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HZiZg__XIAA76ut.jpg",
+          "heat_contribution": 5.9748,
+          "metrics": {
+            "likes": 424,
+            "retweets": 32,
+            "replies": 1,
+            "quotes": 0,
+            "views": 3217,
             "bookmarks": 0
           }
         }
@@ -3699,48 +3573,106 @@
       }
     },
     {
-      "event_id": "evt-2026-12-14-6ed86141dcbd",
+      "event_id": "evt-2026-12-14-0eaf1e442a6f",
       "rule_id": null,
-      "hot_word_zh": "@oscakgae:你应该知道,",
-      "hot_word_en": "@oscakgae:你应该知道,",
-      "first_seen_at": "2026-12-14T22:05:08Z",
-      "last_seen_at": "2026-12-14T22:05:08Z",
-      "anchor_item_id": "piasnews-social-c5f11cba388639a5",
-      "image_url": "https://pbs.twimg.com/media/HZh9osHWkAALm20.jpg",
+      "hot_word_zh": "几张 oscar 在 McLaren 圣诞派对上的新照片！",
+      "hot_word_en": "a couple new pics of oscar at the mclaren christmas party!",
+      "first_seen_at": "2026-12-14T23:35:15Z",
+      "last_seen_at": "2026-12-14T23:35:15Z",
+      "anchor_item_id": "piasnews-social-e0932eb48aaab425",
+      "image_url": "https://pbs.twimg.com/media/HZiXAVLXAAEQdLO.jpg",
       "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HZh9osHWkAALm20.jpg",
+      "video_poster_url": "https://pbs.twimg.com/media/HZiXAVLXAAEQdLO.jpg",
       "review_needed": true,
       "review_needed_reason": "fan_account_public_cap",
       "items": [
         {
-          "item_id": "piasnews-social-c5f11cba388639a5",
+          "item_id": "piasnews-social-e0932eb48aaab425",
           "dataset": "social",
           "source_type": "fan",
           "source": "@laurogeitabat",
-          "title": "X repost from @laurogeitabat: RT @oscakgae:",
-          "title_zh": "X 转帖 @laurogeitabat：@oscakgae:你应该知道,",
-          "summary": "RT @oscakgae: https://t.co/jnjjKgAlzb",
-          "summary_zh": "@oscakgae:你应该知道,",
-          "url": "https://x.com/laurogeitabat/status/2132597783559331913",
-          "published_at": "2026-12-14T22:05:08Z",
-          "image_url": "https://pbs.twimg.com/media/HZh9osHWkAALm20.jpg",
+          "title": "X post from @laurogeitabat: a couple new pics of oscar at the mclaren christmas party! 📸: petehewage",
+          "title_zh": "X 发帖 @laurogeitabat：几张 oscar 在 McLaren 圣诞派对上的新照片！📸：petehewage",
+          "summary": "a couple new pics of oscar at the mclaren christmas party! 📸: petehewage https://t.co/4tKUCyTYaj",
+          "summary_zh": "几张 oscar 在 McLaren 圣诞派对上的新照片！📸：petehewage",
+          "url": "https://x.com/laurogeitabat/status/2132620466174972114",
+          "published_at": "2026-12-14T23:35:15Z",
+          "image_url": "https://pbs.twimg.com/media/HZiXAVLXAAEQdLO.jpg",
           "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZh9osHWkAALm20.jpg",
-          "heat_contribution": 5.6332,
+          "video_poster_url": "https://pbs.twimg.com/media/HZiXAVLXAAEQdLO.jpg",
+          "heat_contribution": 5.7311,
           "metrics": {
-            "likes": 0,
-            "retweets": 138,
+            "likes": 320,
+            "retweets": 30,
             "replies": 0,
             "quotes": 0,
-            "views": 256,
+            "views": 2976,
             "bookmarks": 0
           }
         }
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 30,
-      "heat": 30,
+      "fan_heat": 31,
+      "heat": 31,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-14-0f8b6c138246",
+      "rule_id": null,
+      "hot_word_zh": "聊天：“上 iRacing 啊” oscar：“要不是我在做营销我就上了” 他正式结束了营…",
+      "hot_word_en": "chat: \"hop on iracing\" oscar: \"i would if i wasn't doing marketing\" he's officially done with marketing commi…",
+      "first_seen_at": "2026-12-14T23:51:18Z",
+      "last_seen_at": "2026-12-14T23:51:18Z",
+      "anchor_item_id": "piasnews-social-d31a5677dcde12e4",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2132624486113357824/vid/avc1/320x512/v1gJ8sY0x6hcol_3.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132624486113357824/img/Di2QNDKYFk0F2Wgv.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-d31a5677dcde12e4",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: chat: \"hop on iracing\" oscar: \"i would if i wasn't doing marketing\" he's officially done with m…",
+          "title_zh": "X 发帖 @laurogeitabat：聊天：“上 iRacing 啊” oscar：“要不是我在做营销我就上了” 他正式结束了营销活动，在随机 iRacing 大厅里偶遇 oscar 的赛季开始了！",
+          "summary": "chat: \"hop on iracing\" oscar: \"i would if i wasn't doing marketing\" he's officially done with marketing commitments, spotting oscar on random iracing lobbies season has begun! https://t.co/bK2PCG672Y",
+          "summary_zh": "聊天：“上 iRacing 啊” oscar：“要不是我在做营销我就上了” 他正式结束了营销活动，在随机 iRacing 大厅里偶遇 oscar 的赛季开始了！",
+          "url": "https://x.com/laurogeitabat/status/2132624503175868664",
+          "published_at": "2026-12-14T23:51:18Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2132624486113357824/vid/avc1/320x512/v1gJ8sY0x6hcol_3.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132624486113357824/img/Di2QNDKYFk0F2Wgv.jpg",
+          "heat_contribution": 5.7602,
+          "metrics": {
+            "likes": 350,
+            "retweets": 17,
+            "replies": 0,
+            "quotes": 0,
+            "views": 3789,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 31,
+      "heat": 31,
       "source_labels": [
         "粉"
       ],
@@ -3907,6 +3839,64 @@
             "replies": 0,
             "quotes": 0,
             "views": 7131,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 29,
+      "heat": 29,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-14-6ed86141dcbd",
+      "rule_id": null,
+      "hot_word_zh": "@oscakgae:你应该知道,",
+      "hot_word_en": "@oscakgae:你应该知道,",
+      "first_seen_at": "2026-12-14T22:05:08Z",
+      "last_seen_at": "2026-12-14T22:05:08Z",
+      "anchor_item_id": "piasnews-social-c5f11cba388639a5",
+      "image_url": "https://pbs.twimg.com/media/HZh9osHWkAALm20.jpg",
+      "video_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HZh9osHWkAALm20.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-c5f11cba388639a5",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X repost from @laurogeitabat: RT @oscakgae:",
+          "title_zh": "X 转帖 @laurogeitabat：@oscakgae:你应该知道,",
+          "summary": "RT @oscakgae: https://t.co/jnjjKgAlzb",
+          "summary_zh": "@oscakgae:你应该知道,",
+          "url": "https://x.com/laurogeitabat/status/2132597783559331913",
+          "published_at": "2026-12-14T22:05:08Z",
+          "image_url": "https://pbs.twimg.com/media/HZh9osHWkAALm20.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HZh9osHWkAALm20.jpg",
+          "heat_contribution": 5.3467,
+          "metrics": {
+            "likes": 0,
+            "retweets": 138,
+            "replies": 0,
+            "quotes": 0,
+            "views": 256,
             "bookmarks": 0
           }
         }
@@ -4190,7 +4180,7 @@
           "image_url": "https://pbs.twimg.com/media/HZhdcByWEAARL2v.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HZhdcByWEAARL2v.jpg",
-          "heat_contribution": 4.0893,
+          "heat_contribution": 3.8072,
           "metrics": {
             "likes": 0,
             "retweets": 28,
@@ -4203,8 +4193,8 @@
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 23,
-      "heat": 23,
+      "fan_heat": 22,
+      "heat": 22,
       "source_labels": [
         "粉"
       ],
@@ -4306,7 +4296,7 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 2.6651,
+          "heat_contribution": 2.4004,
           "metrics": {
             "likes": 3,
             "retweets": 0,
@@ -4319,8 +4309,8 @@
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 16,
-      "heat": 16,
+      "fan_heat": 15,
+      "heat": 15,
       "source_labels": [
         "粉"
       ],
