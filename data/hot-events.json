@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T09:23:03.962218Z",
+  "generated_at": "2026-12-15T12:23:56.045761Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
   "formula": "max(source_heat) + 0.25*second + 0.10*third; capped at 100",
-  "event_count": 8,
+  "event_count": 7,
   "events": [
     {
       "event_id": "evt-2026-12-06-e992ad55d71b",
       "rule_id": null,
       "hot_word_zh": "Oscar 在阿布扎比站正赛获得第3名",
       "hot_word_en": "Oscar finishes P3 in the Abu Dhabi Grand Prix",
-      "first_seen_at": "2026-12-08T09:30:00Z",
+      "first_seen_at": "2026-12-08T13:07:09Z",
       "last_seen_at": "2026-12-15T00:03:04Z",
       "anchor_item_id": "piasnews-8ac8b6a390c7fe30",
       "image_url": "https://cdn.suaralandak.co.id/media/images/2026/12/PEQlpHMBU2.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
@@ -222,7 +222,7 @@
           "image_url": "https://files.speedweek.com/images/c_crop,x_0,y_0,w_4640,h_2320/c_fill,f_auto,q_auto,w_1200,h_630/2026/12/13/b4uhicr2onwbfr1gjlb5/formel-1-oscar-piastri-aus-mclaren-f1-team-2026-formula-1-abu-dhabi-yas-marina-circuit-abu-dhabi",
           "video_url": null,
           "video_poster_url": "https://files.speedweek.com/images/c_crop,x_0,y_0,w_4640,h_2320/c_fill,f_auto,q_auto,w_1200,h_630/2026/12/13/b4uhicr2onwbfr1gjlb5/formel-1-oscar-piastri-aus-mclaren-f1-team-2026-formula-1-abu-dhabi-yas-marina-circuit-abu-dhabi",
-          "heat_contribution": 0.45,
+          "heat_contribution": 0.2,
           "metrics": {}
         },
         {
@@ -239,7 +239,7 @@
           "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2306301472-2048x1365.jpg",
           "video_url": null,
           "video_poster_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2306301472-2048x1365.jpg",
-          "heat_contribution": 0.45,
+          "heat_contribution": 0.2,
           "metrics": {}
         },
         {
@@ -256,7 +256,7 @@
           "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111687315203.jpg",
           "video_url": null,
           "video_poster_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111687315203.jpg",
-          "heat_contribution": 0.45,
+          "heat_contribution": 0.2,
           "metrics": {}
         },
         {
@@ -802,80 +802,12 @@
           "video_poster_url": "https://www.lanacion.com.ar/resizer/v2/franco-colapinto-tuvo-un-buen-desempeno-en-la-E7KMCKKUSJG4LNN34UDCPLEKRA.JPG?auth=87eb3f35387dc73dc16d285dc1a579e8f2beca767ee03efdb6e8f76327c4b45a&width=1200&height=800&quality=70&smart=true",
           "heat_contribution": 0.0,
           "metrics": {}
-        },
-        {
-          "item_id": "piasnews-13bf18bb6b4cf794",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "懂球帝",
-          "title": "Piastri snaps at engineer on radio in Abu Dhabi, then loses P2 to Verstappen as McLaren drop to fourth",
-          "title_zh": "Piastri在Abu Dhabi通过无线电对工程师发火，随后将P2让给Verstappen，McLaren跌至第四",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与车队或赛车性能相关的内容。",
-          "url": "https://m.dongqiudi.com/en/news/367163",
-          "published_at": "2026-12-08T11:06:19Z",
-          "image_url": "https://cdn-1.motorsport.com/images/amp/86AmGy16/s6/nervenflattern-am-piastri-funk-hoer-auf-mir-nutzlosen-scheiss-zu-sagen-26120806.jpg",
-          "video_url": null,
-          "video_poster_url": "https://cdn-1.motorsport.com/images/amp/86AmGy16/s6/nervenflattern-am-piastri-funk-hoer-auf-mir-nutzlosen-scheiss-zu-sagen-26120806.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-a00291e7f9f01a8a",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "懂球帝",
-          "title": "Piastri podium in Abu Dhabi as McLaren one-stop pays off, Norris penalised",
-          "title_zh": "Piastri在Abu Dhabi登上领奖台，McLaren一停策略奏效，Norris被罚",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与车队或赛车性能相关的内容。",
-          "url": "https://m.dongqiudi.com/en/news/366805",
-          "published_at": "2026-12-08T10:21:04Z",
-          "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyJgq6/s6/oscar-piastri-mclaren-max-vers.jpg",
-          "video_url": null,
-          "video_poster_url": "https://cdn-1.motorsport.com/images/amp/0mXyJgq6/s6/oscar-piastri-mclaren-max-vers.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-b31b983f0257d7b8",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "F1 Oversteer",
-          "title": "McLaren must ask Lando Norris and Oscar Piastri why they are afraid of Max Verstappen",
-          "title_zh": "McLaren必须问Lando Norris和Oscar Piastri，为什么他们害怕Max Verstappen",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与车队或赛车性能相关的内容。",
-          "url": "https://www.f1oversteer.com/features/mclaren-must-ask-lando-norris-and-oscar-piastri-why-they-are-afraid-of-max-verstappen/",
-          "published_at": "2026-12-08T10:00:00Z",
-          "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2308227802-2048x1324.jpg",
-          "video_url": null,
-          "video_poster_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2308227802-2048x1324.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-9306b4666c4eab79",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Grande Prêmio",
-          "title": "Piastri puts McLaren on top in Abu Dhabi as Leclerc recovers from early Ferrari problems",
-          "title_zh": "Piastri在Abu Dhabi让McLaren登顶，Leclerc从Ferrari早期问题中恢复",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与车队或赛车性能相关的内容。",
-          "url": "https://grandepremio.com/en/f1/piastri-puts-mclaren-on-top-in-abu-dhabi-as-leclerc-recovers-from-early-ferrari-problems/",
-          "published_at": "2026-12-08T09:30:00Z",
-          "image_url": "https://grandepremio.com/wp-content/uploads/2026/12/f1-2026-emirados-arabes-unidos-abu-dhabi-corrida-mclaren-oscar-piastri-05-1200x630.jpg",
-          "video_url": null,
-          "video_poster_url": "https://grandepremio.com/wp-content/uploads/2026/12/f1-2026-emirados-arabes-unidos-abu-dhabi-corrida-mclaren-oscar-piastri-05-1200x630.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
         }
       ],
       "official_heat": 0,
-      "media_heat": 65,
+      "media_heat": 62,
       "fan_heat": 0,
-      "heat": 65,
+      "heat": 62,
       "source_labels": [
         "媒"
       ],
@@ -896,7 +828,7 @@
       "rank": 1
     },
     {
-      "event_id": "evt-2026-12-13-c8f57f73eb99",
+      "event_id": "evt-2026-12-13-c8f57f73eb99-c8f57f73",
       "rule_id": null,
       "hot_word_zh": "Lando 和 Oscar 🤝 正在追赶 Kimi 的 Mercedes！😮‍💨 #F1",
       "hot_word_en": "Lando and Oscar 🤝 chasing down Kimi's Mercedes! 😮‍💨 #F1",
@@ -1085,85 +1017,6 @@
       "rank": 4
     },
     {
-      "event_id": "evt-2026-12-12-0aaaa39bf583",
-      "rule_id": null,
-      "hot_word_zh": "没有什么比沙滩上戴围巾更有澳洲圣诞味了",
-      "hot_word_en": "Nothing says Aussie Christmas like a scarf on the beach",
-      "first_seen_at": "2026-12-12T08:20:01Z",
-      "last_seen_at": "2026-12-12T10:36:22Z",
-      "anchor_item_id": "piasnews-social-4805ffe959bd236b",
-      "image_url": "https://pbs.twimg.com/media/HZUyWOoXEAAvT6E.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HZUyWOoXEAAvT6E.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-social-b6fb29b5e26ef21b",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X repost from @laurogeitabat: RT @OscarPiastri: Nothing says Aussie Christmas like a scarf on the beach",
-          "title_zh": "X 转帖 @laurogeitabat：RT @OscarPiastri：海滩上围着围巾，这才是澳洲圣诞的样子",
-          "summary": "RT @OscarPiastri: Nothing says Aussie Christmas like a scarf on the beach https://t.co/0dxNejCqt5",
-          "summary_zh": "RT @OscarPiastri：海滩上围着围巾，这才是澳洲圣诞的样子",
-          "url": "https://x.com/laurogeitabat/status/2131699678127256053",
-          "published_at": "2026-12-12T10:36:22Z",
-          "image_url": "https://pbs.twimg.com/media/HZUyWOoXEAAvT6E.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZUyWOoXEAAvT6E.jpg",
-          "heat_contribution": 7.4612,
-          "metrics": {
-            "likes": 0,
-            "retweets": 4345,
-            "replies": 0,
-            "quotes": 0,
-            "views": 93,
-            "bookmarks": 0
-          }
-        },
-        {
-          "item_id": "piasnews-social-4805ffe959bd236b",
-          "dataset": "social",
-          "source_type": "official",
-          "source": "@OscarPiastri",
-          "title": "X post from @OscarPiastri: Nothing says Aussie Christmas like a scarf on the beach",
-          "title_zh": "X 发帖 @OscarPiastri：没有什么比沙滩上戴围巾更有澳洲圣诞味了",
-          "summary": "Nothing says Aussie Christmas like a scarf on the beach https://t.co/0dxNejCqt5",
-          "summary_zh": "没有什么比沙滩上戴围巾更有澳洲圣诞味了",
-          "url": "https://x.com/OscarPiastri/status/2131665364215828874",
-          "published_at": "2026-12-12T08:20:01Z",
-          "image_url": "https://pbs.twimg.com/media/HZUyWOoXEAAvT6E.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZUyWOoXEAAvT6E.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {
-            "likes": 41980,
-            "retweets": 4369,
-            "replies": 198,
-            "quotes": 0,
-            "views": 384235,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 39,
-      "heat": 39,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 1,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 5
-    },
-    {
       "event_id": "evt-2026-12-10-63a23717fea0",
       "rule_id": null,
       "hot_word_zh": "David Coulthard 在 F1 2026 令人失望的表现后向 George Ru…",
@@ -1191,7 +1044,7 @@
           "image_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F04%2F07200451%2Fgeorge-russell-oscar-piastri-mclaren-planetf1.jpg",
           "video_url": null,
           "video_poster_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F04%2F07200451%2Fgeorge-russell-oscar-piastri-mclaren-planetf1.jpg",
-          "heat_contribution": 0.75,
+          "heat_contribution": 0.45,
           "metrics": {}
         },
         {
@@ -1230,9 +1083,9 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 23,
+      "media_heat": 20,
       "fan_heat": 0,
-      "heat": 23,
+      "heat": 20,
       "source_labels": [
         "媒"
       ],
@@ -1243,7 +1096,7 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 6
+      "rank": 5
     },
     {
       "event_id": "evt-2026-12-13-5fc757677e57",
@@ -1308,14 +1161,14 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 7
+      "rank": 6
     },
     {
       "event_id": "evt-2026-12-06-52e36c06bb51",
       "rule_id": null,
       "hot_word_zh": "F1评论员称，Max Verstappen在阿布扎比对Oscar Piastri把一件事“…",
       "hot_word_en": "Max Verstappen made one thing ‘crystal clear’ against Oscar Piastri in Abu Dhabi, says F1 pundit",
-      "first_seen_at": "2026-12-08T11:10:00Z",
+      "first_seen_at": "2026-12-08T16:13:07Z",
       "last_seen_at": "2026-12-13T11:05:08Z",
       "anchor_item_id": "piasnews-90d39f46fbe5ece9",
       "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111686974934.jpg",
@@ -1338,7 +1191,7 @@
           "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111686974934.jpg",
           "video_url": null,
           "video_poster_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111686974934.jpg",
-          "heat_contribution": 0.45,
+          "heat_contribution": 0.2,
           "metrics": {}
         },
         {
@@ -1410,23 +1263,6 @@
           "metrics": {}
         },
         {
-          "item_id": "piasnews-911effd0a09c85b5",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "news.gp",
-          "title": "Piastri topped Abu Dhabi F1 test on Tuesday morning",
-          "title_zh": "Piastri在周二上午的Abu Dhabi F1测试中位居榜首",
-          "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的内容。",
-          "url": "https://www.news.gp/en/piastri-topped-abu-dhabi-f1-test-on-tuesday-morning",
-          "published_at": "2026-12-08T11:10:00Z",
-          "image_url": "https://newsgpcdn.vshcdn.net/i/images/7691/qatar-f1-261126_f.jpg",
-          "video_url": null,
-          "video_poster_url": "https://newsgpcdn.vshcdn.net/i/images/7691/qatar-f1-261126_f.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        },
-        {
           "item_id": "piasnews-social-b811334877a28b82",
           "dataset": "social",
           "source_type": "fan",
@@ -1452,23 +1288,23 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 10,
+      "media_heat": 8,
       "fan_heat": 0,
-      "heat": 10,
+      "heat": 8,
       "source_labels": [
         "媒"
       ],
       "source_counts": {
         "official": 0,
-        "media": 5,
+        "media": 4,
         "fan": 1
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 8
+      "rank": 7
     }
   ],
-  "review_needed_count": 48,
+  "review_needed_count": 46,
   "review_needed_events": [
     {
       "event_id": "evt-2026-12-13-b959e633a9b1",
@@ -1939,64 +1775,6 @@
       "media_heat": 0,
       "fan_heat": 38,
       "heat": 38,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-13-1bbbe5083d52",
-      "rule_id": null,
-      "hot_word_zh": "昨晚 suitscar 的更多照片 ✨",
-      "hot_word_en": "more pics of suitscar last night ✨",
-      "first_seen_at": "2026-12-13T11:28:15Z",
-      "last_seen_at": "2026-12-13T11:28:15Z",
-      "anchor_item_id": "piasnews-social-6689f3968a6ee111",
-      "image_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-6689f3968a6ee111",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: more pics of suitscar last night ✨",
-          "title_zh": "X 发帖 @laurogeitabat：昨晚 suitscar 的更多照片 ✨",
-          "summary": "more pics of suitscar last night ✨ https://t.co/H9pPBFVX1x",
-          "summary_zh": "昨晚 suitscar 的更多照片 ✨",
-          "url": "https://x.com/laurogeitabat/status/2132075120025862601",
-          "published_at": "2026-12-13T11:28:15Z",
-          "image_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
-          "heat_contribution": 6.9484,
-          "metrics": {
-            "likes": 1715,
-            "retweets": 239,
-            "replies": 0,
-            "quotes": 0,
-            "views": 11916,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 37,
-      "heat": 37,
       "source_labels": [
         "粉"
       ],
@@ -2883,6 +2661,64 @@
       }
     },
     {
+      "event_id": "evt-2026-12-13-1bbbe5083d52",
+      "rule_id": null,
+      "hot_word_zh": "昨晚 suitscar 的更多照片 ✨",
+      "hot_word_en": "more pics of suitscar last night ✨",
+      "first_seen_at": "2026-12-13T11:28:15Z",
+      "last_seen_at": "2026-12-13T11:28:15Z",
+      "anchor_item_id": "piasnews-social-6689f3968a6ee111",
+      "image_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
+      "video_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-6689f3968a6ee111",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: more pics of suitscar last night ✨",
+          "title_zh": "X 发帖 @laurogeitabat：昨晚 suitscar 的更多照片 ✨",
+          "summary": "more pics of suitscar last night ✨ https://t.co/H9pPBFVX1x",
+          "summary_zh": "昨晚 suitscar 的更多照片 ✨",
+          "url": "https://x.com/laurogeitabat/status/2132075120025862601",
+          "published_at": "2026-12-13T11:28:15Z",
+          "image_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
+          "heat_contribution": 6.1387,
+          "metrics": {
+            "likes": 1715,
+            "retweets": 239,
+            "replies": 0,
+            "quotes": 0,
+            "views": 11916,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 33,
+      "heat": 33,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
       "event_id": "evt-2026-12-14-a5e9f745a64d",
       "rule_id": null,
       "hot_word_zh": "“F1 发布会时 O2 场馆座无虚席，但看到全场都是 McLaren 车迷，那完全是另一回事。",
@@ -2941,64 +2777,6 @@
       }
     },
     {
-      "event_id": "evt-2026-12-13-5fe66908564a",
-      "rule_id": null,
-      "hot_word_zh": "oscar 和团队成员在猜哪个杯子会先被倒满！",
-      "hot_word_en": "oscar and team members guessing which glass would be filled first!",
-      "first_seen_at": "2026-12-13T11:26:46Z",
-      "last_seen_at": "2026-12-13T11:26:46Z",
-      "anchor_item_id": "piasnews-social-df0169fef7430287",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2132074729246789632/vid/avc1/320x568/clmth_ewG4m4gU3e.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132074729246789632/img/WnOyv1rW1XVjve6p.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-df0169fef7430287",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: oscar and team members guessing which glass would be filled first!",
-          "title_zh": "X 发帖 @laurogeitabat：oscar 和团队成员在猜哪个杯子会先被倒满！",
-          "summary": "oscar and team members guessing which glass would be filled first! https://t.co/ldd6vX6vDm",
-          "summary_zh": "oscar 和团队成员在猜哪个杯子会先被倒满！",
-          "url": "https://x.com/laurogeitabat/status/2132074747705934010",
-          "published_at": "2026-12-13T11:26:46Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2132074729246789632/vid/avc1/320x568/clmth_ewG4m4gU3e.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132074729246789632/img/WnOyv1rW1XVjve6p.jpg",
-          "heat_contribution": 5.9418,
-          "metrics": {
-            "likes": 636,
-            "retweets": 35,
-            "replies": 2,
-            "quotes": 0,
-            "views": 13163,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 32,
-      "heat": 32,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
       "event_id": "evt-2026-12-13-9896b71a1918",
       "rule_id": null,
       "hot_word_zh": "oscar 和 lando 昨晚登台 😮‍💨",
@@ -3033,64 +2811,6 @@
             "replies": 0,
             "quotes": 0,
             "views": 9076,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 32,
-      "heat": 32,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-13-c8f57f73eb99-c8f57f73",
-      "rule_id": null,
-      "hot_word_zh": "lando：“女士们先生们，我们有活要干了” oscar：“而且我俩都快不行了，这挺好”…",
-      "hot_word_en": "lando: \"we got work to do ladies and gents\" oscar: \"we're also both dying so that's good\" so real of them bec…",
-      "first_seen_at": "2026-12-15T00:26:25Z",
-      "last_seen_at": "2026-12-15T00:26:25Z",
-      "anchor_item_id": "piasnews-social-0a4050087ba8fc75",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2132616526708838400/vid/avc1/320x568/O-RxnEkQ8SnFeGSa.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132616526708838400/img/SAsqpmM6RpP781eU.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-0a4050087ba8fc75",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: lando: \"we got work to do ladies and gents\" oscar: \"we're also both dying so that's good\" so re…",
-          "title_zh": "X 发帖 @laurogeitabat：lando：“女士们先生们，我们有活要干了” oscar：“而且我俩都快不行了，这挺好” 太真实了，因为我一去度假就生病，我的身体觉得不用再保持警觉了 😭😭",
-          "summary": "lando: \"we got work to do ladies and gents\" oscar: \"we're also both dying so that's good\" so real of them because i also get sick as soon as i go on holiday and my body doesn't feel like it needs to be alert anymore 😭😭 https://t.co/lHxwUt6nUN",
-          "summary_zh": "lando：“女士们先生们，我们有活要干了” oscar：“而且我俩都快不行了，这挺好” 太真实了，因为我一去度假就生病，我的身体觉得不用再保持警觉了 😭😭",
-          "url": "https://x.com/laurogeitabat/status/2132633341656481907",
-          "published_at": "2026-12-15T00:26:25Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2132616526708838400/vid/avc1/320x568/O-RxnEkQ8SnFeGSa.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132616526708838400/img/SAsqpmM6RpP781eU.jpg",
-          "heat_contribution": 5.9949,
-          "metrics": {
-            "likes": 400,
-            "retweets": 44,
-            "replies": 0,
-            "quotes": 0,
-            "views": 4585,
             "bookmarks": 0
           }
         }
@@ -3381,6 +3101,64 @@
             "replies": 1,
             "quotes": 0,
             "views": 3217,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 32,
+      "heat": 32,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-15-ce2eaab65c35",
+      "rule_id": null,
+      "hot_word_zh": "lando：“女士们先生们，我们有活要干了” oscar：“而且我俩都快不行了，这挺好”…",
+      "hot_word_en": "lando: \"we got work to do ladies and gents\" oscar: \"we're also both dying so that's good\" so real of them bec…",
+      "first_seen_at": "2026-12-15T00:26:25Z",
+      "last_seen_at": "2026-12-15T00:26:25Z",
+      "anchor_item_id": "piasnews-social-0a4050087ba8fc75",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2132616526708838400/vid/avc1/320x568/O-RxnEkQ8SnFeGSa.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132616526708838400/img/SAsqpmM6RpP781eU.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-0a4050087ba8fc75",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: lando: \"we got work to do ladies and gents\" oscar: \"we're also both dying so that's good\" so re…",
+          "title_zh": "X 发帖 @laurogeitabat：lando：“女士们先生们，我们有活要干了” oscar：“而且我俩都快不行了，这挺好” 太真实了，因为我一去度假就生病，我的身体觉得不用再保持警觉了 😭😭",
+          "summary": "lando: \"we got work to do ladies and gents\" oscar: \"we're also both dying so that's good\" so real of them because i also get sick as soon as i go on holiday and my body doesn't feel like it needs to be alert anymore 😭😭 https://t.co/lHxwUt6nUN",
+          "summary_zh": "lando：“女士们先生们，我们有活要干了” oscar：“而且我俩都快不行了，这挺好” 太真实了，因为我一去度假就生病，我的身体觉得不用再保持警觉了 😭😭",
+          "url": "https://x.com/laurogeitabat/status/2132633341656481907",
+          "published_at": "2026-12-15T00:26:25Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2132616526708838400/vid/avc1/320x568/O-RxnEkQ8SnFeGSa.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132616526708838400/img/SAsqpmM6RpP781eU.jpg",
+          "heat_contribution": 5.9949,
+          "metrics": {
+            "likes": 400,
+            "retweets": 44,
+            "replies": 0,
+            "quotes": 0,
+            "views": 4585,
             "bookmarks": 0
           }
         }
@@ -3869,6 +3647,64 @@
       }
     },
     {
+      "event_id": "evt-2026-12-13-5fe66908564a",
+      "rule_id": null,
+      "hot_word_zh": "oscar 和团队成员在猜哪个杯子会先被倒满！",
+      "hot_word_en": "oscar and team members guessing which glass would be filled first!",
+      "first_seen_at": "2026-12-13T11:26:46Z",
+      "last_seen_at": "2026-12-13T11:26:46Z",
+      "anchor_item_id": "piasnews-social-df0169fef7430287",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2132074729246789632/vid/avc1/320x568/clmth_ewG4m4gU3e.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132074729246789632/img/WnOyv1rW1XVjve6p.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-df0169fef7430287",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: oscar and team members guessing which glass would be filled first!",
+          "title_zh": "X 发帖 @laurogeitabat：oscar 和团队成员在猜哪个杯子会先被倒满！",
+          "summary": "oscar and team members guessing which glass would be filled first! https://t.co/ldd6vX6vDm",
+          "summary_zh": "oscar 和团队成员在猜哪个杯子会先被倒满！",
+          "url": "https://x.com/laurogeitabat/status/2132074747705934010",
+          "published_at": "2026-12-13T11:26:46Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2132074729246789632/vid/avc1/320x568/clmth_ewG4m4gU3e.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132074729246789632/img/WnOyv1rW1XVjve6p.jpg",
+          "heat_contribution": 5.1342,
+          "metrics": {
+            "likes": 636,
+            "retweets": 35,
+            "replies": 2,
+            "quotes": 0,
+            "views": 13163,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 28,
+      "heat": 28,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
       "event_id": "evt-2026-12-13-f5b6eed70c80",
       "rule_id": null,
       "hot_word_zh": "顺便说一句，我给他看了这个包里装的东西，他笑了笑说“不错”",
@@ -3927,64 +3763,6 @@
       }
     },
     {
-      "event_id": "evt-2026-12-12-8a1788a48d5c",
-      "rule_id": null,
-      "hot_word_zh": "请愿被驳回了，所以 McLaren 最终在车队积分榜上正式排名第4。",
-      "hot_word_en": "the petition has been rejected, so mclaren officially ends up p4 in the constructors' championship.",
-      "first_seen_at": "2026-12-12T10:42:22Z",
-      "last_seen_at": "2026-12-12T10:42:22Z",
-      "anchor_item_id": "piasnews-social-4c1718ac7522d9c9",
-      "image_url": "https://pbs.twimg.com/media/HZVS7llWAAAPYM0.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HZVS7llWAAAPYM0.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-4c1718ac7522d9c9",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: the petition has been rejected, so mclaren officially ends up p4 in the constructors' champions…",
-          "title_zh": "X 发帖 @laurogeitabat：请愿被驳回了，所以 McLaren 最终在车队积分榜上正式排名第4。",
-          "summary": "the petition has been rejected, so mclaren officially ends up p4 in the constructors' championship. https://t.co/oEMJjBtfop",
-          "summary_zh": "请愿被驳回了，所以 McLaren 最终在车队积分榜上正式排名第4。",
-          "url": "https://x.com/laurogeitabat/status/2131701186315047007",
-          "published_at": "2026-12-12T10:42:22Z",
-          "image_url": "https://pbs.twimg.com/media/HZVS7llWAAAPYM0.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZVS7llWAAAPYM0.jpg",
-          "heat_contribution": 4.7965,
-          "metrics": {
-            "likes": 475,
-            "retweets": 26,
-            "replies": 1,
-            "quotes": 0,
-            "views": 7043,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 26,
-      "heat": 26,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
       "event_id": "evt-2026-12-14-c6643f818b60",
       "rule_id": null,
       "hot_word_zh": "Oscar 谈到他本赛季最后三场比赛 🥹",
@@ -4027,64 +3805,6 @@
       "media_heat": 0,
       "fan_heat": 26,
       "heat": 26,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-12-8e68711cc265",
-      "rule_id": null,
-      "hot_word_zh": "已确认我们在2026年车队锦标赛中获得P4。阅读完整车队声明 ➡️",
-      "hot_word_en": "We have been confirmed to have finished P4 in the 2026 Constructors’ Championship.",
-      "first_seen_at": "2026-12-12T12:14:43Z",
-      "last_seen_at": "2026-12-12T12:14:43Z",
-      "anchor_item_id": "piasnews-social-972fc20fec8f9b37",
-      "image_url": null,
-      "video_url": null,
-      "video_poster_url": null,
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-972fc20fec8f9b37",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X repost from @laurogeitabat: RT @McLarenF1: We have been confirmed to have finished P4 in the 2026 Constructors’ Championshi…",
-          "title_zh": "X 转帖 @laurogeitabat：RT @McLarenF1：已确认我们在2026年车队锦标赛中获得P4。阅读完整车队声明 ➡️",
-          "summary": "RT @McLarenF1: We have been confirmed to have finished P4 in the 2026 Constructors’ Championship. Read the full team statement ➡️ https:/…",
-          "summary_zh": "RT @McLarenF1：已确认我们在2026年车队锦标赛中获得P4。阅读完整车队声明 ➡️",
-          "url": "https://x.com/laurogeitabat/status/2131724426118881492",
-          "published_at": "2026-12-12T12:14:43Z",
-          "image_url": null,
-          "video_url": null,
-          "video_poster_url": null,
-          "heat_contribution": 4.3887,
-          "metrics": {
-            "likes": 0,
-            "retweets": 198,
-            "replies": 0,
-            "quotes": 0,
-            "views": 169,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 24,
-      "heat": 24,
       "source_labels": [
         "粉"
       ],
