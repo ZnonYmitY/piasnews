@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T06:19:47.076192Z",
+  "generated_at": "2026-12-16T09:20:39.253748Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
@@ -35,7 +35,7 @@
           "image_url": "https://cdn2.webtech360.com/img/news/1226/oscar-piastris-latest-verified-update-abu-dhabi_tr7jpqaa.webp",
           "video_url": null,
           "video_poster_url": "https://cdn2.webtech360.com/img/news/1226/oscar-piastris-latest-verified-update-abu-dhabi_tr7jpqaa.webp",
-          "heat_contribution": 0.75,
+          "heat_contribution": 0.45,
           "metrics": {}
         },
         {
@@ -142,9 +142,9 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 22,
+      "media_heat": 19,
       "fan_heat": 0,
-      "heat": 22,
+      "heat": 19,
       "source_labels": [
         "媒"
       ],
@@ -165,7 +165,7 @@
       "rank": 1
     },
     {
-      "event_id": "evt-2026-12-13-c8f57f73eb99",
+      "event_id": "evt-2026-12-13-c8f57f73eb99-c8f57f73",
       "rule_id": null,
       "hot_word_zh": "Lando 和 Oscar 🤝 正在追赶 Kimi 的 Mercedes！😮‍💨 #F1",
       "hot_word_en": "Lando and Oscar 🤝 chasing down Kimi's Mercedes! 😮‍💨 #F1",
@@ -275,6 +275,85 @@
       "rank": 3
     },
     {
+      "event_id": "evt-2026-12-13-4e175f50d34e",
+      "rule_id": null,
+      "hot_word_zh": "今天又一张Oscar在伦敦与粉丝的合照！他正在忙着买圣诞礼物😭",
+      "hot_word_en": "another pic of oscar with a fan in london today! he's on christmas shopping duties 😭 📸: beerlan…",
+      "first_seen_at": "2026-12-13T17:54:29Z",
+      "last_seen_at": "2026-12-13T19:21:17Z",
+      "anchor_item_id": "piasnews-social-fc0f00c49dbe6fef",
+      "image_url": "https://pbs.twimg.com/media/HZcTSWgXsAAL-wD.jpg",
+      "video_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HZcTSWgXsAAL-wD.jpg",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-social-fc0f00c49dbe6fef",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: another pic of oscar with a fan in london today! he's on christmas shopping duties 😭 📸: beerlan…",
+          "title_zh": "X 发帖 @laurogeitabat：今天又一张Oscar在伦敦与粉丝的合照！他正在忙着买圣诞礼物😭 📸: beerlanguage",
+          "summary": "another pic of oscar with a fan in london today! he's on christmas shopping duties 😭 📸: beerlanguage https://t.co/M7lUbDoDyh",
+          "summary_zh": "今天又一张Oscar在伦敦与粉丝的合照！他正在忙着买圣诞礼物😭 📸: beerlanguage",
+          "url": "https://x.com/laurogeitabat/status/2132194162858709212",
+          "published_at": "2026-12-13T19:21:17Z",
+          "image_url": "https://pbs.twimg.com/media/HZcTSWgXsAAL-wD.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HZcTSWgXsAAL-wD.jpg",
+          "heat_contribution": 5.6347,
+          "metrics": {
+            "likes": 1108,
+            "retweets": 71,
+            "replies": 1,
+            "quotes": 0,
+            "views": 14185,
+            "bookmarks": 0
+          }
+        },
+        {
+          "item_id": "piasnews-social-f556484c8517863e",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: oscar was spotted by a fan today 🥰 📸: ikissyharry",
+          "title_zh": "X 发帖 @laurogeitabat：oscar 今天被一位粉丝偶遇了 🥰 📸：ikissyharry",
+          "summary": "oscar was spotted by a fan today 🥰 📸: ikissyharry https://t.co/z28PyFPFip",
+          "summary_zh": "oscar 今天被一位粉丝偶遇了 🥰 📸：ikissyharry",
+          "url": "https://x.com/laurogeitabat/status/2132172320089194612",
+          "published_at": "2026-12-13T17:54:29Z",
+          "image_url": "https://pbs.twimg.com/media/HZb_bIbXcAAlO6t.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HZb_bIbXcAAlO6t.jpg",
+          "heat_contribution": 4.6212,
+          "metrics": {
+            "likes": 411,
+            "retweets": 23,
+            "replies": 1,
+            "quotes": 0,
+            "views": 4310,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 40,
+      "heat": 40,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 4
+    },
+    {
       "event_id": "evt-2026-12-06-e992ad55d71b",
       "rule_id": null,
       "hot_word_zh": "Lando Norris分享关于Oscar Piastri的暖心留言，想一起白头到老",
@@ -319,7 +398,7 @@
           "image_url": "https://cdn2.webtech360.com/img/news/1226/who-is-oscar-piastri-a-quick-guide-to-the_y0c0yire.webp",
           "video_url": null,
           "video_poster_url": "https://cdn2.webtech360.com/img/news/1226/who-is-oscar-piastri-a-quick-guide-to-the_y0c0yire.webp",
-          "heat_contribution": 0.75,
+          "heat_contribution": 0.45,
           "metrics": {}
         },
         {
@@ -630,9 +709,9 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 40,
+      "media_heat": 39,
       "fan_heat": 0,
-      "heat": 40,
+      "heat": 39,
       "source_labels": [
         "媒"
       ],
@@ -640,85 +719,6 @@
         "official": 0,
         "media": 17,
         "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 4
-    },
-    {
-      "event_id": "evt-2026-12-13-4e175f50d34e",
-      "rule_id": null,
-      "hot_word_zh": "今天又一张Oscar在伦敦与粉丝的合照！他正在忙着买圣诞礼物😭",
-      "hot_word_en": "another pic of oscar with a fan in london today! he's on christmas shopping duties 😭 📸: beerlan…",
-      "first_seen_at": "2026-12-13T17:54:29Z",
-      "last_seen_at": "2026-12-13T19:21:17Z",
-      "anchor_item_id": "piasnews-social-fc0f00c49dbe6fef",
-      "image_url": "https://pbs.twimg.com/media/HZcTSWgXsAAL-wD.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HZcTSWgXsAAL-wD.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-social-fc0f00c49dbe6fef",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: another pic of oscar with a fan in london today! he's on christmas shopping duties 😭 📸: beerlan…",
-          "title_zh": "X 发帖 @laurogeitabat：今天又一张Oscar在伦敦与粉丝的合照！他正在忙着买圣诞礼物😭 📸: beerlanguage",
-          "summary": "another pic of oscar with a fan in london today! he's on christmas shopping duties 😭 📸: beerlanguage https://t.co/M7lUbDoDyh",
-          "summary_zh": "今天又一张Oscar在伦敦与粉丝的合照！他正在忙着买圣诞礼物😭 📸: beerlanguage",
-          "url": "https://x.com/laurogeitabat/status/2132194162858709212",
-          "published_at": "2026-12-13T19:21:17Z",
-          "image_url": "https://pbs.twimg.com/media/HZcTSWgXsAAL-wD.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZcTSWgXsAAL-wD.jpg",
-          "heat_contribution": 5.6347,
-          "metrics": {
-            "likes": 1108,
-            "retweets": 71,
-            "replies": 1,
-            "quotes": 0,
-            "views": 14185,
-            "bookmarks": 0
-          }
-        },
-        {
-          "item_id": "piasnews-social-f556484c8517863e",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: oscar was spotted by a fan today 🥰 📸: ikissyharry",
-          "title_zh": "X 发帖 @laurogeitabat：oscar 今天被一位粉丝偶遇了 🥰 📸：ikissyharry",
-          "summary": "oscar was spotted by a fan today 🥰 📸: ikissyharry https://t.co/z28PyFPFip",
-          "summary_zh": "oscar 今天被一位粉丝偶遇了 🥰 📸：ikissyharry",
-          "url": "https://x.com/laurogeitabat/status/2132172320089194612",
-          "published_at": "2026-12-13T17:54:29Z",
-          "image_url": "https://pbs.twimg.com/media/HZb_bIbXcAAlO6t.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZb_bIbXcAAlO6t.jpg",
-          "heat_contribution": 4.6212,
-          "metrics": {
-            "likes": 411,
-            "retweets": 23,
-            "replies": 1,
-            "quotes": 0,
-            "views": 4310,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 40,
-      "heat": 40,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
       },
       "pinned_rank": null,
       "hidden": false,
@@ -1029,88 +1029,6 @@
       "rank": 8
     },
     {
-      "event_id": "evt-2026-12-10-9e73e599c0b1-0f6ebf17",
-      "rule_id": null,
-      "hot_word_zh": "Max Verstappen 被告知，他在对阵 Oscar Piastri 时证明了自己能…",
-      "hot_word_en": "Max Verstappen told he proved versus Oscar Piastri he can survive ‘total war’ at 24 Hours of Daytona",
-      "first_seen_at": "2026-12-10T18:00:00Z",
-      "last_seen_at": "2026-12-13T09:34:22Z",
-      "anchor_item_id": "piasnews-64c9e4b4e308967b",
-      "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111687315203.jpg",
-      "video_url": null,
-      "video_poster_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111687315203.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-c1ac75e0eda41fa6",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "懂球帝",
-          "title": "Piastri tipped to gain from Gianpiero Lambiase as McLaren sign Verstappen's engineer",
-          "title_zh": "McLaren 签下 Verstappen 的工程师，Piastri 有望从 Gianpiero Lambiase 身上获益",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
-          "url": "https://m.dongqiudi.com/en/news/413981",
-          "published_at": "2026-12-13T09:34:22Z",
-          "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111687315203.jpg",
-          "video_url": null,
-          "video_poster_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111687315203.jpg",
-          "heat_contribution": 0.2,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-0d05480856d84adb",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "F1 Oversteer",
-          "title": "Oscar Piastri told Gianpiero Lambiase will make him ‘better’ at racing Max Verstappen",
-          "title_zh": "Oscar Piastri 被告知 Gianpiero Lambiase 会让他在与 Max Verstappen 的竞争中变得“更强”",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
-          "url": "https://www.f1oversteer.com/news/oscar-piastri-told-gianpiero-lambiase-will-make-him-better-at-racing-max-verstappen/",
-          "published_at": "2026-12-13T09:00:00Z",
-          "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-1724598475-2048x1365.jpg",
-          "video_url": null,
-          "video_poster_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-1724598475-2048x1365.jpg",
-          "heat_contribution": 0.2,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-64c9e4b4e308967b",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "F1 Oversteer",
-          "title": "Max Verstappen told he proved versus Oscar Piastri he can survive ‘total war’ at 24 Hours of Daytona",
-          "title_zh": "Max Verstappen 被告知，他在对阵 Oscar Piastri 时证明了自己能在戴通纳24小时耐力赛的“全面战争”中生存下来",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
-          "url": "https://www.f1oversteer.com/news/max-verstappen-told-he-proved-versus-oscar-piastri-he-can-survive-total-war-at-24-hours-of-daytona/",
-          "published_at": "2026-12-10T18:00:00Z",
-          "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2308111702-2048x1463.jpg",
-          "video_url": null,
-          "video_poster_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2308111702-2048x1463.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 12,
-      "fan_heat": 0,
-      "heat": 12,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 2,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 9
-    },
-    {
       "event_id": "evt-2026-12-13-98503a460875",
       "rule_id": null,
       "hot_word_zh": "Oscar Piastri 获得关键的 F1 职业生涯建议：“开始四处看看”",
@@ -1169,6 +1087,54 @@
       "source_counts": {
         "official": 0,
         "media": 2,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 9
+    },
+    {
+      "event_id": "evt-2026-12-15-5dd30e3e1212",
+      "rule_id": null,
+      "hot_word_zh": "Oscar Piastri解释为何他不会遭遇“Lewis Hamilton”式的F1命运",
+      "hot_word_en": "Oscar Piastri explains why he will not suffer 'Lewis Hamilton' F1 fate",
+      "first_seen_at": "2026-12-15T05:30:00Z",
+      "last_seen_at": "2026-12-15T05:30:00Z",
+      "anchor_item_id": "piasnews-b02ac8e139f291f4",
+      "image_url": "https://cdn.racingnews365.com/2026/XPB_1374237_HiRes.jpg?v=1796474503&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369",
+      "video_url": null,
+      "video_poster_url": "https://cdn.racingnews365.com/2026/XPB_1374237_HiRes.jpg?v=1796474503&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-b02ac8e139f291f4",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "RacingNews365",
+          "title": "Oscar Piastri explains why he will not suffer 'Lewis Hamilton' F1 fate",
+          "title_zh": "Oscar Piastri解释为何他不会遭遇“Lewis Hamilton”式的F1命运",
+          "summary": "Team or car-performance item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "url": "https://racingnews365.com/oscar-piastri-explains-why-he-will-not-suffer-lewis-hamilton-f1-fate",
+          "published_at": "2026-12-15T05:30:00Z",
+          "image_url": "https://cdn.racingnews365.com/2026/XPB_1374237_HiRes.jpg?v=1796474503&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369",
+          "video_url": null,
+          "video_poster_url": "https://cdn.racingnews365.com/2026/XPB_1374237_HiRes.jpg?v=1796474503&width=1200&height=630&quality=75&crop=5185%2C2722%2C0%2C369",
+          "heat_contribution": 0.45,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 10,
+      "fan_heat": 0,
+      "heat": 10,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 1,
         "fan": 0
       },
       "pinned_rank": null,
