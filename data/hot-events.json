@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T10:01:16.432981Z",
+  "generated_at": "2026-12-16T12:21:33.431284Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
@@ -165,7 +165,7 @@
       "rank": 1
     },
     {
-      "event_id": "evt-2026-12-13-c8f57f73eb99",
+      "event_id": "evt-2026-12-13-c8f57f73eb99-c8f57f73",
       "rule_id": null,
       "hot_word_zh": "Lando 和 Oscar 🤝 正在追赶 Kimi 的 Mercedes！😮‍💨 #F1",
       "hot_word_en": "Lando and Oscar 🤝 chasing down Kimi's Mercedes! 😮‍💨 #F1",
@@ -735,7 +735,7 @@
           "image_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F04%2F07200451%2Fgeorge-russell-oscar-piastri-mclaren-planetf1.jpg",
           "video_url": null,
           "video_poster_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F04%2F07200451%2Fgeorge-russell-oscar-piastri-mclaren-planetf1.jpg",
-          "heat_contribution": 0.45,
+          "heat_contribution": 0.2,
           "metrics": {}
         },
         {
@@ -774,9 +774,9 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 18,
+      "media_heat": 16,
       "fan_heat": 0,
-      "heat": 18,
+      "heat": 16,
       "source_labels": [
         "媒"
       ],
@@ -794,7 +794,7 @@
       "rule_id": null,
       "hot_word_zh": "Piastri在阿布扎比无线电爆发：“别跟我说没用的废话，让我到前面去”",
       "hot_word_en": "Piastri radio outburst at Abu Dhabi: \"stop telling me useless sh*t and get me in front\"",
-      "first_seen_at": "2026-12-09T11:02:12Z",
+      "first_seen_at": "2026-12-09T15:26:21Z",
       "last_seen_at": "2026-12-15T21:00:24Z",
       "anchor_item_id": "piasnews-8f574e50300e512c",
       "image_url": "https://deweb-519a7.b-cdn.net/post-images/b5b89278-bbf5-42f6-ad7d-046c9175030a.jpeg",
@@ -870,30 +870,6 @@
           "video_poster_url": "https://foro3d.com/2026/diciembre/imagenes/piastri-la-parada-tardia-en-abu-dhabi-le-costo-su-opcion-de-victoria.webp",
           "heat_contribution": 0.0,
           "metrics": {}
-        },
-        {
-          "item_id": "piasnews-social-b811334877a28b82",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: pookieing in abu dhabi 🥰",
-          "title_zh": "X 发帖 @laurogeitabat：在阿布扎比撒娇 🥰",
-          "summary": "pookieing in abu dhabi 🥰 https://t.co/KlkaAaDs1B",
-          "summary_zh": "在阿布扎比撒娇 🥰",
-          "url": "https://x.com/laurogeitabat/status/2130619011738083577",
-          "published_at": "2026-12-09T11:02:12Z",
-          "image_url": "https://pbs.twimg.com/media/HZF6srhX0AAEPZD.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZF6srhX0AAEPZD.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {
-            "likes": 1319,
-            "retweets": 127,
-            "replies": 0,
-            "quotes": 0,
-            "views": 9111,
-            "bookmarks": 0
-          }
         }
       ],
       "official_heat": 0,
@@ -906,110 +882,11 @@
       "source_counts": {
         "official": 0,
         "media": 4,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 7
-    },
-    {
-      "event_id": "evt-2026-12-10-9e73e599c0b1",
-      "rule_id": null,
-      "hot_word_zh": "Juan Pablo Montoya 看到明确迹象：Lando Norris 希望 Max…",
-      "hot_word_en": "Juan Pablo Montoya saw clear sign Lando Norris wanted Max Verstappen to beat Oscar Piastri in Abu Dhabi",
-      "first_seen_at": "2026-12-10T09:00:00Z",
-      "last_seen_at": "2026-12-13T11:05:08Z",
-      "anchor_item_id": "piasnews-8ac8b6a390c7fe30",
-      "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111686974934.jpg",
-      "video_url": null,
-      "video_poster_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111686974934.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-7dccc81a1eae1ef8",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "懂球帝",
-          "title": "Montoya questions Norris defence as Verstappen beats Piastri in Abu Dhabi",
-          "title_zh": "Montoya 质疑 Norris 的防守，Verstappen 在 Abu Dhabi 击败 Piastri",
-          "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
-          "url": "https://m.dongqiudi.com/en/news/414469",
-          "published_at": "2026-12-13T11:05:08Z",
-          "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111686974934.jpg",
-          "video_url": null,
-          "video_poster_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111686974934.jpg",
-          "heat_contribution": 0.2,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-8ac8b6a390c7fe30",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "F1 Oversteer",
-          "title": "Juan Pablo Montoya saw clear sign Lando Norris wanted Max Verstappen to beat Oscar Piastri in Abu Dhabi",
-          "title_zh": "Juan Pablo Montoya 看到明确迹象：Lando Norris 希望 Max Verstappen 在阿布扎比击败 Oscar Piastri",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
-          "url": "https://www.f1oversteer.com/news/juan-pablo-montoya-saw-clear-sign-lando-norris-wanted-max-verstappen-to-beat-oscar-piastri-in-abu-dhabi/",
-          "published_at": "2026-12-13T11:00:00Z",
-          "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2306301472-2048x1365.jpg",
-          "video_url": null,
-          "video_poster_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2306301472-2048x1365.jpg",
-          "heat_contribution": 0.2,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-a4ef441a43589128",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "懂球帝",
-          "title": "Verstappen beats Piastri in Abu Dhabi finale with last-lap pass",
-          "title_zh": "Verstappen在阿布扎比收官战最后一圈超越Piastri夺冠",
-          "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
-          "url": "https://m.dongqiudi.com/en/news/385211",
-          "published_at": "2026-12-10T09:19:23Z",
-          "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111688215180.jpg",
-          "video_url": null,
-          "video_poster_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG111688215180.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-90d39f46fbe5ece9",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "F1 Oversteer",
-          "title": "Max Verstappen made one thing ‘crystal clear’ against Oscar Piastri in Abu Dhabi, says F1 pundit",
-          "title_zh": "F1评论员称，Max Verstappen在阿布扎比对Oscar Piastri把一件事“说得明明白白”",
-          "summary": "Quote or interview-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的引述或采访相关内容。",
-          "url": "https://www.f1oversteer.com/news/max-verstappen-made-one-thing-crystal-clear-against-oscar-piastri-in-abu-dhabi-says-f1-pundit/",
-          "published_at": "2026-12-10T09:00:00Z",
-          "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2308538376-1-2048x1365.jpg",
-          "video_url": null,
-          "video_poster_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2308538376-1-2048x1365.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 12,
-      "fan_heat": 0,
-      "heat": 12,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 2,
         "fan": 0
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 8
+      "rank": 7
     },
     {
       "event_id": "evt-2026-12-13-98503a460875",
@@ -1074,7 +951,7 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 9
+      "rank": 8
     },
     {
       "event_id": "evt-2026-12-15-5dd30e3e1212",
@@ -1122,10 +999,58 @@
       },
       "pinned_rank": null,
       "hidden": false,
+      "rank": 9
+    },
+    {
+      "event_id": "evt-2026-12-15-b529595ed668",
+      "rule_id": null,
+      "hot_word_zh": "六场比赛中的四条获胜赛道：Piastri在F1 2027年反弹机会背后的数字",
+      "hot_word_en": "Four winning circuits in six races: The numbers behind Piastri’s opportunity to bounce back in F1 2027",
+      "first_seen_at": "2026-12-15T05:00:02Z",
+      "last_seen_at": "2026-12-15T05:00:02Z",
+      "anchor_item_id": "piasnews-a3df070d6037cab4",
+      "image_url": "https://grandepremio.com/wp-content/uploads/2026/12/f1-2026-testes-pos-temporada-dia-01-pirelli-11-1200x630.jpg",
+      "video_url": null,
+      "video_poster_url": "https://grandepremio.com/wp-content/uploads/2026/12/f1-2026-testes-pos-temporada-dia-01-pirelli-11-1200x630.jpg",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-a3df070d6037cab4",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Grande Prêmio",
+          "title": "Four winning circuits in six races: The numbers behind Piastri’s opportunity to bounce back in F1 2027",
+          "title_zh": "六场比赛中的四条获胜赛道：Piastri在F1 2027年反弹机会背后的数字",
+          "summary": "Race-week or performance-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的关于比赛周或性能的条目。",
+          "url": "https://grandepremio.com/en/f1/four-winning-circuits-in-six-races-the-numbers-behind-piastris-opportunity-to-bounce-back-in-f1-2027/",
+          "published_at": "2026-12-15T05:00:02Z",
+          "image_url": "https://grandepremio.com/wp-content/uploads/2026/12/f1-2026-testes-pos-temporada-dia-01-pirelli-11-1200x630.jpg",
+          "video_url": null,
+          "video_poster_url": "https://grandepremio.com/wp-content/uploads/2026/12/f1-2026-testes-pos-temporada-dia-01-pirelli-11-1200x630.jpg",
+          "heat_contribution": 0.45,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 10,
+      "fan_heat": 0,
+      "heat": 10,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 1,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
       "rank": 10
     }
   ],
-  "review_needed_count": 40,
+  "review_needed_count": 38,
   "review_needed_events": [
     {
       "event_id": "evt-2026-12-13-b959e633a9b1",
@@ -1770,64 +1695,6 @@
       "media_heat": 0,
       "fan_heat": 34,
       "heat": 34,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-13-1bbbe5083d52",
-      "rule_id": null,
-      "hot_word_zh": "昨晚 suitscar 的更多照片 ✨",
-      "hot_word_en": "more pics of suitscar last night ✨",
-      "first_seen_at": "2026-12-13T11:28:15Z",
-      "last_seen_at": "2026-12-13T11:28:15Z",
-      "anchor_item_id": "piasnews-social-6689f3968a6ee111",
-      "image_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-6689f3968a6ee111",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: more pics of suitscar last night ✨",
-          "title_zh": "X 发帖 @laurogeitabat：昨晚 suitscar 的更多照片 ✨",
-          "summary": "more pics of suitscar last night ✨ https://t.co/H9pPBFVX1x",
-          "summary_zh": "昨晚 suitscar 的更多照片 ✨",
-          "url": "https://x.com/laurogeitabat/status/2132075120025862601",
-          "published_at": "2026-12-13T11:28:15Z",
-          "image_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HZanA2fXIAE86Fu.jpg",
-          "heat_contribution": 6.1387,
-          "metrics": {
-            "likes": 1715,
-            "retweets": 239,
-            "replies": 0,
-            "quotes": 0,
-            "views": 11916,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 33,
-      "heat": 33,
       "source_labels": [
         "粉"
       ],
@@ -2864,64 +2731,6 @@
             "replies": 0,
             "quotes": 0,
             "views": 5561,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 28,
-      "heat": 28,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-13-5fe66908564a",
-      "rule_id": null,
-      "hot_word_zh": "oscar 和团队成员在猜哪个杯子会先被倒满！",
-      "hot_word_en": "oscar and team members guessing which glass would be filled first!",
-      "first_seen_at": "2026-12-13T11:26:46Z",
-      "last_seen_at": "2026-12-13T11:26:46Z",
-      "anchor_item_id": "piasnews-social-df0169fef7430287",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2132074729246789632/vid/avc1/320x568/clmth_ewG4m4gU3e.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132074729246789632/img/WnOyv1rW1XVjve6p.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-df0169fef7430287",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: oscar and team members guessing which glass would be filled first!",
-          "title_zh": "X 发帖 @laurogeitabat：oscar 和团队成员在猜哪个杯子会先被倒满！",
-          "summary": "oscar and team members guessing which glass would be filled first! https://t.co/ldd6vX6vDm",
-          "summary_zh": "oscar 和团队成员在猜哪个杯子会先被倒满！",
-          "url": "https://x.com/laurogeitabat/status/2132074747705934010",
-          "published_at": "2026-12-13T11:26:46Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2132074729246789632/vid/avc1/320x568/clmth_ewG4m4gU3e.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132074729246789632/img/WnOyv1rW1XVjve6p.jpg",
-          "heat_contribution": 5.1342,
-          "metrics": {
-            "likes": 636,
-            "retweets": 35,
-            "replies": 2,
-            "quotes": 0,
-            "views": 13163,
             "bookmarks": 0
           }
         }
