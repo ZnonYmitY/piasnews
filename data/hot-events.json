@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T06:22:57.131888Z",
+  "generated_at": "2026-12-17T09:24:04.951742Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
@@ -182,7 +182,7 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 6.0612,
+          "heat_contribution": 5.2531,
           "metrics": {
             "likes": 0,
             "retweets": 474,
@@ -195,8 +195,8 @@
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 45,
-      "heat": 45,
+      "fan_heat": 44,
+      "heat": 44,
       "source_labels": [
         "粉"
       ],
@@ -803,6 +803,54 @@
       "rank": 5
     },
     {
+      "event_id": "evt-2026-12-06-52e36c06bb51",
+      "rule_id": null,
+      "hot_word_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
+      "hot_word_en": "Oscar Piastri-related item discovered from public news metadata.",
+      "first_seen_at": "2026-12-15T21:00:24Z",
+      "last_seen_at": "2026-12-15T21:00:24Z",
+      "anchor_item_id": "piasnews-3a29ab4d6b6d8666",
+      "image_url": "https://deweb-519a7.b-cdn.net/post-images/b5b89278-bbf5-42f6-ad7d-046c9175030a.jpeg",
+      "video_url": null,
+      "video_poster_url": "https://deweb-519a7.b-cdn.net/post-images/b5b89278-bbf5-42f6-ad7d-046c9175030a.jpeg",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-3a29ab4d6b6d8666",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "roundtable.io",
+          "title": "Piastri Explodes in Abu Dhabi: “Stop Telling Me Useless Crap”",
+          "title_zh": "Piastri在阿布扎比爆发：“别再跟我说没用的废话”",
+          "summary": "Oscar Piastri-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
+          "url": "https://roundtable.io/sports/f1/news/piastri-explodes-in-abu-dhabi-stop-telling-me-useless-crap",
+          "published_at": "2026-12-15T21:00:24Z",
+          "image_url": "https://deweb-519a7.b-cdn.net/post-images/b5b89278-bbf5-42f6-ad7d-046c9175030a.jpeg",
+          "video_url": null,
+          "video_poster_url": "https://deweb-519a7.b-cdn.net/post-images/b5b89278-bbf5-42f6-ad7d-046c9175030a.jpeg",
+          "heat_contribution": 0.45,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 10,
+      "fan_heat": 0,
+      "heat": 10,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 1,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 6
+    },
+    {
       "event_id": "evt-2026-12-10-ef80cd318369",
       "rule_id": null,
       "hot_word_zh": "Verstappen 在第57圈超越 Piastri，McLaren 因 Norris 被…",
@@ -830,7 +878,7 @@
           "image_url": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-21-07-26-15-39-10-1.jpg",
           "video_url": null,
           "video_poster_url": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-21-07-26-15-39-10-1.jpg",
-          "heat_contribution": 0.75,
+          "heat_contribution": 0.45,
           "metrics": {}
         },
         {
@@ -847,71 +895,6 @@
           "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AJ9wY/s6/oscar-piastri-mclaren.jpg",
           "video_url": null,
           "video_poster_url": "https://cdn-1.motorsport.com/images/amp/0o5AJ9wY/s6/oscar-piastri-mclaren.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 13,
-      "fan_heat": 0,
-      "heat": 13,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 2,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 6
-    },
-    {
-      "event_id": "evt-2026-12-06-52e36c06bb51",
-      "rule_id": null,
-      "hot_word_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
-      "hot_word_en": "Oscar Piastri-related item discovered from public news metadata.",
-      "first_seen_at": "2026-12-10T09:14:05.002000Z",
-      "last_seen_at": "2026-12-15T21:00:24Z",
-      "anchor_item_id": "piasnews-3a29ab4d6b6d8666",
-      "image_url": "https://deweb-519a7.b-cdn.net/post-images/b5b89278-bbf5-42f6-ad7d-046c9175030a.jpeg",
-      "video_url": null,
-      "video_poster_url": "https://deweb-519a7.b-cdn.net/post-images/b5b89278-bbf5-42f6-ad7d-046c9175030a.jpeg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-3a29ab4d6b6d8666",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "roundtable.io",
-          "title": "Piastri Explodes in Abu Dhabi: “Stop Telling Me Useless Crap”",
-          "title_zh": "Piastri在阿布扎比爆发：“别再跟我说没用的废话”",
-          "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
-          "url": "https://roundtable.io/sports/f1/news/piastri-explodes-in-abu-dhabi-stop-telling-me-useless-crap",
-          "published_at": "2026-12-15T21:00:24Z",
-          "image_url": "https://deweb-519a7.b-cdn.net/post-images/b5b89278-bbf5-42f6-ad7d-046c9175030a.jpeg",
-          "video_url": null,
-          "video_poster_url": "https://deweb-519a7.b-cdn.net/post-images/b5b89278-bbf5-42f6-ad7d-046c9175030a.jpeg",
-          "heat_contribution": 0.45,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-2b33332d31622c73",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Formula Live Pulse",
-          "title": "Piastri's unheard Abu Dhabi radio: 'Get me in front'",
-          "title_zh": "Piastri未被播出的阿布扎比无线电：“让我到前面去”",
-          "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
-          "url": "https://blog.f1livepulse.com/piastri-abu-dhabi-radio-get-me-in-front",
-          "published_at": "2026-12-10T09:14:05.002000Z",
-          "image_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1796820696230-GettyImages-2308315391-1140x760.jpg.png?alt=media&token=244b66ee-db52-417d-9da2-e21664da1540",
-          "video_url": null,
-          "video_poster_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1796820696230-GettyImages-2308315391-1140x760.jpg.png?alt=media&token=244b66ee-db52-417d-9da2-e21664da1540",
           "heat_contribution": 0.0,
           "metrics": {}
         }
@@ -1149,64 +1132,6 @@
       "hidden": false
     },
     {
-      "event_id": "evt-2026-12-15-84ef9e7760c9",
-      "rule_id": null,
-      "hot_word_zh": "“你有 24 小时完全掌控 McLaren。你会改变什么？",
-      "hot_word_en": "\"you have full control of mclaren for 24 hours. what would you change?",
-      "first_seen_at": "2026-12-15T07:55:21Z",
-      "last_seen_at": "2026-12-15T07:55:21Z",
-      "anchor_item_id": "piasnews-social-d34ea1037cfc4145",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2132624563213049856/vid/avc1/320x568/WTaNya7a8chb60s_.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132624563213049856/img/lhq93_AenoDR4k3g.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-d34ea1037cfc4145",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: \"you have full control of mclaren for 24 hours. what would you change?\" oscar: \"lando would dri…",
-          "title_zh": "X 发帖 @laurogeitabat：“你有 24 小时完全掌控 McLaren。你会改变什么？” oscar：“lando 会去开 2008 年的车” 他让全场从头笑到尾 😭",
-          "summary": "\"you have full control of mclaren for 24 hours. what would you change?\" oscar: \"lando would drive the 2008 car\" he had the whole arena laughing the whole time 😭 https://t.co/tRYLnID4c0",
-          "summary_zh": "“你有 24 小时完全掌控 McLaren。你会改变什么？” oscar：“lando 会去开 2008 年的车” 他让全场从头笑到尾 😭",
-          "url": "https://x.com/laurogeitabat/status/2132746319672303872",
-          "published_at": "2026-12-15T07:55:21Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2132624563213049856/vid/avc1/320x568/WTaNya7a8chb60s_.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132624563213049856/img/lhq93_AenoDR4k3g.jpg",
-          "heat_contribution": 7.7464,
-          "metrics": {
-            "likes": 3769,
-            "retweets": 206,
-            "replies": 0,
-            "quotes": 0,
-            "views": 95744,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 41,
-      "heat": 41,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
       "event_id": "evt-2026-12-15-5a69d018e533",
       "rule_id": null,
       "hot_word_zh": "来自车队的更新 📖 #McLarenF1",
@@ -1249,6 +1174,64 @@
       "media_heat": 0,
       "fan_heat": 39,
       "heat": 39,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-15-84ef9e7760c9",
+      "rule_id": null,
+      "hot_word_zh": "“你有 24 小时完全掌控 McLaren。你会改变什么？",
+      "hot_word_en": "\"you have full control of mclaren for 24 hours. what would you change?",
+      "first_seen_at": "2026-12-15T07:55:21Z",
+      "last_seen_at": "2026-12-15T07:55:21Z",
+      "anchor_item_id": "piasnews-social-d34ea1037cfc4145",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2132624563213049856/vid/avc1/320x568/WTaNya7a8chb60s_.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132624563213049856/img/lhq93_AenoDR4k3g.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-d34ea1037cfc4145",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: \"you have full control of mclaren for 24 hours. what would you change?\" oscar: \"lando would dri…",
+          "title_zh": "X 发帖 @laurogeitabat：“你有 24 小时完全掌控 McLaren。你会改变什么？” oscar：“lando 会去开 2008 年的车” 他让全场从头笑到尾 😭",
+          "summary": "\"you have full control of mclaren for 24 hours. what would you change?\" oscar: \"lando would drive the 2008 car\" he had the whole arena laughing the whole time 😭 https://t.co/tRYLnID4c0",
+          "summary_zh": "“你有 24 小时完全掌控 McLaren。你会改变什么？” oscar：“lando 会去开 2008 年的车” 他让全场从头笑到尾 😭",
+          "url": "https://x.com/laurogeitabat/status/2132746319672303872",
+          "published_at": "2026-12-15T07:55:21Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2132624563213049856/vid/avc1/320x568/WTaNya7a8chb60s_.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132624563213049856/img/lhq93_AenoDR4k3g.jpg",
+          "heat_contribution": 6.936,
+          "metrics": {
+            "likes": 3769,
+            "retweets": 206,
+            "replies": 0,
+            "quotes": 0,
+            "views": 95744,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 37,
+      "heat": 37,
       "source_labels": [
         "粉"
       ],
