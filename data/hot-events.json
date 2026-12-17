@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T09:24:04.951742Z",
+  "generated_at": "2026-12-17T12:24:59.479493Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
   "formula": "max(source_heat) + 0.25*second + 0.10*third; capped at 100",
-  "event_count": 10,
+  "event_count": 9,
   "events": [
     {
       "event_id": "evt-2026-12-14-961f8c6a1901",
@@ -269,7 +269,7 @@
       "rule_id": null,
       "hot_word_zh": "“他需要开始四处看看了”：Guenther Steiner 就 McLaren 的未来向…",
       "hot_word_en": "\"He needs to start to look around\": Guenther Steiner sends clear message to Oscar Piastri over McLaren future",
-      "first_seen_at": "2026-12-10T11:19:20Z",
+      "first_seen_at": "2026-12-11T16:35:00Z",
       "last_seen_at": "2026-12-16T20:45:00Z",
       "anchor_item_id": "piasnews-d21217e252cf1e6d",
       "image_url": "https://lentedesportiva.com/wp-content/uploads/2026/12/lente-21f9ff71-5bca-43d5-9f6b-dfb3678e85e6.jpg",
@@ -600,23 +600,6 @@
           "video_poster_url": "https://www.crash.net/sites/default/files/2026-12/xpb_1459501_hires.jpg?width=1600&aspect_ratio=16:9",
           "heat_contribution": 0.0,
           "metrics": {}
-        },
-        {
-          "item_id": "piasnews-53057dcb6e7cd22b",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "懂球帝",
-          "title": "Guenther Steiner tells Oscar Piastri to tell rival F1 teams he is ready to leave McLaren",
-          "title_zh": "京特·施泰纳建议 Oscar Piastri 告诉竞争对手 F1 车队他已准备好离开 McLaren",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
-          "url": "https://m.dongqiudi.com/en/news/385963",
-          "published_at": "2026-12-10T11:19:20Z",
-          "image_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG31N2308064869.jpg",
-          "video_url": null,
-          "video_poster_url": "https://m.dongqiudi.com/_zb/img/vcg/VCG31N2308064869.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
         }
       ],
       "official_heat": 0,
@@ -853,11 +836,11 @@
     {
       "event_id": "evt-2026-12-10-ef80cd318369",
       "rule_id": null,
-      "hot_word_zh": "Verstappen 在第57圈超越 Piastri，McLaren 因 Norris 被…",
-      "hot_word_en": "Verstappen passes Piastri in round 57 as McLaren lose P3 to five-second Norris penalty",
-      "first_seen_at": "2026-12-10T09:35:16Z",
+      "hot_word_zh": "Piastri 退步，Norris 成为 McLaren 在 2026 年唯一的比赛冠军",
+      "hot_word_en": "Piastri takes a step backwards as Norris is McLaren’s only race-winner in 2026",
+      "first_seen_at": "2026-12-16T07:15:43Z",
       "last_seen_at": "2026-12-16T07:15:43Z",
-      "anchor_item_id": "piasnews-c101c35dc2de1c06",
+      "anchor_item_id": "piasnews-be94f5a78ec2106e",
       "image_url": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-21-07-26-15-39-10-1.jpg",
       "video_url": null,
       "video_poster_url": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-21-07-26-15-39-10-1.jpg",
@@ -880,23 +863,6 @@
           "video_poster_url": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-21-07-26-15-39-10-1.jpg",
           "heat_contribution": 0.45,
           "metrics": {}
-        },
-        {
-          "item_id": "piasnews-c101c35dc2de1c06",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "懂球帝",
-          "title": "Verstappen passes Piastri in round 57 as McLaren lose P3 to five-second Norris penalty",
-          "title_zh": "Verstappen 在第57圈超越 Piastri，McLaren 因 Norris 被罚5秒而失去P3",
-          "summary": "Race-week or performance-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于比赛周或性能的条目。",
-          "url": "https://m.dongqiudi.com/en/news/385361",
-          "published_at": "2026-12-10T09:35:16Z",
-          "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AJ9wY/s6/oscar-piastri-mclaren.jpg",
-          "video_url": null,
-          "video_poster_url": "https://cdn-1.motorsport.com/images/amp/0o5AJ9wY/s6/oscar-piastri-mclaren.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
         }
       ],
       "official_heat": 0,
@@ -908,77 +874,12 @@
       ],
       "source_counts": {
         "official": 0,
-        "media": 2,
+        "media": 1,
         "fan": 0
       },
       "pinned_rank": null,
       "hidden": false,
       "rank": 7
-    },
-    {
-      "event_id": "evt-2026-12-14-961f8c6a1901-e1ea5a94",
-      "rule_id": null,
-      "hot_word_zh": "David Coulthard 在 F1 2026 令人失望的表现后向 George Ru…",
-      "hot_word_en": "David Coulthard's warning to George Russell and Oscar Piastri after F1 2026 disappointments",
-      "first_seen_at": "2026-12-13T23:01:00Z",
-      "last_seen_at": "2026-12-14T11:04:24Z",
-      "anchor_item_id": "piasnews-104c11b2e8b726f4",
-      "image_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F04%2F07200451%2Fgeorge-russell-oscar-piastri-mclaren-planetf1.jpg",
-      "video_url": null,
-      "video_poster_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F04%2F07200451%2Fgeorge-russell-oscar-piastri-mclaren-planetf1.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-104c11b2e8b726f4",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "PlanetF1",
-          "title": "David Coulthard's warning to George Russell and Oscar Piastri after F1 2026 disappointments",
-          "title_zh": "David Coulthard 在 F1 2026 令人失望的表现后向 George Russell 和 Oscar Piastri 发出警告",
-          "summary": "Quote or interview-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的引述或采访相关内容。",
-          "url": "https://www.planetf1.com/news/david-coulthard-warning-george-russell-oscar-piastri-f1-2026",
-          "published_at": "2026-12-14T11:04:24Z",
-          "image_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F04%2F07200451%2Fgeorge-russell-oscar-piastri-mclaren-planetf1.jpg",
-          "video_url": null,
-          "video_poster_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F04%2F07200451%2Fgeorge-russell-oscar-piastri-mclaren-planetf1.jpg",
-          "heat_contribution": 0.2,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-d9eb4e7132b52893",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "GPblog",
-          "title": "Piastri and Russell handed ominous 'one strike' warning after troubled 2026",
-          "title_zh": "经历动荡的2026年后，Piastri和Russell收到不祥的“一次警告”提醒",
-          "summary": "Quote or interview-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的引述或采访相关内容。",
-          "url": "https://www.gpblog.com/en/news/piastri-and-russell-handed-ominous-one-strike-warning-after-troubled-2026",
-          "published_at": "2026-12-13T23:01:00Z",
-          "image_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-12%2F20261205-0226-6b1e71bf48364.jpg",
-          "video_url": null,
-          "video_poster_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-12%2F20261205-0226-6b1e71bf48364.jpg",
-          "heat_contribution": 0.0,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 8,
-      "fan_heat": 0,
-      "heat": 8,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 2,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 8
     },
     {
       "event_id": "evt-2026-12-15-5dd30e3e1212",
@@ -1026,7 +927,7 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 9
+      "rank": 8
     },
     {
       "event_id": "evt-2026-12-15-b529595ed668",
@@ -1074,7 +975,7 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 10
+      "rank": 9
     }
   ],
   "review_needed_count": 34,
@@ -1804,64 +1705,6 @@
             "replies": 1,
             "quotes": 0,
             "views": 15405,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 31,
-      "heat": 31,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-15-a3a316e0bd13",
-      "rule_id": null,
-      "hot_word_zh": "“本赛季最糟糕的比赛？” lando：“中国。还不如没去！",
-      "hot_word_en": "\"worst race this season?\" lando: \"china. may as well not have gone!",
-      "first_seen_at": "2026-12-15T11:39:09Z",
-      "last_seen_at": "2026-12-15T11:39:09Z",
-      "anchor_item_id": "piasnews-social-d632c8b821eefdbe",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2132571421427576833/vid/avc1/320x568/IyhXVDSmrS4_GRnI.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132571421427576833/img/q0CVDkP0I5bn4M3i.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-d632c8b821eefdbe",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: \"worst race this season?\" lando: \"china. may as well not have gone!\" oscar: \"well, considering…",
-          "title_zh": "X 发帖 @laurogeitabat：“本赛季最糟糕的比赛？” lando：“中国。还不如没去！” oscar：“嗯，考虑到中国是我本赛季第二次 DNS……澳大利亚也没好到哪去！能到第三场比赛我挺高兴的，因为这意味着我终于真正发车了一场”",
-          "summary": "\"worst race this season?\" lando: \"china. may as well not have gone!\" oscar: \"well, considering china was my SECOND dns of the season.. australia wasn't much better! i was pretty happy to get to the 3rd race because it meant i actually got to start one\" https://t.co/Fx8CZwDGCX",
-          "summary_zh": "“本赛季最糟糕的比赛？” lando：“中国。还不如没去！” oscar：“嗯，考虑到中国是我本赛季第二次 DNS……澳大利亚也没好到哪去！能到第三场比赛我挺高兴的，因为这意味着我终于真正发车了一场”",
-          "url": "https://x.com/laurogeitabat/status/2132802640870318203",
-          "published_at": "2026-12-15T11:39:09Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2132571421427576833/vid/avc1/320x568/IyhXVDSmrS4_GRnI.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132571421427576833/img/q0CVDkP0I5bn4M3i.jpg",
-          "heat_contribution": 5.8108,
-          "metrics": {
-            "likes": 575,
-            "retweets": 38,
-            "replies": 1,
-            "quotes": 0,
-            "views": 8572,
             "bookmarks": 0
           }
         }
@@ -2732,6 +2575,64 @@
             "replies": 0,
             "quotes": 0,
             "views": 7387,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 27,
+      "heat": 27,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-15-a3a316e0bd13",
+      "rule_id": null,
+      "hot_word_zh": "“本赛季最糟糕的比赛？” lando：“中国。还不如没去！",
+      "hot_word_en": "\"worst race this season?\" lando: \"china. may as well not have gone!",
+      "first_seen_at": "2026-12-15T11:39:09Z",
+      "last_seen_at": "2026-12-15T11:39:09Z",
+      "anchor_item_id": "piasnews-social-d632c8b821eefdbe",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2132571421427576833/vid/avc1/320x568/IyhXVDSmrS4_GRnI.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132571421427576833/img/q0CVDkP0I5bn4M3i.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-d632c8b821eefdbe",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: \"worst race this season?\" lando: \"china. may as well not have gone!\" oscar: \"well, considering…",
+          "title_zh": "X 发帖 @laurogeitabat：“本赛季最糟糕的比赛？” lando：“中国。还不如没去！” oscar：“嗯，考虑到中国是我本赛季第二次 DNS……澳大利亚也没好到哪去！能到第三场比赛我挺高兴的，因为这意味着我终于真正发车了一场”",
+          "summary": "\"worst race this season?\" lando: \"china. may as well not have gone!\" oscar: \"well, considering china was my SECOND dns of the season.. australia wasn't much better! i was pretty happy to get to the 3rd race because it meant i actually got to start one\" https://t.co/Fx8CZwDGCX",
+          "summary_zh": "“本赛季最糟糕的比赛？” lando：“中国。还不如没去！” oscar：“嗯，考虑到中国是我本赛季第二次 DNS……澳大利亚也没好到哪去！能到第三场比赛我挺高兴的，因为这意味着我终于真正发车了一场”",
+          "url": "https://x.com/laurogeitabat/status/2132802640870318203",
+          "published_at": "2026-12-15T11:39:09Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2132571421427576833/vid/avc1/320x568/IyhXVDSmrS4_GRnI.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2132571421427576833/img/q0CVDkP0I5bn4M3i.jpg",
+          "heat_contribution": 5.0036,
+          "metrics": {
+            "likes": 575,
+            "retweets": 38,
+            "replies": 1,
+            "quotes": 0,
+            "views": 8572,
             "bookmarks": 0
           }
         }
