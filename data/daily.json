@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-16T03:18:50.967753Z",
+  "generated_at": "2026-12-17T02:56:04.061939Z",
   "window_days": 7,
-  "total_items": 63,
-  "latest_date": "2026-12-15",
+  "total_items": 55,
+  "latest_date": "2026-12-16",
   "days": [
+    {
+      "date": "2026-12-16",
+      "total_new_items": 3,
+      "official_new_items": 0,
+      "media_new_items": 3,
+      "x_new_items": 0,
+      "rumor_new_items": 0,
+      "sources": {
+        "Lente Desportiva": 1,
+        "RaceFans": 1,
+        "Yahoo Sports": 1
+      },
+      "categories": {
+        "race": 1,
+        "team": 2
+      }
+    },
     {
       "date": "2026-12-15",
       "total_new_items": 8,
@@ -113,44 +130,23 @@
     },
     {
       "date": "2026-12-10",
-      "total_new_items": 14,
+      "total_new_items": 11,
       "official_new_items": 0,
-      "media_new_items": 14,
+      "media_new_items": 11,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
         "Crash.net": 1,
         "F1 Oversteer": 4,
         "Formula Live Pulse": 1,
-        "Motors Addict": 1,
         "RacingNews365": 1,
-        "WhichCar": 1,
-        "懂球帝": 5
+        "懂球帝": 4
       },
       "categories": {
         "interview": 2,
-        "other": 4,
+        "other": 3,
         "race": 1,
-        "team": 7
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "total_new_items": 8,
-      "official_new_items": 0,
-      "media_new_items": 8,
-      "x_new_items": 0,
-      "rumor_new_items": 0,
-      "sources": {
-        "F1 Oversteer": 2,
-        "Foro3D": 2,
-        "GPFans": 1,
-        "Paddock News 24": 1,
-        "懂球帝": 2
-      },
-      "categories": {
-        "other": 2,
-        "team": 6
+        "team": 5
       }
     }
   ],
@@ -167,7 +163,7 @@
       "source_group": "official_direct",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=site%3Aformula1.com%2Fen%2Flatest+%22Piastri%22+when%3A3d",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "query": "site:oscarpiastri.com \"Piastri\" when:3d",
@@ -181,14 +177,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 56
+      "items": 70
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 40
+      "items": 52
     },
     {
       "query": "\"OP81\" when:3d",
@@ -202,32 +198,33 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22qualifying%22+when%3A3d",
       "ok": true,
-      "items": 5
+      "items": 10
     },
     {
       "query": "\"Oscar Piastri\" \"race\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 19
+      "items": 28
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22interview%22+when%3A3d",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 54,
-      "kept": 25,
+      "checked": 79,
+      "kept": 18,
       "results": {
-        "outside_window": 20,
-        "publisher_date_missing": 4,
+        "outside_window": 50,
+        "publisher_date_missing": 5,
         "publisher_unavailable": 5,
-        "verified": 25
+        "url_unresolved": 1,
+        "verified": 18
       }
     },
     {
@@ -235,8 +232,8 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 93,
-      "kept": 63
+      "previous_items": 63,
+      "kept": 55
     }
   ]
 }
