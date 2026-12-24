@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from feishu_digest_cards import build_cards, encode, post_card
 from notify_feishu_refresh import build_summary, format_count_delta, format_latest, load_json, post_feishu_text
 
 
@@ -24,6 +25,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", ""))
     parser.add_argument("--run-id", default=os.environ.get("GITHUB_RUN_ID", ""))
     parser.add_argument("--webhook-url", default=os.environ.get("PIASNEWS_FEISHU_WEBHOOK_URL", ""))
+    parser.add_argument("--format", choices=("text", "card"), default="text")
+    parser.add_argument("--preview-dir", type=Path, help="Write both card payloads locally and never send.")
     return parser.parse_args(argv)
 
 
@@ -100,7 +103,7 @@ def build_hot_ranking_text(payload: Any, page_url: str) -> str:
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    if not args.webhook_url:
+    if not args.webhook_url and not args.preview_dir:
         print("PIASNEWS_FEISHU_WEBHOOK_URL is not configured; skipping daily Feishu notifications.")
         return 0
 
@@ -112,6 +115,20 @@ def main(argv: list[str] | None = None) -> int:
         run_id=args.run_id,
     )
     hot_payload = load_json(Path(args.hot_events))
+    if args.preview_dir or args.format == "card":
+        now = Path(args.data_dir)
+        previous = {key: load_json(Path(args.before_dir) / name) for key, name in
+                    (("news", "items.json"), ("social", "social.json"))}
+        cards = build_cards(summary, load_json(now / "items.json") or {}, load_json(now / "social.json") or {},
+                            previous, hot_payload or {}, visible_ranked_events(hot_payload))
+        if args.preview_dir:
+            args.preview_dir.mkdir(parents=True, exist_ok=True)
+            for filename, body in zip(("daily-card.json", "hot-card.json"), cards):
+                (args.preview_dir / filename).write_bytes(encode(body))
+        else:
+            for body in cards:
+                post_card(args.webhook_url, body)
+        return 0
     post_feishu_text(args.webhook_url, build_daily_update_text(summary))
     post_feishu_text(args.webhook_url, build_hot_ranking_text(hot_payload, args.page_url))
     return 0

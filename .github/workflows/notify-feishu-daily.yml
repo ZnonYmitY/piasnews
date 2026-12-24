@@ -40,6 +40,7 @@ jobs:
           PIASNEWS_PAGE_URL: https://znonymity.github.io/piasnews/
         run: |
           python scripts/notify_feishu_daily.py \
+            --format card \
             --before-dir "$RUNNER_TEMP/piasnews-before-data" \
             --data-dir data \
             --hot-events data/hot-events.json
