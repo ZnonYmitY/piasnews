@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:54:39.988019Z",
+  "generated_at": "2026-12-24T18:55:23.022076Z",
   "translations": {
     "items:piasnews-d21217e252cf1e6d:title:33b21e66e6bf506801c0fa90": {
       "dataset": "items",
@@ -1105,6 +1105,126 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-24T15:54:39.715456Z"
+    },
+    "items:piasnews-78343a943681df63:title:9db47ec3a98a6da918902efb": {
+      "dataset": "items",
+      "item_id": "piasnews-78343a943681df63",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "McLaren’s 2026 highlights, Piastri’s special meeting and the moments beyond F1",
+      "zh": "McLaren 2026赛季亮点、Piastri的特殊会面以及F1之外的时刻",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T18:55:22.831753Z"
+    },
+    "items:piasnews-78343a943681df63:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-78343a943681df63",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T18:55:22.831757Z"
+    },
+    "items:piasnews-4dbfb59a86e2771d:title:5e31fd865c8f8988d17c8869": {
+      "dataset": "items",
+      "item_id": "piasnews-4dbfb59a86e2771d",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Piastri révèle pourquoi il a autant souffert en F1 en 2026",
+      "zh": "Piastri透露为何他在2026年F1赛季中如此艰难",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T18:55:22.831759Z"
+    },
+    "items:piasnews-4dbfb59a86e2771d:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-4dbfb59a86e2771d",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T18:55:22.831761Z"
+    },
+    "items:piasnews-15d9683e4d7c9e34:title:6fef11df7fb31da7ab9c2dfe": {
+      "dataset": "items",
+      "item_id": "piasnews-15d9683e4d7c9e34",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri swaps F1 for a Subaru rally car on snow during his winter break",
+      "zh": "Oscar Piastri在冬休期间暂别F1，驾驶Subaru拉力赛车驰骋雪地",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T18:55:22.831763Z"
+    },
+    "items:piasnews-15d9683e4d7c9e34:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-15d9683e4d7c9e34",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T18:55:22.831765Z"
+    },
+    "items:piasnews-b2b562b035d97388:title:8fa7ef353e1e252c0fe74b11": {
+      "dataset": "items",
+      "item_id": "piasnews-b2b562b035d97388",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "F1, Piastri backs McLaren 2026 season preparation despite a difficult year",
+      "zh": "F1：尽管经历艰难的一年，Piastri仍支持McLaren的2026赛季备战",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T18:55:22.831768Z"
+    },
+    "items:piasnews-b2b562b035d97388:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-b2b562b035d97388",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T18:55:22.831772Z"
+    },
+    "social:piasnews-social-833b79d0073abcd8:summary:aebf103fb5873887f6ba292b": {
+      "dataset": "social",
+      "item_id": "piasnews-social-833b79d0073abcd8",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "this genre of pics... iykyk https://t.co/1s9VS46rw1",
+      "zh": "这种风格的照片……懂的都懂",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T18:55:22.831775Z"
+    },
+    "social:piasnews-social-507b97644655f497:summary:e437b4f1a6856f8dfe26a8e7": {
+      "dataset": "social",
+      "item_id": "piasnews-social-507b97644655f497",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "oscar throughout the 2026 season, captured by fraser glasby ✨ https://t.co/LM3QUTBmgv",
+      "zh": "Oscar在2026赛季的全程，由Fraser Glasby拍摄 ✨",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T18:55:22.831777Z"
     }
   },
   "retention_days": 8

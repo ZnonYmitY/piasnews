@@ -1,11 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:54:41.562372Z",
+  "generated_at": "2026-12-24T18:55:24.531205Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
   "formula": "max(source_heat) + 0.25*second + 0.10*third; capped at 100",
   "daily_topics": [
+    {
+      "item_ids": [
+        "piasnews-15d9683e4d7c9e34",
+        "piasnews-35f3692e6b9810af",
+        "piasnews-1259417a45d018a7"
+      ],
+      "zh": "Oscar 冬休体验雪地拉力驾驶",
+      "en": "Oscar tries winter rally driving on snow"
+    },
     {
       "item_ids": [
         "piasnews-d67003708ad7bff1",
@@ -15,14 +24,6 @@
       ],
       "zh": "Steiner 建议 Audi 在 2028 年签下 Oscar",
       "en": "Steiner suggests Audi should sign Piastri for 2028"
-    },
-    {
-      "item_ids": [
-        "piasnews-35f3692e6b9810af",
-        "piasnews-1259417a45d018a7"
-      ],
-      "zh": "Oscar 冬休体验雪地拉力驾驶",
-      "en": "Oscar tries winter rally driving on snow"
     },
     {
       "item_ids": [
@@ -63,13 +64,13 @@
           "image_url": "https://pbs.twimg.com/media/HaKpmvrWIAEFCB9.jpg",
           "video_url": "https://video.twimg.com/amplify_video/2135455666827390976/vid/avc1/320x568/DgfFTsMWgCLtbfyQ.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/media/HaKpo4KWAAAgZrb.jpg",
-          "heat_contribution": 10.2504,
+          "heat_contribution": 10.2642,
           "metrics": {
-            "likes": 47396,
-            "retweets": 4957,
-            "replies": 245,
+            "likes": 48090,
+            "retweets": 5003,
+            "replies": 248,
             "quotes": 0,
-            "views": 482701,
+            "views": 490776,
             "bookmarks": 0
           }
         },
@@ -87,10 +88,10 @@
           "image_url": "https://pbs.twimg.com/media/HaKpmvrWIAEFCB9.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaKpmvrWIAEFCB9.jpg",
-          "heat_contribution": 8.4035,
+          "heat_contribution": 8.4127,
           "metrics": {
             "likes": 0,
-            "retweets": 4957,
+            "retweets": 5003,
             "replies": 0,
             "quotes": 0,
             "views": 67,
@@ -143,13 +144,13 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2135754995739791360/vid/avc1/490x270/XFc-nnl1Xq5HwdCQ.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135754995739791360/img/jkyn6FTuA6FWGk_L.jpg",
-          "heat_contribution": 7.9255,
+          "heat_contribution": 7.9292,
           "metrics": {
-            "likes": 4105,
-            "retweets": 439,
+            "likes": 4116,
+            "retweets": 442,
             "replies": 3,
             "quotes": 0,
-            "views": 115448,
+            "views": 116006,
             "bookmarks": 0
           }
         },
@@ -167,13 +168,13 @@
           "image_url": "https://pbs.twimg.com/media/HaO4s1VWkAEw7V5.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaO4s1VWkAEw7V5.jpg",
-          "heat_contribution": 7.7376,
+          "heat_contribution": 7.7412,
           "metrics": {
-            "likes": 3424,
+            "likes": 3433,
             "retweets": 371,
             "replies": 15,
             "quotes": 0,
-            "views": 88236,
+            "views": 89179,
             "bookmarks": 0
           }
         }
@@ -195,7 +196,7 @@
       "rank": 2
     },
     {
-      "event_id": "evt-2026-12-23-158320d889d4",
+      "event_id": "evt-2026-12-23-158320d889d4-158320d8",
       "rule_id": null,
       "hot_word_zh": "Lando：“我讨厌培根。” Oscar：“你讨厌培根？那你喜欢巧克力吗？",
       "hot_word_en": "lando: \"i hate bacon\" oscar: \"you hate bacon? do you like chocolate?\" lando: \"where's the relevance???",
@@ -222,13 +223,13 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2135697424517648384/vid/avc1/320x456/GDL5C7eQPkmrQygK.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135697424517648384/img/5NYks2NlvJmqgQz_.jpg",
-          "heat_contribution": 8.4126,
+          "heat_contribution": 8.4868,
           "metrics": {
-            "likes": 7341,
-            "retweets": 737,
-            "replies": 10,
+            "likes": 7907,
+            "retweets": 792,
+            "replies": 11,
             "quotes": 0,
-            "views": 116065,
+            "views": 125241,
             "bookmarks": 0
           }
         }
@@ -271,7 +272,7 @@
           "title": "‘Number One and a Half’: Why Guenther Steiner Thinks Oscar Piastri Should Leave McLaren",
           "title_zh": "“一号半”：为什么Guenther Steiner认为Oscar Piastri应该离开McLaren",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
           "url": "https://f1chronicle.com/why-guenther-steiner-oscar-piastri-leave-mclaren/",
           "published_at": "2026-12-24T05:18:18Z",
           "image_url": "https://f1chronicle.com/wp-content/uploads/2026/12/Guenther-Steiner-and-Oscar-Piastri-.jpg",
@@ -288,7 +289,7 @@
           "title": "F1, why Steiner sees Piastri at Audi in 2028 rather than Russell or Sainz",
           "title_zh": "F1：为什么Steiner认为2028年Piastri会去Audi，而不是Russell或Sainz",
           "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的内容。",
+          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
           "url": "https://www.paddocknews24.com/en/?p=150703",
           "published_at": "2026-12-23T21:18:02Z",
           "image_url": "https://www.paddocknews24.com/en/wp-content/uploads/2026/12/McLaren-Oscar-Piastri-DSC_9881-2.webp",
@@ -305,7 +306,7 @@
           "title": "Steiner: Piastri should leave McLaren for Audi in 2028",
           "title_zh": "Steiner：Piastri 应在 2028 年离开 McLaren 加盟 Audi",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
           "url": "https://blog.f1livepulse.com/oscar-piastri-audi-2028-steiner",
           "published_at": "2026-12-23T15:30:01.645000Z",
           "image_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1796033781937-oscar-piastri-mclaren-2.png?alt=media&token=66edc92e-bdd8-4f56-959e-c8bc32f70d35",
@@ -322,7 +323,7 @@
           "title": "Guenther Steiner tells Audi to sign Oscar Piastri over George Russell for one clear reason",
           "title_zh": "Guenther Steiner 告诉 Audi 应签下 Oscar Piastri 而非 George Russell，理由很明确",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
           "url": "https://www.f1oversteer.com/news/guenther-steiner-tells-audi-to-sign-oscar-piastri-over-george-russell-for-one-clear-reason/",
           "published_at": "2026-12-22T20:00:00Z",
           "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2268729980-2048x1360.jpg",
@@ -349,6 +350,88 @@
       "rank": 4
     },
     {
+      "event_id": "evt-winter-2026-subaru",
+      "rule_id": "winter-2026-subaru",
+      "hot_word_zh": "Oscar 冬休体验雪地拉力驾驶",
+      "hot_word_en": "Oscar tries winter rally driving on snow",
+      "first_seen_at": "2026-12-23T17:30:01.693000Z",
+      "last_seen_at": "2026-12-24T12:42:03Z",
+      "anchor_item_id": "piasnews-15d9683e4d7c9e34",
+      "image_url": "https://www.paddocknews24.com/en/wp-content/uploads/2026/12/Oscar-Piastri_961a3bdb-2.webp",
+      "video_url": null,
+      "video_poster_url": "https://www.paddocknews24.com/en/wp-content/uploads/2026/12/Oscar-Piastri_961a3bdb-2.webp",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-15d9683e4d7c9e34",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Paddock News 24",
+          "title": "Oscar Piastri swaps F1 for a Subaru rally car on snow during his winter break",
+          "title_zh": "Oscar Piastri在冬休期间暂别F1，驾驶Subaru拉力赛车驰骋雪地",
+          "summary": "Team or car-performance item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "url": "https://www.paddocknews24.com/en/news-f1/oscar-piastri-swaps-f1-for-a-subaru-rally-car-on-snow-during-his-winter-break/",
+          "published_at": "2026-12-24T12:42:03Z",
+          "image_url": "https://www.paddocknews24.com/en/wp-content/uploads/2026/12/Oscar-Piastri_961a3bdb-2.webp",
+          "video_url": null,
+          "video_poster_url": "https://www.paddocknews24.com/en/wp-content/uploads/2026/12/Oscar-Piastri_961a3bdb-2.webp",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-35f3692e6b9810af",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "GPblog",
+          "title": "Oscar Piastri swaps Formula 1 for a Subaru rally car during winter break",
+          "title_zh": "Oscar Piastri在冬歇期暂别Formula 1，改开Subaru拉力赛车",
+          "summary": "Team or car-performance item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "url": "https://www.gpblog.com/en/news/oscar-piastri-swaps-formula-1-for-a-subaru-rally-car-during-winter-break",
+          "published_at": "2026-12-24T00:00:00Z",
+          "image_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-11%2Fpiastri-6b0c6c713b97e.jpg",
+          "video_url": null,
+          "video_poster_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-11%2Fpiastri-6b0c6c713b97e.jpg",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-1259417a45d018a7",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Formula Live Pulse",
+          "title": "Oscar Piastri swaps F1 for a snowy ride in a Subaru rally car",
+          "title_zh": "Oscar Piastri 暂别 F1，驾驶 Subaru 拉力赛车在雪地驰骋",
+          "summary": "Team or car-performance item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "url": "https://blog.f1livepulse.com/oscar-piastri-subaru-rally-car-snow",
+          "published_at": "2026-12-23T17:30:01.693000Z",
+          "image_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1798046389762-four-images-collage-2.png?alt=media&token=4dba40f1-3de4-4cb3-93d0-43ecdd78e7df",
+          "video_url": null,
+          "video_poster_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1798046389762-four-images-collage-2.png?alt=media&token=4dba40f1-3de4-4cb3-93d0-43ecdd78e7df",
+          "heat_contribution": 0.45,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 24,
+      "fan_heat": 0,
+      "heat": 24,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 3,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 5
+    },
+    {
       "event_id": "evt-2026-12-24-2e10fe59c1d4",
       "rule_id": null,
       "hot_word_zh": "McLaren“导航”问题后，Oscar Piastri发表出人意料的声明",
@@ -370,7 +453,7 @@
           "title": "Oscar Piastri makes surprising declaration after McLaren 'navigation' trouble",
           "title_zh": "McLaren“导航”问题后，Oscar Piastri发表出人意料的声明",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
           "url": "https://www.motors-addict.com/en/article/f1/oscar-piastri-makes-surprising-declaration-after-mclaren-navigation-trouble/6b2cb1b2f8ecb91e2cd75b59",
           "published_at": "2026-12-24T05:30:00Z",
           "image_url": "https://cdn.mashup-web.com/img/news/6b2cb1b2f8ecb91e2cd75b59.JPEG",
@@ -387,7 +470,7 @@
           "title": "Oscar Piastri makes surprising declaration after McLaren ‘navigation’ trouble",
           "title_zh": "Oscar Piastri在McLaren“导航”问题后发表出人意料的声明",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
           "url": "https://racingnews365.com/oscar-piastri-makes-surprising-declaration-after-mclaren-navigation-trouble",
           "published_at": "2026-12-24T05:30:00Z",
           "image_url": "https://cdn.racingnews365.com/2026/Piastri/XPB_1456493_HiRes.jpg?v=1795724338&width=1200&height=630&quality=75&crop=5210%2C2735%2C0%2C369",
@@ -411,72 +494,103 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 5
+      "rank": 6
     },
     {
-      "event_id": "evt-winter-2026-subaru",
-      "rule_id": "winter-2026-subaru",
-      "hot_word_zh": "Oscar 冬休体验雪地拉力驾驶",
-      "hot_word_en": "Oscar tries winter rally driving on snow",
-      "first_seen_at": "2026-12-23T17:30:01.693000Z",
-      "last_seen_at": "2026-12-24T00:00:00Z",
-      "anchor_item_id": "piasnews-35f3692e6b9810af",
-      "image_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-11%2Fpiastri-6b0c6c713b97e.jpg",
+      "event_id": "evt-2026-12-24-b912e01fc7cb",
+      "rule_id": null,
+      "hot_word_zh": "McLaren 2026赛季亮点、Piastri的特殊会面以及F1之外的时刻",
+      "hot_word_en": "McLaren’s 2026 highlights, Piastri’s special meeting and the moments beyond F1",
+      "first_seen_at": "2026-12-24T15:42:19Z",
+      "last_seen_at": "2026-12-24T15:42:19Z",
+      "anchor_item_id": "piasnews-78343a943681df63",
+      "image_url": "https://www.paddocknews24.com/en/wp-content/uploads/2026/12/Lando-Norris-Oscar-Piastri_26aad4e7-1.webp",
       "video_url": null,
-      "video_poster_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-11%2Fpiastri-6b0c6c713b97e.jpg",
+      "video_poster_url": "https://www.paddocknews24.com/en/wp-content/uploads/2026/12/Lando-Norris-Oscar-Piastri_26aad4e7-1.webp",
       "review_needed": false,
       "review_needed_reason": null,
       "items": [
         {
-          "item_id": "piasnews-35f3692e6b9810af",
+          "item_id": "piasnews-78343a943681df63",
           "dataset": "items",
           "source_type": "media",
-          "source": "GPblog",
-          "title": "Oscar Piastri swaps Formula 1 for a Subaru rally car during winter break",
-          "title_zh": "Oscar Piastri在冬歇期暂别Formula 1，改开Subaru拉力赛车",
+          "source": "Paddock News 24",
+          "title": "McLaren’s 2026 highlights, Piastri’s special meeting and the moments beyond F1",
+          "title_zh": "McLaren 2026赛季亮点、Piastri的特殊会面以及F1之外的时刻",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
-          "url": "https://www.gpblog.com/en/news/oscar-piastri-swaps-formula-1-for-a-subaru-rally-car-during-winter-break",
-          "published_at": "2026-12-24T00:00:00Z",
-          "image_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-11%2Fpiastri-6b0c6c713b97e.jpg",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "url": "https://www.paddocknews24.com/en/news-f1/mclarens-2026-highlights-piastris-special-meeting-and-the-moments-beyond-f1/",
+          "published_at": "2026-12-24T15:42:19Z",
+          "image_url": "https://www.paddocknews24.com/en/wp-content/uploads/2026/12/Lando-Norris-Oscar-Piastri_26aad4e7-1.webp",
           "video_url": null,
-          "video_poster_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-11%2Fpiastri-6b0c6c713b97e.jpg",
-          "heat_contribution": 0.75,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-1259417a45d018a7",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Formula Live Pulse",
-          "title": "Oscar Piastri swaps F1 for a snowy ride in a Subaru rally car",
-          "title_zh": "Oscar Piastri 暂别 F1，驾驶 Subaru 拉力赛车在雪地驰骋",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
-          "url": "https://blog.f1livepulse.com/oscar-piastri-subaru-rally-car-snow",
-          "published_at": "2026-12-23T17:30:01.693000Z",
-          "image_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1798046389762-four-images-collage-2.png?alt=media&token=4dba40f1-3de4-4cb3-93d0-43ecdd78e7df",
-          "video_url": null,
-          "video_poster_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1798046389762-four-images-collage-2.png?alt=media&token=4dba40f1-3de4-4cb3-93d0-43ecdd78e7df",
-          "heat_contribution": 0.75,
+          "video_poster_url": "https://www.paddocknews24.com/en/wp-content/uploads/2026/12/Lando-Norris-Oscar-Piastri_26aad4e7-1.webp",
+          "heat_contribution": 1.0,
           "metrics": {}
         }
       ],
       "official_heat": 0,
-      "media_heat": 19,
+      "media_heat": 15,
       "fan_heat": 0,
-      "heat": 19,
+      "heat": 15,
       "source_labels": [
         "媒"
       ],
       "source_counts": {
         "official": 0,
-        "media": 2,
+        "media": 1,
         "fan": 0
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "event_id": "evt-2026-12-24-b9b801d2266e",
+      "rule_id": null,
+      "hot_word_zh": "Piastri透露为何他在2026年F1赛季中如此艰难",
+      "hot_word_en": "Piastri révèle pourquoi il a autant souffert en F1 en 2026",
+      "first_seen_at": "2026-12-24T14:17:44Z",
+      "last_seen_at": "2026-12-24T14:17:44Z",
+      "anchor_item_id": "piasnews-4dbfb59a86e2771d",
+      "image_url": "https://cdn.mashup-web.com/img/news/6b2d298f2881a95df554ef97.JPEG",
+      "video_url": null,
+      "video_poster_url": "https://cdn.mashup-web.com/img/news/6b2d298f2881a95df554ef97.JPEG",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-4dbfb59a86e2771d",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Motors Addict",
+          "title": "Piastri révèle pourquoi il a autant souffert en F1 en 2026",
+          "title_zh": "Piastri透露为何他在2026年F1赛季中如此艰难",
+          "summary": "Oscar Piastri-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
+          "url": "https://www.motors-addict.com/fr/article/general/piastri-revele-pourquoi-il-a-autant-souffert-en-f1-en-2026/6b2d298f2881a95df554ef97",
+          "published_at": "2026-12-24T14:17:44Z",
+          "image_url": "https://cdn.mashup-web.com/img/news/6b2d298f2881a95df554ef97.JPEG",
+          "video_url": null,
+          "video_poster_url": "https://cdn.mashup-web.com/img/news/6b2d298f2881a95df554ef97.JPEG",
+          "heat_contribution": 1.0,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 15,
+      "fan_heat": 0,
+      "heat": 15,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 1,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 8
     },
     {
       "event_id": "evt-2026-12-10-63a23717fea0",
@@ -500,7 +614,7 @@
           "title": "‘Are You High?’: Lando Norris Left Mortified by Oscar Piastri’s Picks for Christmas Lunch",
           "title_zh": "“你嗨了吗？”：Lando Norris 被 Oscar Piastri 的圣诞午餐选择弄得尴尬不已",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
           "url": "https://www.newsbreak.com/f1-chronicle-409461041/5087795305095-are-you-high-lando-norris-left-mortified-by-oscar-piastri-s-picks-for-christmas-lunch",
           "published_at": "2026-12-23T19:30:01Z",
           "image_url": "https://img.particlenews.com/img/id/0dalqD_1INZuvoR00",
@@ -524,55 +638,7 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 7
-    },
-    {
-      "event_id": "evt-2026-12-23-08091f399eb8-08091f39-2",
-      "rule_id": null,
-      "hot_word_zh": "Oscar Piastri拒绝将自己与Lewis Hamilton在F1 2026困境中的…",
-      "hot_word_en": "Oscar Piastri rejects Lewis Hamilton comparison over F1 2026 struggles",
-      "first_seen_at": "2026-12-23T20:01:42Z",
-      "last_seen_at": "2026-12-23T20:01:42Z",
-      "anchor_item_id": "piasnews-57e2a365fbc3e714",
-      "image_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F23150733%2FOscar-Piastri-McLaren-1.jpg",
-      "video_url": null,
-      "video_poster_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F23150733%2FOscar-Piastri-McLaren-1.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-57e2a365fbc3e714",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "PlanetF1",
-          "title": "Oscar Piastri rejects Lewis Hamilton comparison over F1 2026 struggles",
-          "title_zh": "Oscar Piastri拒绝将自己与Lewis Hamilton在F1 2026困境中的表现相提并论",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
-          "url": "https://www.planetf1.com/news/oscar-piastri-rejects-lewis-hamilton-comparison-f1-2026-struggles",
-          "published_at": "2026-12-23T20:01:42Z",
-          "image_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F23150733%2FOscar-Piastri-McLaren-1.jpg",
-          "video_url": null,
-          "video_poster_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F23150733%2FOscar-Piastri-McLaren-1.jpg",
-          "heat_contribution": 0.75,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 13,
-      "fan_heat": 0,
-      "heat": 13,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 1,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 8
+      "rank": 9
     },
     {
       "event_id": "evt-2026-12-23-15ef968bc550",
@@ -596,7 +662,7 @@
           "title": "Max Verstappen owes Oscar Piastri for his role in the overtake that 'proves he is the GOAT' of F1",
           "title_zh": "Max Verstappen欠Oscar Piastri一个人情，因为他在那次超车中发挥了作用，而这次超车“证明他是F1的GOAT”",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
           "url": "https://www.f1oversteer.com/news/max-verstappen-owes-oscar-piastri-for-his-role-in-the-overtake-that-proves-he-is-the-goat-of-f1/",
           "published_at": "2026-12-23T20:00:00Z",
           "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2306306509-2048x1504.jpg",
@@ -620,58 +686,10 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 9
-    },
-    {
-      "event_id": "evt-2026-12-23-898b93caca19",
-      "rule_id": null,
-      "hot_word_zh": "Piastri对2027年的McLaren降低预期",
-      "hot_word_en": "Piastri tempers expectations about the 2027 McLaren",
-      "first_seen_at": "2026-12-23T20:05:33Z",
-      "last_seen_at": "2026-12-23T20:05:33Z",
-      "anchor_item_id": "piasnews-cd688da96531fae2",
-      "image_url": "https://foro3d.com/2026/diciembre/imagenes/piastri-templa-las-expectativas-sobre-el-mclaren-de-2027.webp",
-      "video_url": null,
-      "video_poster_url": "https://foro3d.com/2026/diciembre/imagenes/piastri-templa-las-expectativas-sobre-el-mclaren-de-2027.webp",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-cd688da96531fae2",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Foro3D",
-          "title": "Piastri tempers expectations about the 2027 McLaren",
-          "title_zh": "Piastri对2027年的McLaren降低预期",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
-          "url": "https://foro3d.com/en/2026/diciembre/piastri-templa-las-expectativas-sobre-el-mclaren-de-2027.html",
-          "published_at": "2026-12-23T20:05:33Z",
-          "image_url": "https://foro3d.com/2026/diciembre/imagenes/piastri-templa-las-expectativas-sobre-el-mclaren-de-2027.webp",
-          "video_url": null,
-          "video_poster_url": "https://foro3d.com/2026/diciembre/imagenes/piastri-templa-las-expectativas-sobre-el-mclaren-de-2027.webp",
-          "heat_contribution": 0.75,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 13,
-      "fan_heat": 0,
-      "heat": 13,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 1,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
       "rank": 10
     }
   ],
-  "review_needed_count": 32,
+  "review_needed_count": 34,
   "review_needed_events": [
     {
       "event_id": "evt-secret-santa-oscar-fernando",
@@ -701,13 +719,13 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2135754395631366144/vid/avc1/490x270/hRznDbxaWROR2NrK.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135754395631366144/img/kq8OFoRW-jmNEj0g.jpg",
-          "heat_contribution": 7.5894,
+          "heat_contribution": 7.5918,
           "metrics": {
-            "likes": 3288,
-            "retweets": 222,
+            "likes": 3294,
+            "retweets": 223,
             "replies": 4,
             "quotes": 0,
-            "views": 64742,
+            "views": 64989,
             "bookmarks": 0
           }
         }
@@ -759,10 +777,10 @@
           "image_url": "https://pbs.twimg.com/media/HaJodGQWMAAzMKR.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaJodGQWMAAzMKR.jpg",
-          "heat_contribution": 7.338,
+          "heat_contribution": 7.3386,
           "metrics": {
             "likes": 0,
-            "retweets": 1706,
+            "retweets": 1707,
             "replies": 0,
             "quotes": 0,
             "views": 263,
@@ -991,13 +1009,13 @@
           "image_url": "https://pbs.twimg.com/media/HaKx3OfW0AAshlV.jpg",
           "video_url": "https://video.twimg.com/amplify_video/2135464713362259968/vid/avc1/320x568/ZzAtAdh5KEbeSyeM.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135464713362259968/img/4KSmv79928NxCQap.jpg",
-          "heat_contribution": 7.0721,
+          "heat_contribution": 7.0753,
           "metrics": {
-            "likes": 2106,
+            "likes": 2114,
             "retweets": 152,
             "replies": 1,
             "quotes": 0,
-            "views": 20405,
+            "views": 20443,
             "bookmarks": 0
           }
         }
@@ -1049,13 +1067,13 @@
           "image_url": "https://pbs.twimg.com/media/HaKxAUcWAAAX7hj.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaKxAUcWAAAX7hj.jpg",
-          "heat_contribution": 7.0473,
+          "heat_contribution": 7.049,
           "metrics": {
-            "likes": 2164,
+            "likes": 2168,
             "retweets": 123,
             "replies": 0,
             "quotes": 0,
-            "views": 14274,
+            "views": 14320,
             "bookmarks": 0
           }
         }
@@ -1080,48 +1098,48 @@
       }
     },
     {
-      "event_id": "evt-2026-12-23-badd40568529",
+      "event_id": "evt-2026-12-24-0df074a43dd3",
       "rule_id": null,
-      "hot_word_zh": "Oscar 送礼也太会了：给 Alex 的定制高尔夫球、给 Liam 的闪电麦昆遥控车、给…",
-      "hot_word_en": "oscar is such a great gift giver: personalized golf balls for alex, a lightning mcqueen rc car for liam, spid…",
-      "first_seen_at": "2026-12-23T16:11:52Z",
-      "last_seen_at": "2026-12-23T16:11:52Z",
-      "anchor_item_id": "piasnews-social-d9c38e3636deb57e",
-      "image_url": "https://pbs.twimg.com/media/HaPH0J1XkAEbdHR.jpg",
+      "hot_word_zh": "Oscar Piastri 2027年世界冠军……圣诞节",
+      "hot_word_en": "oscar piastri wdc 2027... christmas",
+      "first_seen_at": "2026-12-24T15:15:21Z",
+      "last_seen_at": "2026-12-24T15:15:21Z",
+      "anchor_item_id": "piasnews-social-f5874d205ba0dc56",
+      "image_url": null,
       "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HaPH0J1XkAEbdHR.jpg",
+      "video_poster_url": null,
       "review_needed": true,
       "review_needed_reason": "fan_account_public_cap",
       "items": [
         {
-          "item_id": "piasnews-social-d9c38e3636deb57e",
+          "item_id": "piasnews-social-f5874d205ba0dc56",
           "dataset": "social",
           "source_type": "fan",
           "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: oscar is such a great gift giver: personalized golf balls for alex, a lightning mcqueen rc car…",
-          "title_zh": "X 发帖 @laurogeitabat：Oscar 送礼也太会了：给 Alex 的定制高尔夫球、给 Liam 的闪电麦昆遥控车、给 Esteban 的蜘蛛侠游戏，还有给 Fernando 儿子的定制连体衣 🥰",
-          "summary": "oscar is such a great gift giver: personalized golf balls for alex, a lightning mcqueen rc car for liam, spiderman games for esteban, and a personalized onesie for fernando's son 🥰 https://t.co/bzHnayuOux",
-          "summary_zh": "Oscar 送礼也太会了：给 Alex 的定制高尔夫球、给 Liam 的闪电麦昆遥控车、给 Esteban 的蜘蛛侠游戏，还有给 Fernando 儿子的定制连体衣 🥰",
-          "url": "https://x.com/laurogeitabat/status/2135770374910488589",
-          "published_at": "2026-12-23T16:11:52Z",
-          "image_url": "https://pbs.twimg.com/media/HaPH0J1XkAEbdHR.jpg",
+          "title": "X post from @laurogeitabat: oscar piastri wdc 2027... christmas",
+          "title_zh": "X 发帖 @laurogeitabat：Oscar Piastri 2027年世界冠军……圣诞节",
+          "summary": "oscar piastri wdc 2027... christmas",
+          "summary_zh": "Oscar Piastri 2027年世界冠军……圣诞节",
+          "url": "https://x.com/laurogeitabat/status/2136118539282940051",
+          "published_at": "2026-12-24T15:15:21Z",
+          "image_url": null,
           "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HaPH0J1XkAEbdHR.jpg",
-          "heat_contribution": 7.0037,
+          "video_poster_url": null,
+          "heat_contribution": 6.814,
           "metrics": {
-            "likes": 1115,
-            "retweets": 116,
-            "replies": 1,
+            "likes": 822,
+            "retweets": 19,
+            "replies": 0,
             "quotes": 0,
-            "views": 11632,
+            "views": 4953,
             "bookmarks": 0
           }
         }
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 37,
-      "heat": 37,
+      "fan_heat": 36,
+      "heat": 36,
       "source_labels": [
         "粉"
       ],
@@ -1165,13 +1183,129 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2135762427123826688/vid/avc1/490x270/Lp_LzdVwS2uBbB_N.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135762427123826688/img/cIqTQ5H_TUUAxBAT.jpg",
-          "heat_contribution": 6.6583,
+          "heat_contribution": 6.6783,
           "metrics": {
-            "likes": 858,
+            "likes": 867,
             "retweets": 86,
             "replies": 0,
             "quotes": 0,
-            "views": 69937,
+            "views": 72538,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 35,
+      "heat": 35,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-23-badd40568529",
+      "rule_id": null,
+      "hot_word_zh": "Oscar 送礼也太会了：给 Alex 的定制高尔夫球、给 Liam 的闪电麦昆遥控车、给…",
+      "hot_word_en": "oscar is such a great gift giver: personalized golf balls for alex, a lightning mcqueen rc car for liam, spid…",
+      "first_seen_at": "2026-12-23T16:11:52Z",
+      "last_seen_at": "2026-12-23T16:11:52Z",
+      "anchor_item_id": "piasnews-social-d9c38e3636deb57e",
+      "image_url": "https://pbs.twimg.com/media/HaPH0J1XkAEbdHR.jpg",
+      "video_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HaPH0J1XkAEbdHR.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-d9c38e3636deb57e",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: oscar is such a great gift giver: personalized golf balls for alex, a lightning mcqueen rc car…",
+          "title_zh": "X 发帖 @laurogeitabat：Oscar 送礼也太会了：给 Alex 的定制高尔夫球、给 Liam 的闪电麦昆遥控车、给 Esteban 的蜘蛛侠游戏，还有给 Fernando 儿子的定制连体衣 🥰",
+          "summary": "oscar is such a great gift giver: personalized golf balls for alex, a lightning mcqueen rc car for liam, spiderman games for esteban, and a personalized onesie for fernando's son 🥰 https://t.co/bzHnayuOux",
+          "summary_zh": "Oscar 送礼也太会了：给 Alex 的定制高尔夫球、给 Liam 的闪电麦昆遥控车、给 Esteban 的蜘蛛侠游戏，还有给 Fernando 儿子的定制连体衣 🥰",
+          "url": "https://x.com/laurogeitabat/status/2135770374910488589",
+          "published_at": "2026-12-23T16:11:52Z",
+          "image_url": "https://pbs.twimg.com/media/HaPH0J1XkAEbdHR.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HaPH0J1XkAEbdHR.jpg",
+          "heat_contribution": 6.5042,
+          "metrics": {
+            "likes": 1127,
+            "retweets": 117,
+            "replies": 1,
+            "quotes": 0,
+            "views": 11806,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 35,
+      "heat": 35,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-24-9bcb60be8561",
+      "rule_id": null,
+      "hot_word_zh": "这种风格的照片……懂的都懂",
+      "hot_word_en": "this genre of pics... iykyk",
+      "first_seen_at": "2026-12-24T17:07:19Z",
+      "last_seen_at": "2026-12-24T17:07:19Z",
+      "anchor_item_id": "piasnews-social-833b79d0073abcd8",
+      "image_url": "https://pbs.twimg.com/media/HaUeGbwWkAAovF3.jpg",
+      "video_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HaUeGbwWkAAovF3.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-833b79d0073abcd8",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: this genre of pics... iykyk",
+          "title_zh": "X 发帖 @laurogeitabat：这种风格的照片……懂的都懂",
+          "summary": "this genre of pics... iykyk https://t.co/1s9VS46rw1",
+          "summary_zh": "这种风格的照片……懂的都懂",
+          "url": "https://x.com/laurogeitabat/status/2136146717351293183",
+          "published_at": "2026-12-24T17:07:19Z",
+          "image_url": "https://pbs.twimg.com/media/HaUeGbwWkAAovF3.jpg",
+          "video_url": null,
+          "video_poster_url": "https://pbs.twimg.com/media/HaUeGbwWkAAovF3.jpg",
+          "heat_contribution": 6.5631,
+          "metrics": {
+            "likes": 521,
+            "retweets": 77,
+            "replies": 1,
+            "quotes": 0,
+            "views": 2945,
             "bookmarks": 0
           }
         }
@@ -1223,13 +1357,13 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2136024080675663872/vid/avc1/320x568/Oyn27iYsuH38OkWB.mp4?tag=16",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136024080675663872/img/z3ovWhcKtwD0OInD.jpg",
-          "heat_contribution": 6.5164,
+          "heat_contribution": 6.5686,
           "metrics": {
             "likes": 0,
-            "retweets": 337,
+            "retweets": 355,
             "replies": 0,
             "quotes": 0,
-            "views": 111,
+            "views": 135,
             "bookmarks": 0
           }
         }
@@ -1254,7 +1388,7 @@
       }
     },
     {
-      "event_id": "evt-2026-12-23-08091f399eb8-08091f39",
+      "event_id": "evt-2026-12-23-08091f399eb8-08091f39-2",
       "rule_id": "russell-christmas-dinner",
       "hot_word_zh": "谁来做圣诞晚餐？Russell 先选 Oscar 再改口选 Hamilton",
       "hot_word_en": "Russell picks Oscar then switches to Lewis for Christmas dinner",
@@ -1281,13 +1415,13 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2135768856945934337/vid/avc1/320x568/_rQHvu248psLPIjE.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135768856945934337/img/G1MJPcqcbALMez-F.jpg",
-          "heat_contribution": 6.4326,
+          "heat_contribution": 6.4435,
           "metrics": {
-            "likes": 651,
+            "likes": 658,
             "retweets": 49,
             "replies": 0,
             "quotes": 0,
-            "views": 7875,
+            "views": 8078,
             "bookmarks": 0
           }
         }
@@ -1339,13 +1473,13 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 6.3462,
+          "heat_contribution": 6.348,
           "metrics": {
-            "likes": 991,
+            "likes": 993,
             "retweets": 105,
             "replies": 0,
             "quotes": 0,
-            "views": 6417,
+            "views": 6446,
             "bookmarks": 0
           }
         }
@@ -1397,13 +1531,13 @@
           "image_url": "https://pbs.twimg.com/media/HaK5PAMW0AARtZf.jpg",
           "video_url": "https://video.twimg.com/amplify_video/2135472818041008129/vid/avc1/320x560/ohA_pMA1NvrDHfJD.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135472818041008129/img/ctkZclNkRu8zcIHa.jpg",
-          "heat_contribution": 6.1656,
+          "heat_contribution": 6.1659,
           "metrics": {
             "likes": 756,
             "retweets": 106,
             "replies": 1,
             "quotes": 0,
-            "views": 8480,
+            "views": 8505,
             "bookmarks": 0
           }
         }
@@ -1455,13 +1589,13 @@
           "image_url": "https://pbs.twimg.com/media/HaK6PO-XwAA1A4W.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaK6PO-XwAA1A4W.jpg",
-          "heat_contribution": 6.1957,
+          "heat_contribution": 6.196,
           "metrics": {
             "likes": 800,
             "retweets": 94,
             "replies": 0,
             "quotes": 0,
-            "views": 10013,
+            "views": 10038,
             "bookmarks": 0
           }
         }
@@ -1571,13 +1705,13 @@
           "image_url": "https://pbs.twimg.com/media/HaO1On9WAAABlpi.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaO1On9WAAABlpi.jpg",
-          "heat_contribution": 6.0804,
+          "heat_contribution": 6.0849,
           "metrics": {
-            "likes": 826,
-            "retweets": 44,
+            "likes": 828,
+            "retweets": 45,
             "replies": 0,
             "quotes": 0,
-            "views": 5537,
+            "views": 5573,
             "bookmarks": 0
           }
         }
@@ -1629,13 +1763,71 @@
           "image_url": "https://pbs.twimg.com/media/HaNhaovWIAALoGv.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaNhaovWIAALoGv.jpg",
-          "heat_contribution": 6.0881,
+          "heat_contribution": 6.0968,
           "metrics": {
-            "likes": 789,
-            "retweets": 61,
+            "likes": 795,
+            "retweets": 62,
             "replies": 2,
             "quotes": 0,
-            "views": 5983,
+            "views": 6044,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 33,
+      "heat": 33,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-24-456dedaed01e",
+      "rule_id": null,
+      "hot_word_zh": "问：“有什么无价的经历是你想和粉丝分享的？”Oscar：“让他们看看我们在比赛周末之外都在…",
+      "hot_word_en": "Q: \"what's a priceless experience you'd love to share with a fan?",
+      "first_seen_at": "2026-12-24T15:12:20Z",
+      "last_seen_at": "2026-12-24T15:12:20Z",
+      "anchor_item_id": "piasnews-social-b8f6ed4f0f3d333b",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2136117762439180288/vid/avc1/320x568/JtzYPOrnctePziUu.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136117762439180288/img/eUCKTL_izdPXR-5Z.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-b8f6ed4f0f3d333b",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: Q: \"what's a priceless experience you'd love to share with a fan?\" oscar: \"for them to see what…",
+          "title_zh": "X 发帖 @laurogeitabat：问：“有什么无价的经历是你想和粉丝分享的？”Oscar：“让他们看看我们在比赛周末之外都在做什么”",
+          "summary": "Q: \"what's a priceless experience you'd love to share with a fan?\" oscar: \"for them to see what we do away from the race weekend\" https://t.co/wQ0nkF8ge1",
+          "summary_zh": "问：“有什么无价的经历是你想和粉丝分享的？”Oscar：“让他们看看我们在比赛周末之外都在做什么”",
+          "url": "https://x.com/laurogeitabat/status/2136117779535118656",
+          "published_at": "2026-12-24T15:12:20Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2136117762439180288/vid/avc1/320x568/JtzYPOrnctePziUu.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136117762439180288/img/eUCKTL_izdPXR-5Z.jpg",
+          "heat_contribution": 6.1445,
+          "metrics": {
+            "likes": 375,
+            "retweets": 24,
+            "replies": 0,
+            "quotes": 0,
+            "views": 4214,
             "bookmarks": 0
           }
         }
@@ -1687,13 +1879,13 @@
           "image_url": "https://pbs.twimg.com/media/HaJlD5hXMAAX4Pq.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaJlD5hXMAAX4Pq.jpg",
-          "heat_contribution": 6.0119,
+          "heat_contribution": 6.0121,
           "metrics": {
             "likes": 1451,
             "retweets": 121,
             "replies": 1,
             "quotes": 0,
-            "views": 34035,
+            "views": 34063,
             "bookmarks": 0
           }
         }
@@ -1745,13 +1937,13 @@
           "image_url": "https://pbs.twimg.com/media/HaKwhLJWcAAf4_1.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaKwhLJWcAAf4_1.jpg",
-          "heat_contribution": 5.892,
+          "heat_contribution": 5.8922,
           "metrics": {
             "likes": 639,
             "retweets": 60,
             "replies": 0,
             "quotes": 0,
-            "views": 4354,
+            "views": 4364,
             "bookmarks": 0
           }
         }
@@ -1803,13 +1995,13 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2135694576883019776/vid/avc1/320x456/8KEZpQgsshY5H4Gz.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135694576883019776/img/5T5K0KHeYZV6fzru.jpg",
-          "heat_contribution": 6.0555,
+          "heat_contribution": 6.0601,
           "metrics": {
-            "likes": 746,
-            "retweets": 55,
+            "likes": 748,
+            "retweets": 56,
             "replies": 1,
             "quotes": 0,
-            "views": 8642,
+            "views": 8684,
             "bookmarks": 0
           }
         }
@@ -1861,13 +2053,13 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 6.0273,
+          "heat_contribution": 6.0281,
           "metrics": {
             "likes": 632,
             "retweets": 46,
             "replies": 4,
             "quotes": 0,
-            "views": 18311,
+            "views": 18381,
             "bookmarks": 0
           }
         }
@@ -1892,106 +2084,48 @@
       }
     },
     {
-      "event_id": "evt-2026-12-24-0df074a43dd3",
+      "event_id": "evt-2026-12-24-7e2d16c1661e",
       "rule_id": null,
-      "hot_word_zh": "Oscar Piastri 2027年世界冠军……圣诞节",
-      "hot_word_en": "oscar piastri wdc 2027... christmas",
-      "first_seen_at": "2026-12-24T15:15:21Z",
-      "last_seen_at": "2026-12-24T15:15:21Z",
-      "anchor_item_id": "piasnews-social-f5874d205ba0dc56",
-      "image_url": null,
+      "hot_word_zh": "Oscar在2026赛季的全程，由Fraser Glasby拍摄 ✨",
+      "hot_word_en": "oscar throughout the 2026 season, captured by fraser glasby ✨",
+      "first_seen_at": "2026-12-24T17:05:56Z",
+      "last_seen_at": "2026-12-24T17:05:56Z",
+      "anchor_item_id": "piasnews-social-507b97644655f497",
+      "image_url": "https://pbs.twimg.com/media/HaUdtz-W8AAFOaK.jpg",
       "video_url": null,
-      "video_poster_url": null,
+      "video_poster_url": "https://pbs.twimg.com/media/HaUdtz-W8AAFOaK.jpg",
       "review_needed": true,
       "review_needed_reason": "fan_account_public_cap",
       "items": [
         {
-          "item_id": "piasnews-social-f5874d205ba0dc56",
+          "item_id": "piasnews-social-507b97644655f497",
           "dataset": "social",
           "source_type": "fan",
           "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: oscar piastri wdc 2027... christmas",
-          "title_zh": "X 发帖 @laurogeitabat：Oscar Piastri 2027年世界冠军……圣诞节",
-          "summary": "oscar piastri wdc 2027... christmas",
-          "summary_zh": "Oscar Piastri 2027年世界冠军……圣诞节",
-          "url": "https://x.com/laurogeitabat/status/2136118539282940051",
-          "published_at": "2026-12-24T15:15:21Z",
-          "image_url": null,
+          "title": "X post from @laurogeitabat: oscar throughout the 2026 season, captured by fraser glasby ✨",
+          "title_zh": "X 发帖 @laurogeitabat：Oscar在2026赛季的全程，由Fraser Glasby拍摄 ✨",
+          "summary": "oscar throughout the 2026 season, captured by fraser glasby ✨ https://t.co/LM3QUTBmgv",
+          "summary_zh": "Oscar在2026赛季的全程，由Fraser Glasby拍摄 ✨",
+          "url": "https://x.com/laurogeitabat/status/2136146368477462698",
+          "published_at": "2026-12-24T17:05:56Z",
+          "image_url": "https://pbs.twimg.com/media/HaUdtz-W8AAFOaK.jpg",
           "video_url": null,
-          "video_poster_url": null,
-          "heat_contribution": 5.775,
+          "video_poster_url": "https://pbs.twimg.com/media/HaUdtz-W8AAFOaK.jpg",
+          "heat_contribution": 5.9012,
           "metrics": {
-            "likes": 300,
-            "retweets": 3,
+            "likes": 284,
+            "retweets": 20,
             "replies": 0,
             "quotes": 0,
-            "views": 1516,
+            "views": 4046,
             "bookmarks": 0
           }
         }
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 31,
-      "heat": 31,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-24-e2a76a1282a7",
-      "rule_id": null,
-      "hot_word_zh": "“这把剪刀是我用过的最糟糕的东西”他太夸张了，让我笑到不行 😭😭",
-      "hot_word_en": "\"these scissors are THE WORST THING I'VE EVER USED\" he's so dramatic he makes me cackle 😭😭",
-      "first_seen_at": "2026-12-24T14:21:39Z",
-      "last_seen_at": "2026-12-24T14:21:39Z",
-      "anchor_item_id": "piasnews-social-e1069c9acc1532b1",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2136105009913659393/vid/avc1/320x568/cNJkaRvtei0sc0m_.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136105009913659393/img/lcr9VIemMpGKBFee.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-e1069c9acc1532b1",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: \"these scissors are THE WORST THING I'VE EVER USED\" he's so dramatic he makes me cackle 😭😭",
-          "title_zh": "X 发帖 @laurogeitabat：“这把剪刀是我用过的最糟糕的东西”他太夸张了，让我笑到不行 😭😭",
-          "summary": "\"these scissors are THE WORST THING I'VE EVER USED\" he's so dramatic he makes me cackle 😭😭 https://t.co/32BGMyKLm9",
-          "summary_zh": "“这把剪刀是我用过的最糟糕的东西”他太夸张了，让我笑到不行 😭😭",
-          "url": "https://x.com/laurogeitabat/status/2136105025843662947",
-          "published_at": "2026-12-24T14:21:39Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2136105009913659393/vid/avc1/320x568/cNJkaRvtei0sc0m_.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136105009913659393/img/lcr9VIemMpGKBFee.jpg",
-          "heat_contribution": 5.7706,
-          "metrics": {
-            "likes": 255,
-            "retweets": 15,
-            "replies": 0,
-            "quotes": 0,
-            "views": 3472,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 31,
-      "heat": 31,
+      "fan_heat": 32,
+      "heat": 32,
       "source_labels": [
         "粉"
       ],
@@ -2035,21 +2169,79 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2136114115978399744/vid/avc1/320x568/0ubK-JhYAdljXQKI.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136114115978399744/img/Ag1yfKtLozGOnW4T.jpg",
-          "heat_contribution": 5.6544,
+          "heat_contribution": 5.9595,
           "metrics": {
-            "likes": 229,
-            "retweets": 13,
+            "likes": 305,
+            "retweets": 21,
             "replies": 0,
             "quotes": 0,
-            "views": 2954,
+            "views": 3940,
             "bookmarks": 0
           }
         }
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 30,
-      "heat": 30,
+      "fan_heat": 32,
+      "heat": 32,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "review_needed_context": {
+        "source_account": "@laurogeitabat",
+        "limit": 2
+      }
+    },
+    {
+      "event_id": "evt-2026-12-24-e2a76a1282a7",
+      "rule_id": null,
+      "hot_word_zh": "“这把剪刀是我用过的最糟糕的东西”他太夸张了，让我笑到不行 😭😭",
+      "hot_word_en": "\"these scissors are THE WORST THING I'VE EVER USED\" he's so dramatic he makes me cackle 😭😭",
+      "first_seen_at": "2026-12-24T14:21:39Z",
+      "last_seen_at": "2026-12-24T14:21:39Z",
+      "anchor_item_id": "piasnews-social-e1069c9acc1532b1",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2136105009913659393/vid/avc1/320x568/cNJkaRvtei0sc0m_.mp4?tag=29",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136105009913659393/img/lcr9VIemMpGKBFee.jpg",
+      "review_needed": true,
+      "review_needed_reason": "fan_account_public_cap",
+      "items": [
+        {
+          "item_id": "piasnews-social-e1069c9acc1532b1",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: \"these scissors are THE WORST THING I'VE EVER USED\" he's so dramatic he makes me cackle 😭😭",
+          "title_zh": "X 发帖 @laurogeitabat：“这把剪刀是我用过的最糟糕的东西”他太夸张了，让我笑到不行 😭😭",
+          "summary": "\"these scissors are THE WORST THING I'VE EVER USED\" he's so dramatic he makes me cackle 😭😭 https://t.co/32BGMyKLm9",
+          "summary_zh": "“这把剪刀是我用过的最糟糕的东西”他太夸张了，让我笑到不行 😭😭",
+          "url": "https://x.com/laurogeitabat/status/2136105025843662947",
+          "published_at": "2026-12-24T14:21:39Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2136105009913659393/vid/avc1/320x568/cNJkaRvtei0sc0m_.mp4?tag=29",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136105009913659393/img/lcr9VIemMpGKBFee.jpg",
+          "heat_contribution": 6.0238,
+          "metrics": {
+            "likes": 321,
+            "retweets": 24,
+            "replies": 0,
+            "quotes": 0,
+            "views": 4313,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 32,
+      "heat": 32,
       "source_labels": [
         "粉"
       ],
@@ -2151,13 +2343,13 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2135483902764466176/vid/avc1/320x568/9FykvnAX8Vov4wZ-.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135483902764466176/img/Pagw0ysIxWWWYP9I.jpg",
-          "heat_contribution": 5.3953,
+          "heat_contribution": 5.3958,
           "metrics": {
             "likes": 365,
             "retweets": 26,
             "replies": 1,
             "quotes": 0,
-            "views": 6750,
+            "views": 6774,
             "bookmarks": 0
           }
         }
@@ -2209,13 +2401,13 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2135482976355934208/vid/avc1/320x568/dURJYHC-d29LCGNU.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2135482976355934208/img/bO5VtdRmVMx658S_.jpg",
-          "heat_contribution": 5.326,
+          "heat_contribution": 5.3291,
           "metrics": {
-            "likes": 340,
+            "likes": 341,
             "retweets": 26,
             "replies": 1,
             "quotes": 0,
-            "views": 5969,
+            "views": 6011,
             "bookmarks": 0
           }
         }
@@ -2267,71 +2459,13 @@
           "image_url": "https://pbs.twimg.com/media/HaK7bMiXgAAm2WG.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaK7bMiXgAAm2WG.jpg",
-          "heat_contribution": 5.401,
+          "heat_contribution": 5.4014,
           "metrics": {
             "likes": 373,
             "retweets": 26,
             "replies": 1,
             "quotes": 0,
-            "views": 6227,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 29,
-      "heat": 29,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-24-456dedaed01e",
-      "rule_id": null,
-      "hot_word_zh": "问：“有什么无价的经历是你想和粉丝分享的？”Oscar：“让他们看看我们在比赛周末之外都在…",
-      "hot_word_en": "Q: \"what's a priceless experience you'd love to share with a fan?",
-      "first_seen_at": "2026-12-24T15:12:20Z",
-      "last_seen_at": "2026-12-24T15:12:20Z",
-      "anchor_item_id": "piasnews-social-b8f6ed4f0f3d333b",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2136117762439180288/vid/avc1/320x568/JtzYPOrnctePziUu.mp4?tag=29",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136117762439180288/img/eUCKTL_izdPXR-5Z.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-b8f6ed4f0f3d333b",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: Q: \"what's a priceless experience you'd love to share with a fan?\" oscar: \"for them to see what…",
-          "title_zh": "X 发帖 @laurogeitabat：问：“有什么无价的经历是你想和粉丝分享的？”Oscar：“让他们看看我们在比赛周末之外都在做什么”",
-          "summary": "Q: \"what's a priceless experience you'd love to share with a fan?\" oscar: \"for them to see what we do away from the race weekend\" https://t.co/wQ0nkF8ge1",
-          "summary_zh": "问：“有什么无价的经历是你想和粉丝分享的？”Oscar：“让他们看看我们在比赛周末之外都在做什么”",
-          "url": "https://x.com/laurogeitabat/status/2136117779535118656",
-          "published_at": "2026-12-24T15:12:20Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2136117762439180288/vid/avc1/320x568/JtzYPOrnctePziUu.mp4?tag=29",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2136117762439180288/img/eUCKTL_izdPXR-5Z.jpg",
-          "heat_contribution": 5.4125,
-          "metrics": {
-            "likes": 182,
-            "retweets": 10,
-            "replies": 0,
-            "quotes": 0,
-            "views": 2120,
+            "views": 6249,
             "bookmarks": 0
           }
         }
@@ -2383,13 +2517,13 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 5.1137,
+          "heat_contribution": 5.1228,
           "metrics": {
             "likes": 0,
-            "retweets": 109,
+            "retweets": 110,
             "replies": 0,
             "quotes": 0,
-            "views": 239,
+            "views": 241,
             "bookmarks": 0
           }
         }
