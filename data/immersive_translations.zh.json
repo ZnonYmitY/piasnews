@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:15:26.224726Z",
+  "generated_at": "2026-12-24T06:28:35.506074Z",
   "translations": {
     "items:piasnews-d21217e252cf1e6d:title:33b21e66e6bf506801c0fa90": {
       "dataset": "items",
@@ -949,6 +949,30 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-24T06:15:25.605025Z"
+    },
+    "items:piasnews-cdeff39ed797bb50:title:5b7e932aac8c7e06b17b3985": {
+      "dataset": "items",
+      "item_id": "piasnews-cdeff39ed797bb50",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Guenther Steiner tells Audi to sign Oscar Piastri over George Russell for one clear reason",
+      "zh": "Guenther Steiner 告诉 Audi 应签下 Oscar Piastri 而非 George Russell，理由很明确",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T06:28:35.286401Z"
+    },
+    "items:piasnews-cdeff39ed797bb50:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-cdeff39ed797bb50",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T06:28:35.286409Z"
     }
   },
   "retention_days": 8
