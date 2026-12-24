@@ -115,6 +115,11 @@ jobs:
         if: ${{ inputs.apply_only != true && !startsWith(needs.gate.outputs.reason, 'session_completed:') }}
         run: python scripts/validate_social_media.py --before "$RUNNER_TEMP/piasnews-before-data/social.json" --after data/social.json
 
+      - name: Refresh validated season standings
+        if: ${{ inputs.apply_only != true && (!startsWith(needs.gate.outputs.reason, 'session_completed:') || endsWith(needs.gate.outputs.reason, ':race')) }}
+        continue-on-error: true
+        run: python scripts/build_seasons.py
+
       - name: Generate LLM Chinese translation mappings
         if: ${{ !startsWith(needs.gate.outputs.reason, 'session_completed:') }}
         env:
@@ -168,7 +173,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/items.json data/daily.json data/rss.xml data/calendar.json data/session-results.json data/next-race.ics data/next-weekend.ics data/full-season.ics data/social.json data/immersive_translations.zh.json data/translation-fallback.json data/history-candidates.json data/hot-events.json data/translation_candidates.csv
+          git add public/season/seasons.json data/items.json data/daily.json data/rss.xml data/calendar.json data/session-results.json data/next-race.ics data/next-weekend.ics data/full-season.ics data/social.json data/immersive_translations.zh.json data/translation-fallback.json data/history-candidates.json data/hot-events.json data/translation_candidates.csv
           if git diff --cached --quiet; then
             echo "No Piasnews data changes."
           else

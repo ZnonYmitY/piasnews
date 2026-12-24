@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light">
     <meta name="description" content="Oscar Piastri 最近 7 天新闻与社区热点，提供热榜、日报和粉丝源三个栏目。">
     <title>Piasnews | Oscar Piastri 粉丝日报</title>
-    <link rel="stylesheet" href="styles.css?v=20260905-hot-layout">
+    <link rel="stylesheet" href="styles.css?v=20260905-hot-layout-season-1224-3">
   </head>
   <body>
     <header class="site-header">
@@ -16,7 +16,8 @@
           <span>PIASNEWS</span>
         </a>
         <nav class="header-links" aria-label="相关链接">
-          <a href="companion/">Companion</a>
+          <a id="seasonLink" href="season/">赛季数据</a>
+          <a id="companionLink" href="companion/">AI 对话</a>
           <a href="data/rss.xml">RSS</a>
           <a href="https://github.com/ZnonYmitY/piasnews">GitHub</a>
           <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN</button>
@@ -55,7 +56,10 @@
             <p id="raceWeekend"></p>
             <time id="raceStartTime"></time>
           </div>
-          <p class="race-source" id="raceCalendarMeta"></p>
+          <div class="race-foot">
+            <p class="race-source" id="raceCalendarMeta"></p>
+            <a id="raceSeasonLink" href="season/">查看全年赛历 →</a>
+          </div>
         </div>
         <div class="countdown-panel">
           <p class="countdown-label" id="countdownLabel">距离下一赛段</p>
@@ -125,6 +129,6 @@
       </div>
     </footer>
 
-    <script src="app.js?v=20260905-hot-layout-20261224-season" defer></script>
+    <script src="app.js?v=20260905-hot-layout-season-1224-3" defer></script>
   </body>
 </html>

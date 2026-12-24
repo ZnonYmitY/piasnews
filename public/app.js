@@ -332,7 +332,9 @@ const elements = {
   languageToggle: document.querySelector("#languageToggle"),
   brand: document.querySelector(".brand"),
   headerNav: document.querySelector(".header-links"),
-  navLinks: [...document.querySelectorAll(".header-links a")],
+  seasonLink: document.querySelector("#seasonLink"),
+  raceSeasonLink: document.querySelector("#raceSeasonLink"),
+  companionLink: document.querySelector("#companionLink"),
   kicker: document.querySelector(".kicker"),
   pageTitle: document.querySelector("#pageTitle"),
   reportDeck: document.querySelector(".report-deck"),
@@ -561,6 +563,9 @@ function setRaceDetails(race) {
   elements.addSeasonCalendarLink.href = "data/full-season.ics";
   elements.addSeasonCalendarLink.setAttribute("download", `${race.season || state.calendar?.season || "f1"}-full-season.ics`);
   elements.addSeasonCalendarLink.textContent = t().addSeasonCalendar;
+  const year = Number(state.calendar.season || race.season);
+  elements.raceSeasonLink.href = Number.isInteger(year) ? `season/#calendar-${year}` : "season/";
+  elements.raceSeasonLink.textContent = state.language === "zh" ? `查看 ${year} 赛历 →` : `${year} calendar →`;
   elements.officialCalendarLink.href = state.calendar.source?.official_calendar_url || race.official_url;
   elements.officialCalendarLink.textContent = t().calendarLink;
 }
@@ -1190,8 +1195,8 @@ function applyStaticLanguage() {
   elements.languageToggle.setAttribute("aria-label", t().ariaToggle);
   elements.brand.setAttribute("aria-label", state.language === "zh" ? "Piasnews 首页" : "Piasnews home");
   elements.headerNav.setAttribute("aria-label", t().navLabel);
-  elements.navLinks[0].textContent = t().rss;
-  elements.navLinks[1].textContent = t().github;
+  elements.seasonLink.textContent = state.language === "zh" ? "赛季数据" : "Seasons";
+  elements.companionLink.textContent = state.language === "zh" ? "AI 对话" : "AI chat";
   elements.kicker.textContent = t().kicker;
   elements.pageTitle.textContent = t().pageTitle;
   elements.reportDeck.textContent = t().deck;

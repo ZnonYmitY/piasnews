@@ -1548,10 +1548,6 @@ body.hot-detail-mode .tab-panel {
 }
 
 @media (max-width: 460px) {
-  .header-links a:first-child {
-    display: none;
-  }
-
   .update-panel {
     grid-template-columns: auto minmax(0, 1fr);
   }
@@ -1728,4 +1724,21 @@ body.hot-detail-mode .tab-panel {
   .loading-line {
     animation: none;
   }
+}
+
+.race-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+.race-foot .race-source { margin: 0; color: #adaea6; }
+#raceSeasonLink { color: #ff9849; font-size: 13px; font-weight: 750; text-decoration: none; }
+#raceSeasonLink:hover { text-decoration: underline; }
+@media(max-width: 520px) {
+  .site-header .header-links { gap: 10px; }
+  .header-links a[href="data/rss.xml"], .header-links a[href*="github.com"] { display: none; }
+  .header-links a { font-size: 13px; white-space: nowrap; }
 }
