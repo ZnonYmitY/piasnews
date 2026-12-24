@@ -457,7 +457,7 @@ def structured_session_result_event(
 ) -> dict[str, Any] | None:
     result = session_results.get("latest") or {}
     latest_ref = clean(result.get("session_ref"))
-    if not latest_ref:
+    if not latest_ref or result.get("archive_only"):
         return None
     # Keep the last validated result visible while a newer session is pending.
     # The collector replaces `latest` only after the new result passes validation;

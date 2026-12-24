@@ -508,11 +508,12 @@ function sessionEntriesForRace(race) {
     .map((key) => {
       const time = sessions[key] || (key === "race" ? race?.race_start : null);
       const start = new Date(time).getTime();
+      const scheduledEnd = Date.parse(race.session_ends?.[key] || "");
       return {
         key,
         time,
         start,
-        end: start + (SESSION_DURATIONS_MS[key] || 60 * 60 * 1000),
+        end: scheduledEnd > start ? scheduledEnd : start + (SESSION_DURATIONS_MS[key] || 60 * 60 * 1000),
       };
     })
     .filter((session) => session.time && Number.isFinite(session.start))

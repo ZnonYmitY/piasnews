@@ -15,9 +15,9 @@ from pathlib import Path
 from typing import Any, Callable
 
 try:
-    from should_refresh import SESSION_DURATIONS, parse_time
+    from should_refresh import CONFIRMATION_MINUTES, SESSION_DURATIONS, SESSION_RETRY_WINDOW, parse_time
 except ModuleNotFoundError:  # Imported as scripts.fetch_f1_session_results in tests/tools.
-    from scripts.should_refresh import SESSION_DURATIONS, parse_time
+    from scripts.should_refresh import CONFIRMATION_MINUTES, SESSION_DURATIONS, SESSION_RETRY_WINDOW, parse_time
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,7 +32,7 @@ RESULT_RECORD_FIELDS = (
     "session_ref", "race_id", "race_name", "race_name_zh", "session", "session_name", "session_key",
     "session_start", "session_end", "driver_number", "position", "status", "dnf", "dns", "dsq",
     "number_of_laps", "gap_to_leader", "duration", "source", "source_url", "fetched_at", "first_ranked_at",
-    "provisional",
+    "provisional", "archive_only",
 )
 SESSION_NAMES = {
     "practice_1": "Practice 1",
@@ -167,8 +167,9 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Fetch Oscar's latest completed F1 session result.")
     parser.add_argument("--calendar", default=str(ROOT / "data" / "calendar.json"))
     parser.add_argument("--output", default=str(ROOT / "data" / "session-results.json"))
+    parser.add_argument("--backfill", action="store_true", help="Explicitly archive a missed result after retries expire.")
     parser.add_argument("--now", help="Override current UTC time, ISO-8601 format.")
-    parser.add_argument("--confirmation-minutes", type=int, default=15)
+    parser.add_argument("--confirmation-minutes", type=int, default=CONFIRMATION_MINUTES)
     return parser.parse_args()
 
 
@@ -320,15 +321,22 @@ def openf1_url(endpoint: str, **params: Any) -> str:
 def choose_session(rows: list[dict[str, Any]], expected_start: datetime) -> dict[str, Any] | None:
     candidates = []
     for row in rows:
-        started = parse_time(row.get("date_start"))
+        if not isinstance(row, dict) or row.get("is_cancelled"):
+            continue
+        if type(row.get("session_key")) is not int or row["session_key"] <= 0:
+            continue
+        started = parse_time(row.get("date_start")) if isinstance(row.get("date_start"), str) else None
         if not started:
             continue
         distance = abs((started - expected_start).total_seconds())
         candidates.append((distance, row))
     if not candidates:
         return None
-    distance, row = min(candidates, key=lambda candidate: candidate[0])
-    return row if distance <= 24 * 3600 else None
+    candidates.sort(key=lambda candidate: candidate[0])
+    distance, row = candidates[0]
+    if len(candidates) > 1 and candidates[1][0] == distance:
+        return None
+    return row if distance <= 6 * 3600 else None
 
 
 def result_status(result: dict[str, Any]) -> str:
@@ -602,7 +610,7 @@ def fetch_latest_result(
     calendar: dict[str, Any],
     *,
     now: datetime,
-    confirmation_minutes: int = 15,
+    confirmation_minutes: int = CONFIRMATION_MINUTES,
     fetcher: Callable[[str], Any] = fetch_json,
     f1_fetcher: Callable[[str], Any] | None = None,
 ) -> tuple[str | None, dict[str, Any] | None, str | None, str | None]:
@@ -618,14 +626,18 @@ def fetch_latest_result(
     sessions_url = openf1_url(
         "sessions",
         year=race.get("season") or expected_start.year,
-        country_name=race.get("country"),
         session_name=SESSION_NAMES[session],
     )
     openf1_error: str | None = None
     should_try_fallback = False
     try:
         session_rows = fetcher(sessions_url)
-        openf1_session = choose_session(session_rows if isinstance(session_rows, list) else [], expected_start)
+        # Country labels differ between Jolpica and OpenF1 (e.g. UAE).
+        # Resolve the live key by type and time, never by a preseason placeholder.
+        rows = session_rows if isinstance(session_rows, list) else []
+        matching = [row for row in rows if isinstance(row, dict)
+                    and row.get("session_name", SESSION_NAMES[session]) == SESSION_NAMES[session]]
+        openf1_session = choose_session(matching, expected_start)
         if not openf1_session:
             openf1_error = "openf1_session_missing"
             should_try_fallback = True
@@ -633,7 +645,11 @@ def fetch_latest_result(
             session_key = openf1_session.get("session_key")
             result_url = openf1_url("session_result", session_key=session_key, driver_number=DRIVER_NUMBER)
             result_rows = fetcher(result_url)
-            result = (result_rows or [None])[0] if isinstance(result_rows, list) else None
+            results = result_rows if isinstance(result_rows, list) else []
+            matches = [row for row in results if isinstance(row, dict)
+                       and row.get("driver_number") == DRIVER_NUMBER
+                       and row.get("session_key", session_key) == session_key]
+            result = matches[0] if len(matches) == 1 else None
             if not isinstance(result, dict):
                 openf1_error = "openf1_result_pending"
                 should_try_fallback = True
@@ -644,7 +660,7 @@ def fetch_latest_result(
     if openf1_error is None:
         position = result_position(result)
         status = result_status(result)
-        if status == "classified" and not isinstance(position, int):
+        if status == "classified" and (position is None or not 1 <= position <= 30):
             openf1_error = "openf1_result_incomplete"
             should_try_fallback = True
         else:
@@ -760,6 +776,9 @@ def history_record(value: Any, *, now: datetime) -> dict[str, Any] | None:
     except ValueError:
         return None
     record = {field: value[field] for field in RESULT_RECORD_FIELDS if field in value}
+    if record.get("archive_only") is True:
+        record.pop("first_ranked_at", None)
+        return record
     first_value = record.get("first_ranked_at")
     first = parse_time(first_value) if isinstance(first_value, str) else None
     # A legacy snapshot can establish only its own collection time, never the
@@ -784,13 +803,16 @@ def merge_result_history(
         ref = record["session_ref"]
         old = by_ref.get(ref)
         if old is not None:
-            first = min([old, record], key=lambda item: parse_time(item["first_ranked_at"]))["first_ranked_at"]
+            first = min((item["first_ranked_at"] for item in (old, record) if item.get("first_ranked_at")),
+                        key=parse_time, default=None)
             # Archived observations win ties over legacy previous.latest. Only
             # this run's explicit provider record can revise an equal-time row.
             observed, old_observed = parse_time(record["fetched_at"]), parse_time(old["fetched_at"])
             if observed < old_observed or observed == old_observed and not is_current_provider_record:
                 record = dict(old)
-            record["first_ranked_at"] = first
+            if first:
+                record.pop("archive_only", None)
+                record["first_ranked_at"] = first
         by_ref[ref] = record
     return sorted(
         by_ref.values(), key=lambda item: (parse_time(item["session_start"]), item["session_ref"]), reverse=True
@@ -802,10 +824,19 @@ def build_payload(
     previous: dict[str, Any],
     *,
     now: datetime,
-    confirmation_minutes: int = 15,
+    confirmation_minutes: int = CONFIRMATION_MINUTES,
     fetcher: Callable[[str], Any] = fetch_json,
     f1_fetcher: Callable[[str], Any] | None = None,
+    backfill: bool = False,
 ) -> dict[str, Any]:
+    completed = latest_completed_session(calendar, now, confirmation_minutes)
+    # Between seasons do not replace a verified result with a synthetic pending state.
+    if not completed or (now - completed[2] > SESSION_RETRY_WINDOW and not backfill):
+        return {
+            **previous,
+            "result_available": previous.get("result_available", False),
+            "results": merge_result_history(previous, None, now=now),
+        }
     attempted_ref, latest, error, fallback_error = fetch_latest_result(
         calendar,
         now=now,
@@ -820,7 +851,11 @@ def build_payload(
             previous_latest = {}
         if previous_latest.get("session_ref") != latest.get("session_ref"):
             previous_latest = next((record for record in history if record["session_ref"] == latest.get("session_ref")), {})
-        if previous_latest.get("session_ref") == latest.get("session_ref"):
+        if previous_latest.get("archive_only") or (
+            backfill and now - completed[2] > SESSION_RETRY_WINDOW and not previous_latest
+        ):
+            latest["archive_only"] = True
+        elif previous_latest.get("session_ref") == latest.get("session_ref"):
             latest["first_ranked_at"] = (
                 previous_latest.get("first_ranked_at")
                 or previous_latest.get("fetched_at")
@@ -857,7 +892,13 @@ def main() -> int:
         confirmation_minutes=args.confirmation_minutes,
         fetcher=client.fetch_json,
         f1_fetcher=fetch_f1_resource,
+        backfill=args.backfill,
     )
+    if payload == previous or not payload.get("attempted_session_ref"):
+        print("No completed session in the retry window. Preserving existing results.")
+        return 0
+    if args.backfill and not payload["result_available"]:
+        raise RuntimeError(f"Backfill unavailable: {payload.get('last_error')}. Preserving existing results.")
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if payload["result_available"]:
@@ -878,7 +919,7 @@ def main() -> int:
                     summary.write(f"- Safe error code: `{error}`\n")
                     if fallback_error:
                         summary.write(f"- Fallback error code: `{fallback_error}`\n")
-                    summary.write("- The session remains unhandled and will be retried.\n")
+                    summary.write("- Retries stop 18 hours after the confirmation window opens.\n")
     return 0
 
 

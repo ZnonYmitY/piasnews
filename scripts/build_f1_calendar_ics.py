@@ -132,7 +132,10 @@ def event_for_session(race: dict[str, Any], session_key: str) -> dict[str, str] 
     if not start_value:
         return None
     start = parse_utc(start_value)
-    end = start + SESSION_DURATIONS.get(session_key, timedelta(hours=1))
+    end_value = (race.get("session_ends") or {}).get(session_key)
+    end = parse_utc(end_value) if end_value else None
+    if not end or end <= start:
+        end = start + SESSION_DURATIONS.get(session_key, timedelta(hours=1))
     label = SESSION_LABELS.get(session_key, session_key.replace("_", " ").title())
     race_name = race.get("name") or "Formula 1 Grand Prix"
     circuit = race.get("circuit") or ""

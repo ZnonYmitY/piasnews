@@ -12,6 +12,9 @@ from typing import Any
 from zoneinfo import ZoneInfo
 
 
+# Same window as latestReadySession in worker/src/index.js.
+SESSION_RETRY_WINDOW = timedelta(hours=18)
+CONFIRMATION_MINUTES = 15
 SESSION_DURATIONS = {
     "practice_1": 60,
     "practice_2": 60,
@@ -31,7 +34,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--now", help="Override current UTC time.")
     parser.add_argument("--daily-hour", type=int, default=7)
     parser.add_argument("--daily-timezone", default="Asia/Shanghai")
-    parser.add_argument("--confirmation-minutes", type=int, default=15)
+    parser.add_argument("--confirmation-minutes", type=int, default=CONFIRMATION_MINUTES)
     parser.add_argument("--force", action="store_true")
     return parser.parse_args()
 
@@ -120,7 +123,10 @@ def decision(
         daily_timezone=daily_timezone,
     ):
         return True, "daily_refresh_due"
-    completed = [row for row in session_ready_times(calendar, confirmation_minutes) if row[0] <= now]
+    completed = [
+        row for row in session_ready_times(calendar, confirmation_minutes)
+        if now - SESSION_RETRY_WINDOW <= row[0] <= now
+    ]
     if completed and completed[-1][1] != handled_session_ref:
         return True, f"session_completed:{completed[-1][1]}"
     if force:
