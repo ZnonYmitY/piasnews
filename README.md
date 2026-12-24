@@ -928,7 +928,7 @@ launchctl print gui/$(id -u)/com.znonymity.piasnews.immersive
 
 To enable Feishu notifications for new translation badcase Excel exports, create a Feishu incoming webhook in the target group and add it as the GitHub Actions secret `FEISHU_WEBHOOK_URL`. The notification sends a link to the latest published Excel file; uploading the file itself requires a Feishu app with file-upload permission.
 
-To enable the separate daily group notification, use the other Feishu account to create a custom bot in that group and add its webhook URL as the GitHub Actions secret `PIASNEWS_FEISHU_WEBHOOK_URL`. This bot is intentionally separate from `FEISHU_WEBHOOK_URL`: `.github/workflows/notify-feishu-daily.yml` sends the previous 24 hours of website updates and the current published hot ranking as two messages at 08:00 Asia/Shanghai every day.
+To enable the separate daily group notification, use the other Feishu account to create a custom bot in that group and add its webhook URL as the GitHub Actions secret `PIASNEWS_FEISHU_WEBHOOK_URL`. This bot is intentionally separate from `FEISHU_WEBHOOK_URL`: `.github/workflows/notify-feishu-daily.yml` schedules two interactive cards every day at 08:00 Asia/Shanghai. They show posts from the 24 hours ending at the published snapshot and the current hot ranking. Scheduled and manual runs on main share a daily delivery check. Once the send step has started, a second run that day skips both cards, even after a partial failure. Check the individual card acknowledgements in the first run before recovering any missing delivery. Use `--preview-dir <dir>` with the notification script for a local preview without sending.
 
 Update locally:
 

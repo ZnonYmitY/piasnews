@@ -126,8 +126,9 @@ def main(argv: list[str] | None = None) -> int:
             for filename, body in zip(("daily-card.json", "hot-card.json"), cards):
                 (args.preview_dir / filename).write_bytes(encode(body))
         else:
-            for body in cards:
+            for name, body in zip(("daily", "ranking"), cards):
                 post_card(args.webhook_url, body)
+                print(f"Feishu accepted the {name} card.", flush=True)
         return 0
     post_feishu_text(args.webhook_url, build_daily_update_text(summary))
     post_feishu_text(args.webhook_url, build_hot_ranking_text(hot_payload, args.page_url))

@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: piasnews-feishu-daily
@@ -15,14 +16,40 @@ concurrency:
 
 jobs:
   notify:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1
     runs-on: ubuntu-latest
     steps:
+      # Manual dispatch and a delayed cron share the same concurrency group.
+      # Check actual send attempts, so a preflight failure can still be recovered.
+      - name: Check today's Feishu delivery
+        id: delivery
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          today="$(TZ=Asia/Shanghai date +%F)"
+          since="$(TZ=Asia/Shanghai python3 -c 'from datetime import datetime, timezone; print(datetime.now().astimezone().replace(hour=0, minute=0, second=0).astimezone(timezone.utc).strftime("%FT%TZ"))')"
+          api="repos/$GITHUB_REPOSITORY/actions"
+          runs="$(gh api "$api/workflows/notify-feishu-daily.yml/runs?branch=main&created=%3E%3D$since&per_page=100" --paginate --jq '.workflow_runs[].id')"
+          for run in $runs; do
+            [[ "$run" == "$GITHUB_RUN_ID" ]] && continue
+            attempt="$(gh api "$api/runs/$run/jobs" --jq '.jobs[].steps[]? | select(.name == "Send daily update and hot ranking" and .started_at != null and .conclusion != "skipped") | .status')"
+            if [[ -n "$attempt" ]]; then
+              echo "Delivery already attempted for $today in run $run. Skipping both cards."
+              exit 0
+            fi
+          done
+          echo "send=true" >> "$GITHUB_OUTPUT"
+
       - name: Checkout
+        if: steps.delivery.outputs.send == 'true'
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Prepare previous-day data snapshot
+        if: steps.delivery.outputs.send == 'true'
         shell: bash
         run: |
           mkdir -p "$RUNNER_TEMP/piasnews-before-data"
@@ -35,10 +62,12 @@ jobs:
           done
 
       - name: Send daily update and hot ranking
+        if: steps.delivery.outputs.send == 'true'
         env:
           PIASNEWS_FEISHU_WEBHOOK_URL: ${{ secrets.PIASNEWS_FEISHU_WEBHOOK_URL }}
           PIASNEWS_PAGE_URL: https://znonymity.github.io/piasnews/
         run: |
+          : "${PIASNEWS_FEISHU_WEBHOOK_URL:?Missing daily Feishu webhook}"
           python scripts/notify_feishu_daily.py \
             --format card \
             --before-dir "$RUNNER_TEMP/piasnews-before-data" \
