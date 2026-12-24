@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:47:51.051945Z",
+  "generated_at": "2026-12-24T08:25:03.153276Z",
   "window_days": 7,
   "total_items": 19,
   "latest_date": "2026-12-24",
@@ -87,8 +87,9 @@
       "query": "site:formula1.com/en/latest \"Piastri\" when:3d",
       "source_group": "official_direct",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=site%3Aformula1.com%2Fen%2Flatest+%22Piastri%22+when%3A3d",
-      "ok": true,
-      "items": 1
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "query": "site:oscarpiastri.com \"Piastri\" when:3d",
@@ -102,14 +103,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 70
+      "items": 71
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 61
+      "items": 65
     },
     {
       "query": "\"OP81\" when:3d",
@@ -130,7 +131,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 25
+      "items": 24
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
@@ -142,11 +143,11 @@
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 88,
+      "checked": 91,
       "kept": 19,
       "results": {
-        "outside_window": 40,
-        "publisher_date_missing": 23,
+        "outside_window": 42,
+        "publisher_date_missing": 24,
         "publisher_unavailable": 6,
         "verified": 19
       }
