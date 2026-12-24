@@ -98,13 +98,16 @@ class HotEventPublishWorkflowTests(unittest.TestCase):
     def test_session_result_refresh_is_not_blocked_by_unrelated_feed_collection(self):
         workflow = (ROOT / ".github/workflows" / "update-piasnews.yml").read_text(encoding="utf-8")
 
+        self.assertNotIn("argos", workflow.lower())
+        self.assertIn("--fallback-to-source", workflow)
         result_step = workflow.index("- name: Fetch latest Oscar session result")
         hot_step = workflow.index("- name: Build merged hot-event ranking")
         for step_name in (
             "Fetch latest Piasnews data",
             "Fetch Formula 1 calendar",
             "Fetch optional X and Instagram social data",
-            "Install offline Chinese translation fallback",
+            "Generate LLM Chinese translation mappings",
+            "Apply Chinese translation mappings",
             "Build history-review candidates",
             "Notify Feishu translation badcases",
         ):

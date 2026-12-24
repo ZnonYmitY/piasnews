@@ -104,14 +104,6 @@ jobs:
         if: ${{ inputs.apply_only != true && !startsWith(needs.gate.outputs.reason, 'session_completed:') }}
         run: python scripts/validate_social_media.py --before "$RUNNER_TEMP/piasnews-before-data/social.json" --after data/social.json
 
-      - name: Install offline Chinese translation fallback
-        if: ${{ !startsWith(needs.gate.outputs.reason, 'session_completed:') }}
-        run: python -m pip install argostranslate
-
-      - name: Apply offline Chinese translation fallback
-        if: ${{ !startsWith(needs.gate.outputs.reason, 'session_completed:') }}
-        run: python scripts/translate_zh_argos.py --items data/items.json --social data/social.json --strict-argos
-
       - name: Generate LLM Chinese translation mappings
         if: ${{ !startsWith(needs.gate.outputs.reason, 'session_completed:') }}
         env:
@@ -122,7 +114,7 @@ jobs:
 
       - name: Apply Chinese translation mappings
         if: ${{ !startsWith(needs.gate.outputs.reason, 'session_completed:') }}
-        run: python scripts/apply_immersive_translations.py --mapping data/immersive_translations.zh.json --items data/items.json --social data/social.json --engine piasnews_llm_translation --engine immersive_translate_chrome
+        run: python scripts/apply_immersive_translations.py --mapping data/immersive_translations.zh.json --items data/items.json --social data/social.json --engine piasnews_llm_translation --engine immersive_translate_chrome --fallback-to-source
 
       - name: Prune inactive translation cache
         if: ${{ !startsWith(needs.gate.outputs.reason, 'session_completed:') }}

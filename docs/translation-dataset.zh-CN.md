@@ -90,7 +90,7 @@ CSV 可以直接用 Excel / WPS / Numbers 打开。暂不把 `.xlsx` 作为主�
 
 1. 新抓取数据进入 `data/items.json` / `data/social.json`。
 2. 抓取脚本先写入确定性中文概括或英文兜底，保证没有映射时页面也能发布。
-3. GitHub Actions 先调用 `scripts/translate_zh_argos.py` 生成离线中文 fallback。
+3. GitHub Actions 检查翻译缓存。在发布时，缺译字段保留原文，可翻译的文本进入待翻译列表。
 4. 如果配置了 `PIASNEWS_LLM_TRANSLATION_API_KEY`，GitHub Actions 调用 `scripts/translate_zh_llm_mapping.py`，对缺失映射的新内容生成 `engine=piasnews_llm_translation` 的映射；未配置或调用失败时跳过。
 5. GitHub Actions 调用 `scripts/apply_immersive_translations.py`，把 `data/immersive_translations.zh.json` 中 `engine=piasnews_llm_translation` 和 `engine=immersive_translate_chrome` 的映射覆盖到 `title_zh` / `summary_zh`。匹配优先使用当前 key，线上应用时按 `dataset + target_field + source_text` 兜底，因此 item id 变化不会让同一英文原文的映射失效。
 6. 沉浸式映射采集脚本使用 `PIASNEWS_IMMERSIVE_PUBLISH=1` 发布时，会触发 `update-piasnews.yml` 的 `apply_only=true` 模式：跳过新闻、赛历和社交源重新抓取，只应用当前数据上的翻译、auto-repair、badcase audit 和 Pages 部署。它现在主要承担 LLM 映射缺失或失败后的兜底增强。

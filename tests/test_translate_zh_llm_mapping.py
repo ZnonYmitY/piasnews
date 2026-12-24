@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import apply_immersive_translations as immersive  # noqa: E402
+from build_translation_fallback_status import fallback_status
 import translate_zh_llm_mapping as llm_mapping  # noqa: E402
 
 
@@ -144,6 +145,55 @@ class TranslateZhLlmMappingTest(unittest.TestCase):
         )
 
         self.assertEqual(result, "Oscar 和 Lando 在 McLaren 的 Drive to Survive 片段里聊天")
+
+    def test_outage_preserves_cache_completed_batches_and_full_source_text(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            items, social, mapping = (Path(tmpdir) / name for name in ("items", "social", "mapping"))
+            title = "Cached headline"
+            summary = "New summary"
+            post = "Long social post " * 10 + "https://example.org/post"
+            items.write_text(json.dumps({"items": [{"id": "a", "title": title, "summary": summary}]}))
+            social.write_text(json.dumps({"items": [{"id": "b", "summary": post, "summary_zh": "旧译文"}]}))
+            cache_key = llm_mapping.target_key("items", "a", "title", title)
+            mapping.write_text(json.dumps({"translations": {cache_key: {
+                "dataset": "items", "target_field": "title_zh", "source_text": title,
+                "zh": "缓存标题", "engine": "immersive_translate_chrome",
+            }}}))
+            key = llm_mapping.target_key("items", "a", "summary", summary)
+            client = mock.Mock(side_effect=[
+                json.dumps({"translations": [{"key": key, "zh": "新摘要"}]}),
+                TimeoutError("timeout"),
+            ])
+            args = ["translate", "--items", str(items), "--social", str(social), "--mapping", str(mapping)]
+            with (
+                mock.patch.object(sys, "argv", args + ["--batch-size", "1"]),
+                mock.patch.dict(os.environ, {"PIASNEWS_LLM_TRANSLATION_API_KEY": "fake"}),
+                mock.patch.object(llm_mapping, "openai_chat_completion_client", return_value=client),
+            ):
+                self.assertEqual(llm_mapping.main(), 0)
+            self.assertEqual(client.call_count, 2)
+            with mock.patch.object(sys, "argv", args + [
+                "--engine", llm_mapping.ENGINE, "--engine", "immersive_translate_chrome", "--fallback-to-source",
+            ]):
+                self.assertEqual(immersive.main(), 0)
+            news = json.loads(items.read_text())["items"][0]
+            self.assertEqual((news["title_zh"], news["summary_zh"]), ("缓存标题", "新摘要"))
+            self.assertEqual(json.loads(social.read_text())["items"][0]["summary_zh"], post)
+            status = fallback_status(items, social, mapping)
+            self.assertEqual(status["pending_count"], 1)
+            self.assertEqual(status["items"][0]["source_text"], post)
+
+    def test_no_mapping_publishes_original_news_instead_of_placeholders(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            items = Path(tmpdir) / "items"
+            items.write_text(json.dumps({"items": [{
+                "title": "Fresh headline", "summary": "Full summary",
+                "title_zh": "自动概括", "summary_zh": "自动摘要",
+            }]}))
+            self.assertEqual(immersive.apply_item_translations(items, {}, fallback_to_source=True), 0)
+            row = json.loads(items.read_text())["items"][0]
+            self.assertEqual(row["title_zh"], row["title"])
+            self.assertEqual(row["summary_zh"], row["summary"])
 
     def test_cli_skips_without_api_key(self):
         with tempfile.TemporaryDirectory() as tmpdir:

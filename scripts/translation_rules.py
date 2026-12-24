@@ -1,25 +1,15 @@
-#!/usr/bin/env python3
-"""Generate Chinese title and summary fields with optional Argos Translate.
-
-The workflow is intentionally build-time only: visitors and installed skills read
-static JSON and do not call an online translation API. If Argos or its en->zh
-model is unavailable, the script falls back to deterministic glossary cleanup so
-data generation remains reliable.
-"""
+"""Shared glossary, manual translation rules and social formatting."""
 
 from __future__ import annotations
 
-import argparse
 import csv
 import html
-import json
 import re
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 
 
 URL_RE = re.compile(r"https?://\S+")
-CJK_RE = re.compile(r"[\u3400-\u9fff]")
 WHITESPACE_RE = re.compile(r"\s+")
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_GLOSSARY_PATH = ROOT / "data" / "translation_glossary.csv"
@@ -59,22 +49,8 @@ TERM_REPLACEMENTS = (
 )
 
 
-def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Translate Piasnews static JSON Chinese fields.")
-    parser.add_argument("--items", default="data/items.json", help="News items JSON path.")
-    parser.add_argument("--social", default="data/social.json", help="Social items JSON path.")
-    parser.add_argument("--glossary", default=str(DEFAULT_GLOSSARY_PATH), help="Approved glossary CSV path.")
-    parser.add_argument("--review", default=str(DEFAULT_REVIEW_PATH), help="Approved manual translation review CSV path.")
-    parser.add_argument("--strict-argos", action="store_true", help="Fail if Argos en->zh translation is unavailable.")
-    return parser.parse_args()
-
-
 def clean_text(value: str | None) -> str:
     return WHITESPACE_RE.sub(" ", URL_RE.sub("", html.unescape(value or ""))).strip()
-
-
-def has_cjk(value: str | None) -> bool:
-    return bool(CJK_RE.search(value or ""))
 
 
 def approved_row(row: dict[str, str]) -> bool:
@@ -246,171 +222,8 @@ def manual_headline_translation(text: str) -> str | None:
     return None
 
 
-def fallback_title(text: str, *, prefix: str = "") -> str:
-    cleaned = apply_glossary(clean_text(text))
-    if not cleaned:
-        return prefix.rstrip("：")
-    if len(cleaned) > 88:
-        cleaned = cleaned[:87].rstrip() + "…"
-    return f"{prefix}{cleaned}" if prefix else cleaned
-
-
-def load_argos_translator(
-    strict: bool = False,
-    glossary: tuple[tuple[str, str, bool], ...] | None = None,
-) -> Callable[[str], str] | None:
-    try:
-        import argostranslate.package
-        import argostranslate.translate
-    except Exception as exc:  # noqa: BLE001 - optional dependency
-        if strict:
-            raise RuntimeError(f"Argos Translate import failed: {exc}") from exc
-        return None
-
-    from_code = "en"
-    to_code = "zh"
-
-    def installed_pair_available() -> bool:
-        installed = argostranslate.translate.get_installed_languages()
-        source_language = next((item for item in installed if item.code == from_code), None)
-        target_language = next((item for item in installed if item.code == to_code), None)
-        if not source_language or not target_language:
-            return False
-        try:
-            source_language.get_translation(target_language)
-            return True
-        except Exception:  # noqa: BLE001 - package may not be installed
-            return False
-
-    try:
-        if not installed_pair_available():
-            argostranslate.package.update_package_index()
-            packages = argostranslate.package.get_available_packages()
-            package = next(
-                item for item in packages
-                if item.from_code == from_code and item.to_code == to_code
-            )
-            argostranslate.package.install_from_path(package.download())
-    except Exception as exc:  # noqa: BLE001 - network/model availability
-        if strict:
-            raise RuntimeError(f"Argos en->zh package setup failed: {exc}") from exc
-        return None
-
-    def translate(text: str) -> str:
-        cleaned = clean_text(text)
-        if not cleaned:
-            return ""
-        try:
-            return apply_glossary(argostranslate.translate.translate(cleaned, from_code, to_code), glossary)
-        except Exception as exc:  # noqa: BLE001 - keep data generation reliable
-            if strict:
-                raise RuntimeError(f"Argos translation failed: {exc}") from exc
-            return apply_glossary(cleaned, glossary)
-
-    return translate
-
-
-def translate_or_fallback(
-    text: str,
-    translator: Callable[[str], str] | None,
-    *,
-    prefix: str = "",
-    manual_translations: dict[str, str] | None = None,
-) -> str:
-    cleaned = clean_text(text)
-    if not cleaned:
-        return ""
-    manual = manual_translation_for(cleaned, manual_translations)
-    if manual:
-        return f"{prefix}{manual}" if prefix else manual
-    manual = manual_headline_translation(cleaned)
-    if manual:
-        return f"{prefix}{manual}" if prefix else manual
-    if translator:
-        translated = translator(cleaned)
-        if translated and translated != cleaned:
-            return repair_translation_by_source(cleaned, translated)
-    return fallback_title(cleaned, prefix=prefix)
-
-
-def update_news_item(
-    item: dict[str, Any],
-    translator: Callable[[str], str] | None,
-    manual_translations: dict[str, str] | None = None,
-) -> None:
-    title = clean_text(item.get("title"))
-    summary = clean_text(item.get("summary"))
-    if title:
-        manual = manual_translation_for(title, manual_translations) or manual_headline_translation(title)
-        existing_title_zh = clean_text(item.get("title_zh"))
-        if manual:
-            item["title_zh"] = manual
-        elif translator:
-            item["title_zh"] = translate_or_fallback(title, translator, manual_translations=manual_translations)
-        elif existing_title_zh and has_cjk(existing_title_zh):
-            item["title_zh"] = repair_translation_by_source(title, existing_title_zh)
-        else:
-            item["title_zh"] = fallback_title(title)
-    existing_summary_zh = clean_text(item.get("summary_zh"))
-    if existing_summary_zh and has_cjk(existing_summary_zh):
-        item["summary_zh"] = repair_translation_by_source(summary or title, existing_summary_zh)
-    elif summary:
-        item["summary_zh"] = translate_or_fallback(summary, translator, manual_translations=manual_translations)
-
-
 def social_prefix(item: dict[str, Any]) -> str:
     platform = "Instagram" if item.get("source_type") == "instagram" else "X"
     kind = "转帖" if item.get("post_kind") == "repost" else "发帖"
     source = item.get("source") or ""
     return f"{platform} {kind} {source}："
-
-
-def update_social_item(
-    item: dict[str, Any],
-    translator: Callable[[str], str] | None,
-    manual_translations: dict[str, str] | None = None,
-) -> None:
-    summary = clean_text(item.get("summary") or item.get("title"))
-    if summary:
-        translated = translate_or_fallback(summary, translator, manual_translations=manual_translations)
-        item["summary_zh"] = translated
-        item["title_zh"] = f"{social_prefix(item)}{translated}"
-
-
-def update_payload(
-    path: Path,
-    updater: Callable[[dict[str, Any], Callable[[str], str] | None, dict[str, str] | None], None],
-    translator: Callable[[str], str] | None,
-    manual_translations: dict[str, str] | None = None,
-) -> int:
-    if not path.exists():
-        return 0
-    payload = json.loads(path.read_text())
-    items = payload.get("items", [])
-    if not isinstance(items, list):
-        return 0
-    for item in items:
-        if isinstance(item, dict):
-            updater(item, translator, manual_translations)
-    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
-    return len(items)
-
-
-def main() -> int:
-    args = parse_args()
-    glossary = load_glossary(args.glossary)
-    manual_translations = load_manual_translations(args.review)
-    translator = load_argos_translator(strict=args.strict_argos, glossary=glossary)
-    news_count = update_payload(Path(args.items), update_news_item, translator, manual_translations)
-    social_count = update_payload(Path(args.social), update_social_item, translator, manual_translations)
-    mode = "argos" if translator else "fallback"
-    print(
-        f"Translated Chinese fields with {mode}: "
-        f"news={news_count} social={social_count} "
-        f"glossary={len(glossary)} manual={len(manual_translations)}"
-    )
-    return 0
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())

@@ -1,4 +1,3 @@
-import json
 import sys
 import tempfile
 import unittest
@@ -8,29 +7,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-import translate_zh_argos as translator  # noqa: E402
+import translation_rules as translator  # noqa: E402
 
 
-class TranslateZhArgosTest(unittest.TestCase):
-    def test_fallback_title_applies_f1_glossary(self):
-        result = translator.translate_or_fallback("Piastri takes pole in Austrian GP", None)
+class TranslationRulesTest(unittest.TestCase):
+    def test_title_applies_f1_glossary(self):
+        result = translator.apply_glossary("Piastri takes pole in Austrian GP")
 
         self.assertIn("Piastri", result)
         self.assertIn("杆位", result)
         self.assertIn("奥地利大奖赛", result)
 
     def test_manual_headline_translation_handles_current_mclaren_title(self):
-        result = translator.translate_or_fallback(
+        result = translator.manual_headline_translation(
             "Oscar Piastri bemoans ‘magicless’ reality of ‘very tough’ McLaren situation",
-            None,
         )
 
         self.assertEqual(result, "Oscar Piastri 谈到 McLaren 的艰难处境：缺少“魔法”")
 
     def test_manual_headline_translation_handles_red_bull_move_context(self):
-        result = translator.translate_or_fallback(
+        result = translator.manual_headline_translation(
             "Webber preparing Red Bull move for Piastri",
-            None,
         )
 
         self.assertEqual(result, "Webber 准备推动 Piastri 转会 Red Bull")
@@ -49,9 +46,9 @@ class TranslateZhArgosTest(unittest.TestCase):
 
         for source, expected in cases.items():
             with self.subTest(source=source):
-                self.assertEqual(translator.translate_or_fallback(source, None), expected)
+                self.assertEqual(translator.manual_headline_translation(source), expected)
 
-    def test_repairs_argos_social_f1_terms_by_source(self):
+    def test_repairs_social_f1_terms_by_source(self):
         cases = {
             "OSCARS SPECIAL HELMETS FOR SILVERSTONE WEEKEND":
                 ("奥斯克特别直升机 一周后", "Oscar Silverstone 周末特别头盔"),
@@ -69,56 +66,6 @@ class TranslateZhArgosTest(unittest.TestCase):
             with self.subTest(source=source):
                 self.assertEqual(translator.repair_translation_by_source(source, raw_zh), expected)
 
-    def test_updates_news_and_social_payloads(self):
-        def fake_translate(text):
-            return f"译文:{text}"
-
-        with tempfile.TemporaryDirectory() as tmpdir:
-            news_path = Path(tmpdir) / "items.json"
-            social_path = Path(tmpdir) / "social.json"
-            news_path.write_text(json.dumps({
-                "items": [
-                    {
-                        "title": "Piastri takes pole in Austrian GP",
-                        "summary": "Race-week or performance-related item.",
-                        "summary_zh": "媒体来源围绕 Piastri 比赛动态展开。",
-                    }
-                ]
-            }))
-            social_path.write_text(json.dumps({
-                "items": [
-                    {
-                        "source": "@PiastriNews",
-                        "source_type": "x",
-                        "post_kind": "post",
-                        "summary": "Oscar talks about qualifying.",
-                    }
-                ]
-            }))
-
-            self.assertEqual(translator.update_payload(news_path, translator.update_news_item, fake_translate), 1)
-            self.assertEqual(translator.update_payload(social_path, translator.update_social_item, fake_translate), 1)
-
-            news = json.loads(news_path.read_text())
-            social = json.loads(social_path.read_text())
-            self.assertEqual(news["items"][0]["title_zh"], "译文:Piastri takes 杆位 in 奥地利大奖赛")
-            self.assertEqual(news["items"][0]["summary_zh"], "媒体来源围绕 Piastri 比赛动态展开。")
-            self.assertEqual(social["items"][0]["summary_zh"], "译文:Oscar talks about 排位赛.")
-            self.assertEqual(social["items"][0]["title_zh"], "X 发帖 @PiastriNews：译文:Oscar talks about 排位赛.")
-
-    def test_news_update_preserves_existing_chinese_when_translator_unavailable(self):
-        item = {
-            "title": "Mark Webber is now in talks with surprise midfield team over potential Oscar Piastri deal",
-            "title_zh": "Mark Webber 正在与一支意外的中游车队讨论潜在 Oscar Piastri 交易",
-        }
-
-        translator.update_news_item(item, None, {})
-
-        self.assertEqual(
-            item["title_zh"],
-            "Mark Webber 正与一支意外的中游车队商谈潜在的 Oscar Piastri 转会",
-        )
-
     def test_loads_approved_manual_translation_only(self):
         with tempfile.TemporaryDirectory() as tmpdir:
             review_path = Path(tmpdir) / "translation_review.csv"
@@ -132,15 +79,14 @@ class TranslateZhArgosTest(unittest.TestCase):
             manual = translator.load_manual_translations(review_path)
 
         self.assertEqual(
-            translator.translate_or_fallback(
+            translator.manual_translation_for(
                 "Antonelli pips Piastri to top Austria FP2",
-                None,
                 manual_translations=manual,
             ),
             "Antonelli 微弱优势力压 Piastri，领跑奥地利二练",
         )
         self.assertNotEqual(
-            translator.translate_or_fallback("Pending title", None, manual_translations=manual),
+            translator.manual_translation_for("Pending title", manual),
             "待确认标题",
         )
 
@@ -167,16 +113,15 @@ class TranslateZhArgosTest(unittest.TestCase):
         for source, expected in cases.items():
             with self.subTest(source=source):
                 self.assertEqual(
-                    translator.translate_or_fallback(source, None, manual_translations=manual),
+                    translator.manual_translation_for(source, manual),
                     expected,
                 )
 
     def test_default_review_handles_ferrari_top_three_quote(self):
         manual = translator.load_manual_translations()
 
-        result = translator.translate_or_fallback(
+        result = translator.manual_translation_for(
             'Q: Might you hope to use your tyres better and make up some places? "We\'ll have to see. I mean the Ferraris being in the top 3 is impressive. They didn\'t look amazing yesterday, today they\'ve definitely made a step forward. I think in the race, they\'re generally quick in all the corners and not so much on the straights. So if that means they have more downforce then in this heat, that\'s only a good thing for them. We\'ll try our best obviously but I think it\'ll be a tough race and everyone pretty close on pace" https://t.co/example',
-            None,
             manual_translations=manual,
         )
 
@@ -189,9 +134,8 @@ class TranslateZhArgosTest(unittest.TestCase):
         }
 
         self.assertEqual(
-            translator.translate_or_fallback(
+            translator.manual_translation_for(
                 "NO FURTHER ACTION !!! p4 is secured 💪🏻 https://t.co/example",
-                None,
                 manual_translations=manual,
             ),
             "不再处罚，P4 保住了",
@@ -203,9 +147,8 @@ class TranslateZhArgosTest(unittest.TestCase):
         }
 
         self.assertEqual(
-            translator.translate_or_fallback(
+            translator.manual_translation_for(
                 "OSCAR'S OVERTAKE AT THE START 😮‍💨",
-                None,
                 manual_translations=manual,
             ),
             "Oscar 起步阶段的超车",
@@ -218,9 +161,8 @@ class TranslateZhArgosTest(unittest.TestCase):
         }
 
         self.assertEqual(
-            translator.translate_or_fallback(
-                'Q: "do you think p4 was the maximum of the car today?" oscar: "definitely. mercedes &amp; max were in a different league today." https://t.co/example',
-                None,
+            translator.manual_translation_for(
+                translator.clean_text('Q: "do you think p4 was the maximum of the car today?" oscar: "definitely. mercedes &amp; max were in a different league today." https://t.co/example'),
                 manual_translations=manual,
             ),
             "问：你觉得 P4 是今天赛车能达到的上限吗？Oscar：Mercedes 和 Max 今天在另一个级别。",

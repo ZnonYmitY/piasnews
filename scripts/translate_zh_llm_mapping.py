@@ -3,8 +3,7 @@
 
 This script writes the same mapping file consumed by
 apply_immersive_translations.py. It is intentionally optional: when no API key is
-configured, the workflow skips it and the existing Immersive/Argos fallbacks keep
-the site publishable.
+configured, the workflow publishes cached translations and original text.
 """
 
 from __future__ import annotations
@@ -12,12 +11,12 @@ from __future__ import annotations
 import argparse
 import hashlib
 import html
+import http.client
 import json
 import os
 import re
 import sys
 import time
-import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -336,16 +335,21 @@ def main() -> int:
         timeout=args.timeout,
     )
     translated: dict[str, str] = {}
-    try:
-        for batch in chunked(targets, max(1, args.batch_size)):
+    for batch in chunked(targets, max(1, args.batch_size)):
+        try:
             translated.update(translate_batch(batch, client))
-            time.sleep(0.2)
-    except (RuntimeError, urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
-        if args.strict:
-            raise
-        print(f"LLM translation mapping skipped after API error: {exc}", file=sys.stderr)
-        return 0
+        except (OSError, http.client.HTTPException, RuntimeError, ValueError,
+                TypeError, AttributeError, LookupError) as exc:
+            if args.strict:
+                raise
+            # Preserve completed batches. Missing keys remain eligible for retry.
+            print(f"LLM translation paused after API error: {exc}", file=sys.stderr)
+            break
+        time.sleep(0.2)
 
+    if not translated:
+        print(f"No new translations for {len(targets)} targets. Using cache and source text.")
+        return 0
     added = update_mapping(mapping, targets, translated, model=args.model, base_url=args.base_url)
     mapping_path.write_text(json.dumps(mapping, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Generated LLM translation mappings: targets={len(targets)} translated={len(translated)} added={added}")

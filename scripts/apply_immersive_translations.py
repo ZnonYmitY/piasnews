@@ -1,12 +1,5 @@
 #!/usr/bin/env python3
-"""Apply locally captured Immersive Translate mappings to static JSON.
-
-The Chrome extension cannot run inside GitHub Actions, so the workflow treats
-the captured mapping file as a reviewed build input. This script applies those
-translations after fetchers have populated deterministic Chinese or English
-fallback fields. Approved review rows are optional and are not part of the
-default production path.
-"""
+"""Apply cached LLM and Immersive translations to static news and social data."""
 
 from __future__ import annotations
 
@@ -27,7 +20,7 @@ WHITESPACE_RE = re.compile(r"\s+")
 URL_RE = re.compile(r"https?://\S+")
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from translate_zh_argos import (  # noqa: E402
+from translation_rules import (  # noqa: E402
     apply_glossary,
     load_manual_translations,
     manual_headline_translation,
@@ -47,6 +40,10 @@ def parse_args() -> argparse.Namespace:
         action="append",
         default=[],
         help="Only apply mapping entries captured by this engine. Repeat to allow multiple engines.",
+    )
+    parser.add_argument(
+        "--fallback-to-source", action="store_true",
+        help="Publish original text for missing translations instead of generated placeholders.",
     )
     return parser.parse_args()
 
@@ -158,6 +155,7 @@ def apply_item_translations(
     items_path: Path,
     grouped: dict[tuple[str, str], tuple[dict[str, str], dict[str, str]]],
     manual_translations: dict[str, str] | None = None,
+    *, fallback_to_source: bool = False,
 ) -> int:
     if not items_path.exists():
         return 0
@@ -175,6 +173,8 @@ def apply_item_translations(
         if title_zh:
             item["title_zh"] = title_zh
             updated += 1
+        elif fallback_to_source and title:
+            item["title_zh"] = title
         summary = item.get("summary") or ""
         summary_zh = manual_translation_for(summary, manual_translations) or get_translation(
             summary,
@@ -185,6 +185,8 @@ def apply_item_translations(
         if summary_zh:
             item["summary_zh"] = summary_zh
             updated += 1
+        elif fallback_to_source:
+            item["summary_zh"] = summary
     items_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return updated
 
@@ -193,6 +195,7 @@ def apply_social_translations(
     social_path: Path,
     grouped: dict[tuple[str, str], tuple[dict[str, str], dict[str, str]]],
     manual_translations: dict[str, str] | None = None,
+    *, fallback_to_source: bool = False,
 ) -> int:
     if not social_path.exists():
         return 0
@@ -209,6 +212,9 @@ def apply_social_translations(
             "summary_zh",
         )
         if not translated:
+            if fallback_to_source and source_text:
+                item["summary_zh"] = item.get("summary") or item.get("title")
+                item["title_zh"] = f"{social_prefix(item)}{item['summary_zh']}"
             continue
         item["summary_zh"] = translated
         item["title_zh"] = f"{social_prefix(item)}{translated}"
@@ -222,11 +228,15 @@ def main() -> int:
     engines = {normalize(engine) for engine in args.engine if normalize(engine)}
     grouped = load_translations(Path(args.mapping), engines or None)
     manual_translations = load_manual_translations(args.review) if args.review else {}
-    item_count = apply_item_translations(Path(args.items), grouped, manual_translations)
-    social_count = apply_social_translations(Path(args.social), grouped, manual_translations)
+    item_count = apply_item_translations(
+        Path(args.items), grouped, manual_translations, fallback_to_source=args.fallback_to_source,
+    )
+    social_count = apply_social_translations(
+        Path(args.social), grouped, manual_translations, fallback_to_source=args.fallback_to_source,
+    )
     mapping_count = sum(len(exact) for exact, _ in grouped.values())
     print(
-        "Applied Immersive Translate mappings: "
+        "Applied Chinese translation mappings: "
         f"items={item_count} social={social_count} mappings={mapping_count}"
     )
     return 0
