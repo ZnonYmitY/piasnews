@@ -127,6 +127,8 @@ def low_information_keys(config: dict[str, Any]) -> set[str]:
 def is_informative_fragment(value: Any, config: dict[str, Any]) -> bool:
     text = normalize_semantic_fragment(value)
     key = semantic_key(text)
+    if re.match(r"^(?:Piastri (?:相关|.*相关动态)|(?:官方|媒体)来源(?:围绕|提到|报道了))", text, re.I):
+        return False
     if not key or key in low_information_keys(config):
         return False
     normalized_words = " ".join(TOKEN_RE.findall(text.casefold()))
@@ -265,6 +267,8 @@ def best_semantic_fragment(
 
 
 def objective_hot_word(item: dict[str, Any], config: dict[str, Any]) -> tuple[str | None, str | None]:
+    if re.search(r"discovered from public news metadata|^Rumor or speculative report", item.get("summary") or "", re.I):
+        item = {k: item.get(k) for k in ("title", "title_zh")}
     zh = best_semantic_fragment(item, ("title_zh", "summary_zh"), config, prefer_cjk=True)
     en = best_semantic_fragment(item, ("title", "summary"), config, prefer_cjk=False)
     zh = truncate_hot_word(zh or en, 46) if zh or en else ""
@@ -658,14 +662,38 @@ def fallback_cluster_match(left: str, right: str, config: dict[str, Any]) -> boo
     )
 
 
+def cluster_text(record: dict[str, Any], config: dict[str, Any]) -> str:
+    # Syndicated footers, translations and category templates are not event evidence.
+    item = record["item"]
+    if record.get("dataset") == "items":
+        return normalize_semantic_fragment(item.get("title")).casefold()
+    return semantic_item_text(item, config)
+
+
+def news_overlap(left: set[str], right: set[str]) -> bool:
+    # Names and years often recur across unrelated race and season stories.
+    years_left = {x for x in left if re.fullmatch(r"20[0-9]{2}", x)}
+    years_right = {x for x in right if re.fullmatch(r"20[0-9]{2}", x)}
+    if years_left and years_right and years_left.isdisjoint(years_right):
+        return False
+    shared = left & right
+    return len(shared - years_left - {"lando", "norris", "season", "team"}) >= 2
+
+
 def cluster_items(records: list[dict[str, Any]], config: dict[str, Any]) -> list[dict[str, Any]]:
     rules = config.get("topic_rules") or []
     clusters: list[dict[str, Any]] = []
     by_rule: dict[str, dict[str, Any]] = {}
     unmatched: list[dict[str, Any]] = []
     for record in records:
-        text = semantic_item_text(record["item"], config, informative_only=False)
-        rule = next((candidate for candidate in rules if matches_rule(text, candidate)), None)
+        item = record["item"]
+        if record.get("dataset") == "items":
+            item = {k: item.get(k) for k in ("title", "title_zh")}
+        text = semantic_item_text(item, config, informative_only=False)
+        published = clean(record["item"].get("published_at"))[:7]
+        rule = next((candidate for candidate in rules
+                     if (not candidate.get("published_month") or candidate["published_month"] == published)
+                     and matches_rule(text, candidate)), None)
         if rule:
             cluster = by_rule.get(rule["id"])
             if cluster is None:
@@ -673,7 +701,7 @@ def cluster_items(records: list[dict[str, Any]], config: dict[str, Any]) -> list
                 by_rule[rule["id"]] = cluster
                 clusters.append(cluster)
             cluster["records"].append(record)
-        elif not semantic_item_text(record["item"], config):
+        elif not semantic_item_text(item, config):
             clusters.append({
                 "rule": None,
                 "records": [record],
@@ -683,14 +711,17 @@ def cluster_items(records: list[dict[str, Any]], config: dict[str, Any]) -> list
             unmatched.append(record)
 
     for record in unmatched:
-        text = semantic_item_text(record["item"], config)
+        text = cluster_text(record, config)
         for cluster in clusters:
-            anchor_text = semantic_item_text(cluster["records"][0]["item"], config)
-            if (
-                not cluster.get("rule")
-                and not cluster.get("review_reason")
-                and fallback_cluster_match(text, anchor_text, config)
-            ):
+            if cluster.get("rule") or cluster.get("review_reason"):
+                continue
+            anchor = cluster["records"][0]
+            anchor_text = cluster_text(anchor, config)
+            if "items" in (record.get("dataset"), anchor.get("dataset")):
+                left, right = token_set(text), token_set(anchor_text)
+                if not news_overlap(left, right):
+                    continue
+            if fallback_cluster_match(text, anchor_text, config):
                 cluster["records"].append(record)
                 break
         else:
@@ -973,6 +1004,7 @@ def build(args: argparse.Namespace) -> dict[str, Any]:
         for change in overrides_payload.get("changes") or []
         if change.get("status") == "active" and change.get("event_id")
     }
+    daily_topics = []
     for event in draft_events:
         component_heat = {
             source: min(100, round(event["component_raw"][source] * float(component_scale.get(source) or 1)))
@@ -999,6 +1031,10 @@ def build(args: argparse.Namespace) -> dict[str, Any]:
         if event.get("review_needed") and event["event_id"] not in active_overrides:
             review_needed_events.append(event)
             continue
+        # Multiple reports stay linked in the daily feed even after the heat decays.
+        news_ids = [row["item_id"] for row in event["items"] if row.get("dataset") == "items" and row.get("item_id")]
+        if not event.get("hidden") and len(news_ids) >= 2:
+            daily_topics.append({"item_ids": news_ids, "zh": event["hot_word_zh"], "en": event["hot_word_en"]})
         if not event.get("hidden") and event["heat"] >= int(config.get("minimum_heat") or 0):
             events.append(event)
 
@@ -1063,6 +1099,7 @@ def build(args: argparse.Namespace) -> dict[str, Any]:
             config.get("max_public_fan_only_events_per_account") or 0
         ),
         "formula": "max(source_heat) + 0.25*second + 0.10*third; capped at 100",
+        "daily_topics": daily_topics,
         "event_count": len(events),
         "events": events,
         "review_needed_count": len(review_needed_events),

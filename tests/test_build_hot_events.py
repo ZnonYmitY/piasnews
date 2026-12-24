@@ -91,6 +91,43 @@ class HotEventBuildTest(unittest.TestCase):
             )
             return builder.build(args)
 
+    def test_news_templates_and_generic_words_do_not_join_stories(self):
+        titles = ["Piastri reflects on Lando Norris and McLaren team in 2026",
+                  "Piastri previews Lando Norris and McLaren team in 2026",
+                  "Miami qualifying result for Oscar Piastri 2025",
+                  "Miami qualifying result for Oscar Piastri 2026"]
+        rows = [{"dataset": "items", "item": {"title": title, "title_zh": "皮亚斯特里和诺里斯",
+                 "summary": "Team or car-performance item discovered from public news metadata.",
+                 "summary_zh": "Steiner suggests Audi sign Piastri in 2028", "published_at": "2026-12-15"}}
+                for title in titles]
+        config = json.loads((ROOT / "config/hot-ranking.json").read_text())
+        groups = builder.cluster_items(rows, config)
+        self.assertEqual(len(groups), 4)
+        self.assertTrue(all(not g["rule"] for g in groups))
+
+    def test_dated_news_rules_are_scoped_to_event_month(self):
+        config = json.loads((ROOT / "config/hot-ranking.json").read_text())
+        for month, expected in (("2026-12", [1, 2]), ("2027-12", [1, 1, 1])):
+            titles = ["Steiner suggests Audi sign Piastri in 2028",
+                      "Why Steiner thinks Oscar Piastri should leave McLaren",
+                      "Piastri drives a Subaru in snow"]
+            rows = [{"dataset": "items", "item": {"title": t, "published_at": month+"-02"}} for t in titles]
+            groups = builder.cluster_items(rows, config)
+            self.assertEqual(sorted(len(g["records"]) for g in groups), expected)
+
+    def test_related_coverage_survives_heat_decay_but_respects_hidden(self):
+        news = [{"id": key, "source": key, "title": "Piastri celebrates Monza qualifying pole " + key,
+                 "url": "https://example.com/" + key, "published_at": "2026-08-21T12:00:00Z"}
+                for key in ("one", "two")]
+        payload = self.build(news, [])
+        self.assertEqual(payload["events"], [])
+        self.assertEqual(payload["daily_topics"][0]["item_ids"], ["one", "two"])
+        for item in news:
+            item["published_at"] = NOW
+        event_id = self.build(news, [])["events"][0]["event_id"]
+        override = {"changes": [{"event_id": event_id, "status": "active", "hidden": True}]}
+        self.assertEqual(self.build(news, [], overrides=override)["daily_topics"], [])
+
     def test_turtle_shark_case_uses_objective_hot_word(self):
         payload = self.build([], [social_item(
             "turtle",

@@ -43,6 +43,55 @@
   ],
   "topic_rules": [
     {
+      "id": "secret-santa-kimi-apron",
+      "published_month": "2026-12",
+      "hot_word_zh": "Antonelli 给 Oscar 送了一条圣诞围裙",
+      "hot_word_en": "Antonelli gives Oscar an apron for Secret Santa",
+      "match_all": [["kimi", "antonelli"], ["oscar", "piastri"], ["apron"], ["gifted", "secret santa"]]
+    },
+    {
+      "id": "secret-santa-oscar-fernando",
+      "published_month": "2026-12",
+      "hot_word_zh": "Oscar 给 Alonso 一家送上蜡烛和婴儿连体衣",
+      "hot_word_en": "Oscar gives Alonso’s family a candle and a onesie",
+      "match_all": [["fernando", "alonso"], ["oscar", "piastri"], ["candle"], ["onesie"]]
+    },
+    {
+      "id": "russell-christmas-dinner",
+      "published_month": "2026-12",
+      "hot_word_zh": "谁来做圣诞晚餐？Russell 先选 Oscar 再改口选 Hamilton",
+      "hot_word_en": "Russell picks Oscar then switches to Lewis for Christmas dinner",
+      "match_all": [["george", "gr:"], ["oscar", "piastri"], ["christmas dinner"], ["lewis"]]
+    },
+    {
+      "id": "steiner-audi-piastri-2028",
+      "published_month": "2026-12",
+      "hot_word_zh": "Steiner 建议 Audi 在 2028 年签下 Oscar",
+      "hot_word_en": "Steiner suggests Audi should sign Piastri for 2028",
+      "match_all": [["steiner"], ["audi", "leave mclaren"], ["piastri"], ["2028", "sign", "should leave mclaren"]]
+    },
+    {
+      "id": "winter-2026-subaru",
+      "published_month": "2026-12",
+      "hot_word_zh": "Oscar 冬休体验雪地拉力驾驶",
+      "hot_word_en": "Oscar tries winter rally driving on snow",
+      "match_all": [["oscar", "piastri"], ["subaru", "ice driving"], ["sweden", "snow", "winter break", "solberg"]]
+    },
+    {
+      "id": "phoenix-helmet-2026",
+      "published_month": "2026-12",
+      "hot_word_zh": "Oscar 凤凰头盔获车迷票选年度最佳特别涂装",
+      "hot_word_en": "Fans pick Oscar’s Phoenix design as best special helmet of 2026",
+      "match_all": [["phoenix"], ["helmet"], ["vote", "best"], ["2026"]]
+    },
+    {
+      "id": "christmas-lunch-2026",
+      "published_month": "2026-12",
+      "hot_word_zh": "Norris 听到 Oscar 的圣诞午餐菜单后愣住了",
+      "hot_word_en": "Norris reacts to Oscar’s Christmas lunch choices",
+      "match_all": [["norris", "lando"], ["christmas lunch"], ["oscar", "piastri"]]
+    },
+    {
       "id": "oscar-turtle-shark-gesture",
       "hot_word_zh": "Oscar 在花絮视频中比划乌龟和鲨鱼",
       "hot_word_en": "Oscar mimes a turtle and a shark in a behind-the-scenes video",

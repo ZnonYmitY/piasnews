@@ -67,7 +67,7 @@ const I18N = {
     statMedia: "媒体",
     statSocial: "X / 粉丝源",
     statRumor: "传闻",
-    topicMerge: "话题合并",
+    topicMerge: "多家报道",
     topicCount: (count) => `${count} 个话题`,
     officialSection: "官方动态",
     officialSpotlightNote: "优先展示来自车手、车队与 F1 官方来源的更新",
@@ -128,15 +128,6 @@ const I18N = {
       fan: "车迷与场外",
       rumor: "围场传闻",
       other: "其他动态",
-    },
-    categorySummaries: {
-      race: "围绕比赛表现、策略、处罚或周末进程的报道。",
-      team: "围绕 McLaren 赛车表现、升级与车队运作的报道。",
-      interview: "来自车手、车队或围场相关人物的公开表达。",
-      contract: "围绕合同、合作或商业关系的报道。",
-      fan: "与车迷活动、社区或场外互动有关的信息。",
-      rumor: "尚未得到官方确认，阅读时应与事实报道分开。",
-      other: "与 Oscar Piastri 直接相关、但不属于主要赛道类别的信息。",
     },
   },
   en: {
@@ -207,7 +198,7 @@ const I18N = {
     statMedia: "Media",
     statSocial: "X / Fan",
     statRumor: "Rumors",
-    topicMerge: "Topic Merge",
+    topicMerge: "Related coverage",
     topicCount: (count) => `${count} topics`,
     officialSection: "Official Updates",
     officialSpotlightNote: "Prioritising driver, team, and Formula 1 official sources",
@@ -268,15 +259,6 @@ const I18N = {
       fan: "Fans & Off-track",
       rumor: "Rumors",
       other: "Other",
-    },
-    categorySummaries: {
-      race: "Race, strategy, penalty, performance, or weekend-progress coverage.",
-      team: "McLaren car performance, upgrades, or team-operations coverage.",
-      interview: "Public comments from drivers, teams, or paddock figures.",
-      contract: "Contract, sponsorship, partnership, or business coverage.",
-      fan: "Fan activity, community, or off-track coverage.",
-      rumor: "Unconfirmed information that should be separated from factual reporting.",
-      other: "Oscar Piastri-related coverage outside the main categories.",
     },
   },
 };
@@ -445,18 +427,14 @@ function categoryLabel(category) {
   return t().categoryLabels[category] || t().categoryLabels.other;
 }
 
-function categorySummary(category) {
-  return t().categorySummaries[category] || t().categorySummaries.other;
-}
-
 function localizedTitle(item) {
   if (state.language === "zh") return item.title_zh || item.title;
   return item.title;
 }
 
 function localizedSummary(item) {
-  if (state.language === "zh") return item.summary_zh || categorySummary(item.category);
-  return item.summary || categorySummary(item.category);
+  if (/discovered from public news metadata|^Rumor or speculative report/i.test(item.summary || "")) return "";
+  return (state.language === "zh" && item.summary_zh) || item.summary || "";
 }
 
 function localizedAttribution(item) {
@@ -803,7 +781,7 @@ function hotItemTitle(item) {
 }
 
 function hotItemSummary(item) {
-  return state.language === "zh" ? item.summary_zh || item.summary : item.summary || item.summary_zh;
+  return localizedSummary(item);
 }
 
 function hotEventRouteId() {
@@ -958,23 +936,24 @@ function isDirectPiastriItem(item) {
   return DIRECT_PIASTRI_RE.test(itemText(item));
 }
 
-function groupByCategory(items = sortedItems()) {
-  return items.reduce((groups, item) => {
-    const key = item.category || "other";
-    if (!groups[key]) groups[key] = [];
-    groups[key].push(item);
-    return groups;
-  }, {});
+function relatedCoverage(ordered) {
+  const byId = new Map(ordered.map(item => [item.id, item]));
+  return (state.hotEvents?.daily_topics || []).map(topic => ({
+    title: state.language === "zh" ? topic.zh : topic.en,
+    items: topic.item_ids.map(id => byId.get(id)).filter(Boolean),
+  })).filter(group => new Set(group.items.map(item => item.source)).size >= 2)
+    .sort((a, b) => b.items.length - a.items.length);
 }
 
-function renderTopicCard(category, items) {
+function renderTopicCard({title, items}) {
+  const summary = items.map(localizedSummary).find(Boolean);
   return `
     <article class="topic-card">
       <header class="topic-card-header">
-        <h3>${escapeHtml(categoryLabel(category))}</h3>
+        <h3>${escapeHtml(title)}</h3>
         <p>${escapeHtml(t().mediaCount(items.length))}</p>
       </header>
-      <p class="topic-summary">${escapeHtml(categorySummary(category))}</p>
+      ${summary ? `<p class="topic-summary">${escapeHtml(summary)}</p>` : ""}
       <ul class="topic-links">
         ${items.map((item) => `<li>${safeLink(item)} · ${escapeHtml(item.source)}</li>`).join("")}
       </ul>
@@ -1044,11 +1023,8 @@ function renderDaily() {
   const focusItems = sortedItems(ordered, { priority: true })
     .filter((item) => item.category !== "rumor" && isDirectPiastriItem(item))
     .slice(0, 3);
-  const groups = groupByCategory(ordered);
-  const topicCards = Object.entries(groups)
-    .sort(([, a], [, b]) => b.length - a.length)
-    .map(([category, items]) => renderTopicCard(category, items))
-    .join("");
+  const groups = relatedCoverage(ordered);
+  const topicCards = groups.map(renderTopicCard).join("");
 
   let html = renderDailySearch();
   html += renderDailySearchResults(ordered);
@@ -1063,7 +1039,7 @@ function renderDaily() {
   if (officialItems.length) {
     html += section(t().officialSection, renderOfficialSpotlight(officialItems), t().officialSpotlightNote);
   }
-  html += section(t().topicMerge, `<div class="topic-grid">${topicCards}</div>`, t().topicCount(Object.keys(groups).length));
+  if (groups.length) html += section(t().topicMerge, `<div class="topic-grid">${topicCards}</div>`, t().topicCount(groups.length));
   if (mediaItems.length) {
     html += section(t().mediaSection, `<div class="news-list">${mediaItems.map(renderNewsItem).join("")}</div>`, t().mediaCount(mediaItems.length));
   }
