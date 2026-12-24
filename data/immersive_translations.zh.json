@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T08:25:26.641538Z",
+  "generated_at": "2026-12-24T11:26:23.553988Z",
   "translations": {
     "items:piasnews-d21217e252cf1e6d:title:33b21e66e6bf506801c0fa90": {
       "dataset": "items",
@@ -973,6 +973,78 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-24T06:28:35.286409Z"
+    },
+    "items:piasnews-354df32cfd7c0490:title:474b5f0964ba243a5b95b9f1": {
+      "dataset": "items",
+      "item_id": "piasnews-354df32cfd7c0490",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri took a rally break with the Solberg family",
+      "zh": "Oscar Piastri与Solberg一家共度拉力赛假期",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T11:26:23.380146Z"
+    },
+    "items:piasnews-354df32cfd7c0490:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-354df32cfd7c0490",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T11:26:23.380153Z"
+    },
+    "items:piasnews-5950d9b4cb8cc206:title:ff135e5cee913f1ec1400f98": {
+      "dataset": "items",
+      "item_id": "piasnews-5950d9b4cb8cc206",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri makes surprising declaration after McLaren 'navigation' trouble",
+      "zh": "McLaren“导航”问题后，Oscar Piastri发表出人意料的声明",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T11:26:23.380156Z"
+    },
+    "items:piasnews-5950d9b4cb8cc206:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-5950d9b4cb8cc206",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T11:26:23.380159Z"
+    },
+    "items:piasnews-cd688da96531fae2:title:ba910d8bcb593478d655c223": {
+      "dataset": "items",
+      "item_id": "piasnews-cd688da96531fae2",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Piastri tempers expectations about the 2027 McLaren",
+      "zh": "Piastri对2027年的McLaren降低预期",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T11:26:23.380162Z"
+    },
+    "items:piasnews-cd688da96531fae2:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-cd688da96531fae2",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T11:26:23.380170Z"
     }
   },
   "retention_days": 8
