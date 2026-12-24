@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:25:57.240237Z",
+  "generated_at": "2026-12-24T15:54:13.595883Z",
   "window_days": 7,
   "total_items": 22,
   "latest_date": "2026-12-24",
@@ -97,9 +97,8 @@
       "query": "site:oscarpiastri.com \"Piastri\" when:3d",
       "source_group": "official_direct",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=site%3Aoscarpiastri.com+%22Piastri%22+when%3A3d",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0
     },
     {
       "query": "\"Oscar Piastri\" when:3d",
@@ -113,7 +112,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 67
+      "items": 63
     },
     {
       "query": "\"OP81\" when:3d",
@@ -134,26 +133,25 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 21
+      "items": 24
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22interview%22+when%3A3d",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 94,
-      "kept": 19,
+      "checked": 89,
+      "kept": 20,
       "results": {
-        "outside_window": 36,
-        "publisher_date_missing": 29,
-        "publisher_unavailable": 6,
-        "url_unresolved": 4,
-        "verified": 19
+        "outside_window": 30,
+        "publisher_date_missing": 32,
+        "publisher_unavailable": 7,
+        "verified": 20
       }
     },
     {
@@ -161,7 +159,7 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 19,
+      "previous_items": 22,
       "kept": 22
     }
   ]

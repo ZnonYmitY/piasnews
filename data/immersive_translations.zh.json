@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:26:23.553988Z",
+  "generated_at": "2026-12-24T15:54:39.988019Z",
   "translations": {
     "items:piasnews-d21217e252cf1e6d:title:33b21e66e6bf506801c0fa90": {
       "dataset": "items",
@@ -1045,6 +1045,66 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-24T11:26:23.380170Z"
+    },
+    "social:piasnews-social-f5874d205ba0dc56:summary:3e44ceeba1b655371d6e147a": {
+      "dataset": "social",
+      "item_id": "piasnews-social-f5874d205ba0dc56",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "oscar piastri wdc 2027... christmas",
+      "zh": "Oscar Piastri 2027年世界冠军……圣诞节",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T15:54:39.715435Z"
+    },
+    "social:piasnews-social-b8f6ed4f0f3d333b:summary:94f79add1688ff0f367ebe54": {
+      "dataset": "social",
+      "item_id": "piasnews-social-b8f6ed4f0f3d333b",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Q: \"what's a priceless experience you'd love to share with a fan?\" oscar: \"for them to see what we do away from the race weekend\" https://t.co/wQ0nkF8ge1",
+      "zh": "问：“有什么无价的经历是你想和粉丝分享的？”Oscar：“让他们看看我们在比赛周末之外都在做什么”",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T15:54:39.715443Z"
+    },
+    "social:piasnews-social-4b5e19a870212fce:summary:1ff1bf43638d9b1e8f65d8e0": {
+      "dataset": "social",
+      "item_id": "piasnews-social-4b5e19a870212fce",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "guys be nice at least this time he didn't break the present before wrapping it 😭😭 https://t.co/F0tVwurjVV",
+      "zh": "大家友善点，至少这次他在包礼物之前没把礼物弄坏 😭😭",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T15:54:39.715447Z"
+    },
+    "social:piasnews-social-e1069c9acc1532b1:summary:bde9147541920eca01c2e1d5": {
+      "dataset": "social",
+      "item_id": "piasnews-social-e1069c9acc1532b1",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "\"these scissors are THE WORST THING I'VE EVER USED\" he's so dramatic he makes me cackle 😭😭 https://t.co/32BGMyKLm9",
+      "zh": "“这把剪刀是我用过的最糟糕的东西”他太夸张了，让我笑到不行 😭😭",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T15:54:39.715451Z"
+    },
+    "social:piasnews-social-05c464f6bfc0d992:summary:16134a7cb91e8960e0ab3a39": {
+      "dataset": "social",
+      "item_id": "piasnews-social-05c464f6bfc0d992",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @McLarenF1: Our favourite elves getting ready for Christmas 🎁 #McLarenF1 https://t.co/vg77KZiS6F",
+      "zh": "RT @McLarenF1：我们最喜欢的精灵们正在为圣诞节做准备 🎁 #McLarenF1",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-24T15:54:39.715456Z"
     }
   },
   "retention_days": 8
