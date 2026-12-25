@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T04:01:57.850206Z",
+  "generated_at": "2026-12-25T07:05:39.525033Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -1297,6 +1297,30 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-25T04:01:57.378176Z"
+    },
+    "items:piasnews-90838c471ebf0a9e:title:f245c19729845aea1d9144cc": {
+      "dataset": "items",
+      "item_id": "piasnews-90838c471ebf0a9e",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Guenther Steiner names ideal F1 team for Oscar Piastri away from McLaren",
+      "zh": "Guenther Steiner 指出 Oscar Piastri 离开 McLaren 后的理想 F1 车队",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T07:05:39.223187Z"
+    },
+    "items:piasnews-90838c471ebf0a9e:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-90838c471ebf0a9e",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T07:05:39.223196Z"
     }
   },
   "retention_days": 8

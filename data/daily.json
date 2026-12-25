@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-25T04:01:37.494350Z",
+  "generated_at": "2026-12-25T07:05:16.759472Z",
   "window_days": 7,
-  "total_items": 31,
+  "total_items": 32,
   "latest_date": "2026-12-25",
   "days": [
     {
       "date": "2026-12-25",
-      "total_new_items": 2,
+      "total_new_items": 3,
       "official_new_items": 0,
-      "media_new_items": 2,
+      "media_new_items": 3,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
         "GPblog": 1,
-        "Speedcafe.com": 1
+        "Speedcafe.com": 1,
+        "Yahoo Sports": 1
       },
       "categories": {
-        "team": 2
+        "team": 3
       }
     },
     {
@@ -124,14 +125,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 84
+      "items": 83
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 70
+      "items": 69
     },
     {
       "query": "\"OP81\" when:3d",
@@ -145,7 +146,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22qualifying%22+when%3A3d",
       "ok": true,
-      "items": 8
+      "items": 9
     },
     {
       "query": "\"Oscar Piastri\" \"race\" when:3d",
@@ -158,21 +159,19 @@
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22interview%22+when%3A3d",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 7
     },
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 98,
-      "kept": 22,
+      "checked": 95,
+      "kept": 26,
       "results": {
-        "outside_window": 30,
-        "publisher_date_missing": 20,
-        "publisher_unavailable": 6,
-        "url_unresolved": 20,
-        "verified": 22
+        "outside_window": 34,
+        "publisher_date_missing": 28,
+        "publisher_unavailable": 7,
+        "verified": 26
       }
     },
     {
@@ -180,8 +179,8 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 29,
-      "kept": 31
+      "previous_items": 31,
+      "kept": 32
     }
   ]
 }
