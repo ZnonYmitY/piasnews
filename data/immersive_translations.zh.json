@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T10:06:24.045506Z",
+  "generated_at": "2026-12-25T14:17:07.709702Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -1345,6 +1345,126 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-25T10:06:23.687475Z"
+    },
+    "items:piasnews-9cef365a6ae7cdea:title:a292c4f3a896e596aaf2df55": {
+      "dataset": "items",
+      "item_id": "piasnews-9cef365a6ae7cdea",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Piastri Teases Lando Norris for Wearing Hamilton-like Outfit",
+      "zh": "Piastri 调侃 Lando Norris 穿了类似 Hamilton 的服装",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T14:17:07.350196Z"
+    },
+    "items:piasnews-9cef365a6ae7cdea:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-9cef365a6ae7cdea",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T14:17:07.350204Z"
+    },
+    "items:piasnews-b2e54009d6f1d489:title:9db47ec3a98a6da918902efb": {
+      "dataset": "items",
+      "item_id": "piasnews-b2e54009d6f1d489",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "McLaren’s 2026 highlights, Piastri’s special meeting and the moments beyond F1",
+      "zh": "McLaren 的 2026 年亮点、Piastri 的特殊会面以及 F1 之外的那些时刻",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T14:17:07.350208Z"
+    },
+    "items:piasnews-b2e54009d6f1d489:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-b2e54009d6f1d489",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T14:17:07.350211Z"
+    },
+    "items:piasnews-e858e1550470369a:title:f1c088d7022145b87074ec85": {
+      "dataset": "items",
+      "item_id": "piasnews-e858e1550470369a",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
+      "zh": "Lando Norris 对 Oscar Piastri 的海鲜圣诞大餐感到震惊",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T14:17:07.350215Z"
+    },
+    "items:piasnews-e858e1550470369a:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-e858e1550470369a",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T14:17:07.350218Z"
+    },
+    "social:piasnews-social-98df6a623bbfb72c:summary:019681fa6ffefa3f4c8c4ec8": {
+      "dataset": "social",
+      "item_id": "piasnews-social-98df6a623bbfb72c",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "크리스마스 새벽에 보는 오스카 🆕 인터뷰 https://t.co/nVIAX7vM4z",
+      "zh": "圣诞凌晨看的 Oscar 🆕 采访",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T14:17:07.350223Z"
+    },
+    "social:piasnews-social-fd1f70e58b451f93:summary:93eb043ba52a2929281b0213": {
+      "dataset": "social",
+      "item_id": "piasnews-social-fd1f70e58b451f93",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Our favourite elves getting ready for Christmas 🎁 #McLarenF1 https://t.co/vg77KZiS6F",
+      "zh": "我们最爱的精灵们正在为圣诞节做准备 🎁 #McLarenF1",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T14:17:07.350229Z"
+    },
+    "social:piasnews-social-bb650440d681a7bf:summary:9d25b7299fe5b051c7ec170b": {
+      "dataset": "social",
+      "item_id": "piasnews-social-bb650440d681a7bf",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "id love for everyone to read this. it’s a article from the race which they’ve been working on since vegas, and it’s about oscar’s year in 2026, they sat down with oscar and mcl staff and oscar talks about the technical of what happened this year car wise https://t.co/p7RqKhIJQg",
+      "zh": "我希望大家都读读这个。这是 The 正赛 的一篇文章，他们从 Vegas 之后一直在做，讲的是 Oscar 的 2026 年，他们和 Oscar 以及 McLaren 的工作人员坐下来聊了聊，Oscar 谈到了今年赛车方面发生的技术细节",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T14:17:07.350234Z"
+    },
+    "social:piasnews-social-eaf38e01293cf0a9:summary:0a513be8e89046475210ede7": {
+      "dataset": "social",
+      "item_id": "piasnews-social-eaf38e01293cf0a9",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "since u guys are determined to be stupid https://t.co/m44EyoVuXK",
+      "zh": "既然你们非要犯傻",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T14:17:07.350238Z"
     }
   },
   "retention_days": 8
