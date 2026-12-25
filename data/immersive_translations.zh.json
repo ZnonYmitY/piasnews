@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T21:56:06.741695Z",
+  "generated_at": "2026-12-25T00:56:49.865177Z",
   "translations": {
     "items:piasnews-d21217e252cf1e6d:title:33b21e66e6bf506801c0fa90": {
       "dataset": "items",
@@ -1369,6 +1369,18 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-24T21:56:06.442478Z"
+    },
+    "social:piasnews-social-f69f7ac5a8140a45:summary:d0c7f6579832b01fb1340d9f": {
+      "dataset": "social",
+      "item_id": "piasnews-social-f69f7ac5a8140a45",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "\"merry christmas australia! looking forward to being back over the break. summer sun, the barbie fired up, and snag sizzling, doesn't get much better. have a great one!\" https://t.co/rFBAYBTGVu",
+      "zh": "“澳大利亚圣诞快乐！期待假期回去。夏日阳光，烧烤炉点起来，香肠滋滋作响，没有比这更棒的了。祝大家过得愉快！”",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-25T00:56:49.518413Z"
     }
   },
   "retention_days": 8
