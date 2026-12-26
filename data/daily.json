@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:41:58.660005Z",
+  "generated_at": "2026-12-26T03:51:46.089769Z",
   "window_days": 7,
   "total_items": 43,
   "latest_date": "2026-12-25",
@@ -131,7 +131,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 79
+      "items": 80
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
@@ -159,7 +159,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 27
+      "items": 28
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
@@ -171,13 +171,10 @@
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 85,
-      "kept": 28,
+      "checked": 83,
+      "kept": 0,
       "results": {
-        "outside_window": 33,
-        "publisher_date_missing": 19,
-        "publisher_unavailable": 5,
-        "verified": 28
+        "url_unresolved": 83
       }
     },
     {
@@ -185,7 +182,7 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 36,
+      "previous_items": 43,
       "kept": 43
     }
   ]
