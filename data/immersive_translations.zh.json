@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T08:31:04.930371Z",
+  "generated_at": "2026-12-27T11:31:45.664317Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2029,6 +2029,30 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-27T08:31:04.626687Z"
+    },
+    "items:piasnews-76efe4437e47c530:title:68383569baa2218600f47911": {
+      "dataset": "items",
+      "item_id": "piasnews-76efe4437e47c530",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Piastri explains how he fixed his performance problem in 2026",
+      "zh": "Piastri解释他如何在2026年解决自己的表现问题",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T11:31:45.199351Z"
+    },
+    "items:piasnews-76efe4437e47c530:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-76efe4437e47c530",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T11:31:45.199359Z"
     }
   },
   "retention_days": 8
