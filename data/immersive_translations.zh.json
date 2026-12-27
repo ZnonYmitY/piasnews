@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T04:54:53.090067Z",
+  "generated_at": "2026-12-27T08:31:04.930371Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -1957,6 +1957,78 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-27T04:54:52.748881Z"
+    },
+    "items:piasnews-ee4654dc5bf82927:title:dc442f93cc1a45989aac0163": {
+      "dataset": "items",
+      "item_id": "piasnews-ee4654dc5bf82927",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri admits he is not yet at the level he wants to be following his 2026 struggles",
+      "zh": "Oscar Piastri承认，在经历2026年的挣扎后，他尚未达到自己期望的水平",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T08:31:04.626669Z"
+    },
+    "items:piasnews-ee4654dc5bf82927:summary:0d864a8260f8519601fd9ae1": {
+      "dataset": "items",
+      "item_id": "piasnews-ee4654dc5bf82927",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Quote or interview-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的引述或采访相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T08:31:04.626676Z"
+    },
+    "items:piasnews-cd807e2d7e74e328:title:2d264571b0ad8a07e1de53b5": {
+      "dataset": "items",
+      "item_id": "piasnews-cd807e2d7e74e328",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Guenther Steiner Explains Why Oscar Piastri Should Move to Audi in 2028",
+      "zh": "Guenther Steiner解释为何Oscar Piastri应在2028年转投Audi",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T08:31:04.626679Z"
+    },
+    "items:piasnews-cd807e2d7e74e328:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-cd807e2d7e74e328",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的团队或赛车性能相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T08:31:04.626682Z"
+    },
+    "items:piasnews-181f0e78d4a9cbca:title:bd5edec9e2c6768b51762828": {
+      "dataset": "items",
+      "item_id": "piasnews-181f0e78d4a9cbca",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "‘I'll Go With Lewis': George Russell Swaps Oscar Piastri for Hamilton as His Pick for Christmas Dinner Cook",
+      "zh": "“我会选Lewis”：George Russell在圣诞晚餐厨师人选上放弃Oscar Piastri，改选Hamilton",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T08:31:04.626684Z"
+    },
+    "items:piasnews-181f0e78d4a9cbca:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-181f0e78d4a9cbca",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的团队或赛车性能相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T08:31:04.626687Z"
     }
   },
   "retention_days": 8
