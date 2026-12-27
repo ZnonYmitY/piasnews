@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T11:31:45.664317Z",
+  "generated_at": "2026-12-27T14:33:39.152009Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2053,6 +2053,18 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-27T11:31:45.199359Z"
+    },
+    "social:piasnews-social-e94704a70cd1fe4a:summary:0928bed9fb4a7a0a79dd50f7": {
+      "dataset": "social",
+      "item_id": "piasnews-social-e94704a70cd1fe4a",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @oscpoleposition: \"Learnt a lot 🐝🏁\" he really does love the wasp emoji 🥹🫶 📷: quadlock https://t.co/Ae95kDNPuv",
+      "zh": "RT @osc杆位position：“学到了很多 🐝🏁” 他真的很喜欢黄蜂 emoji 🥹🫶 📷：quadlock",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T14:33:38.479934Z"
     }
   },
   "retention_days": 8
