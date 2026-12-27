@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T02:08:19.329434Z",
+  "generated_at": "2026-12-27T04:54:53.090067Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -1849,6 +1849,114 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-27T02:08:18.914518Z"
+    },
+    "items:piasnews-940ab22894718df0:title:81a1f7de00a1d052054ff1ff": {
+      "dataset": "items",
+      "item_id": "piasnews-940ab22894718df0",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Why 2027 could be a defining year for Piastri's McLaren future",
+      "zh": "为什么2027年可能成为Piastri在McLaren未来的决定性一年",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T04:54:52.748848Z"
+    },
+    "items:piasnews-940ab22894718df0:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-940ab22894718df0",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T04:54:52.748855Z"
+    },
+    "items:piasnews-311efb10a62fe228:title:2d264571b0ad8a07e1de53b5": {
+      "dataset": "items",
+      "item_id": "piasnews-311efb10a62fe228",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Guenther Steiner Explains Why Oscar Piastri Should Move to Audi in 2028",
+      "zh": "Guenther Steiner解释为什么Oscar Piastri应该在2028年转投Audi",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T04:54:52.748859Z"
+    },
+    "items:piasnews-311efb10a62fe228:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-311efb10a62fe228",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T04:54:52.748862Z"
+    },
+    "items:piasnews-8505ba32ee35cd2a:title:2d772377bb1c1353b3e5d26b": {
+      "dataset": "items",
+      "item_id": "piasnews-8505ba32ee35cd2a",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri to Audi? Steiner hints at a future beyond McLaren",
+      "zh": "Oscar Piastri去Audi？Steiner暗示他在McLaren之外的未来",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T04:54:52.748865Z"
+    },
+    "items:piasnews-8505ba32ee35cd2a:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-8505ba32ee35cd2a",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T04:54:52.748867Z"
+    },
+    "items:piasnews-ad14ea0ce361fdb4:title:13567a099aa933823741609e": {
+      "dataset": "items",
+      "item_id": "piasnews-ad14ea0ce361fdb4",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Chandhok reveals Piastri fell 24-35s behind Norris on Sundays as title gap hit 84 points",
+      "zh": "Chandhok透露Piastri在周日比赛中落后Norris 24-35秒，积分差距达到84分",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T04:54:52.748871Z"
+    },
+    "items:piasnews-ad14ea0ce361fdb4:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-ad14ea0ce361fdb4",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T04:54:52.748877Z"
+    },
+    "social:piasnews-social-bc3d8c7e43783da6:summary:537a2ec8ae5f90476d6a459b": {
+      "dataset": "social",
+      "item_id": "piasnews-social-bc3d8c7e43783da6",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "it literally was the schizophrenic oscar piastri meme 😭😭 https://t.co/1AvZiBTkSW",
+      "zh": "那真的就是那个精神分裂的oscar piastri梗图 😭😭",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T04:54:52.748881Z"
     }
   },
   "retention_days": 8
