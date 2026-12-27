@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T17:34:38.589649Z",
+  "generated_at": "2026-12-27T20:35:24.205916Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2113,6 +2113,90 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-27T17:34:38.241892Z"
+    },
+    "items:piasnews-23710e5c2611d554:title:3421a3a956b7211238c65144": {
+      "dataset": "items",
+      "item_id": "piasnews-23710e5c2611d554",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri at odds with McLaren over stance on F1 2026 difficulties",
+      "zh": "Oscar Piastri 与 McLaren 在 F1 2026 困难问题上的立场存在分歧",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T20:35:23.797667Z"
+    },
+    "items:piasnews-23710e5c2611d554:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-23710e5c2611d554",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T20:35:23.797674Z"
+    },
+    "items:piasnews-0d0e5546aff876d9:title:ab412bbfe3baa8433db35280": {
+      "dataset": "items",
+      "item_id": "piasnews-0d0e5546aff876d9",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Binotto hint casts doubt on Steiner's Audi plan for Piastri",
+      "zh": "Binotto 的暗示让 Steiner 为 Piastri 制定的 Audi 计划存疑",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T20:35:23.797676Z"
+    },
+    "items:piasnews-0d0e5546aff876d9:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-0d0e5546aff876d9",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T20:35:23.797679Z"
+    },
+    "social:piasnews-social-e2d4a0c51d47b6bb:summary:0ab61f60fc3f083ed6799f25": {
+      "dataset": "social",
+      "item_id": "piasnews-social-e2d4a0c51d47b6bb",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @laurogeitabat: anders hedström on oscar ice driving for the first time: \"if it was his first time on the ice, you wouldn't have known…",
+      "zh": "RT @laurogeitabat：anders hedström 谈到 oscar 第一次冰上驾驶时说：“如果这是他第一次上冰，你根本看不出来……”",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T20:35:23.797682Z"
+    },
+    "social:piasnews-social-4867f2ef0ee7bc4b:summary:cfc43e1bff54ffa9f78fa60b": {
+      "dataset": "social",
+      "item_id": "piasnews-social-4867f2ef0ee7bc4b",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @laurogeitabat: anders hedström on what it was like to have a \"world star\" like oscar visiting them in sweden: \"he is such a terribly h…",
+      "zh": "RT @laurogeitabat：anders hedström 谈到像 oscar 这样的“世界明星”来瑞典拜访他们是什么感觉：“他真是特别……”",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T20:35:23.797685Z"
+    },
+    "social:piasnews-social-7bc4cbc09bd0b1b6:summary:be13fb5ccd68363f2aea79b4": {
+      "dataset": "social",
+      "item_id": "piasnews-social-7bc4cbc09bd0b1b6",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @laurogeitabat: on their trip to go ice driving, the fog prevented the oscteam from landing in the airport they were supposed to, so the…",
+      "zh": "RT @laurogeitabat：在他们去冰上驾驶的行程中，大雾导致 oscteam 无法降落在原定机场，所以……",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T20:35:23.797689Z"
     }
   },
   "retention_days": 8

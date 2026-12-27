@@ -1,25 +1,27 @@
 {
-  "generated_at": "2026-12-27T17:34:16.267868Z",
+  "generated_at": "2026-12-27T20:35:03.507214Z",
   "window_days": 7,
-  "total_items": 60,
+  "total_items": 62,
   "latest_date": "2026-12-27",
   "days": [
     {
       "date": "2026-12-27",
-      "total_new_items": 5,
+      "total_new_items": 7,
       "official_new_items": 0,
-      "media_new_items": 5,
+      "media_new_items": 7,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
         "GPblog": 2,
         "MotorBiscuit": 1,
-        "Yahoo Sports": 1,
+        "PlanetF1": 1,
+        "Yahoo Sports": 2,
         "grandprix247": 1
       },
       "categories": {
         "interview": 2,
-        "team": 3
+        "other": 1,
+        "team": 4
       }
     },
     {
@@ -175,14 +177,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 64
+      "items": 62
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 46
+      "items": 45
     },
     {
       "query": "\"OP81\" when:3d",
@@ -196,21 +198,21 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22qualifying%22+when%3A3d",
       "ok": true,
-      "items": 9
+      "items": 11
     },
     {
       "query": "\"Oscar Piastri\" \"race\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 16
+      "items": 17
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22interview%22+when%3A3d",
       "ok": true,
-      "items": 8
+      "items": 9
     },
     {
       "stage": "publisher_date_verification",
@@ -218,8 +220,8 @@
       "checked": 64,
       "kept": 23,
       "results": {
-        "outside_window": 25,
-        "publisher_date_missing": 13,
+        "outside_window": 24,
+        "publisher_date_missing": 14,
         "publisher_unavailable": 3,
         "verified": 23
       }
@@ -229,8 +231,8 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 59,
-      "kept": 60
+      "previous_items": 60,
+      "kept": 62
     }
   ]
 }
