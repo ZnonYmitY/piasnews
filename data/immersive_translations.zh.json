@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T14:33:39.152009Z",
+  "generated_at": "2026-12-27T17:34:38.589649Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2065,6 +2065,54 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-27T14:33:38.479934Z"
+    },
+    "items:piasnews-99775c6b4f060454:title:e55772bf56dcb6c06a6df21f": {
+      "dataset": "items",
+      "item_id": "piasnews-99775c6b4f060454",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Steiner wants Piastri at Audi in 2028, but Binotto says Hulkenberg's new deal may already be done",
+      "zh": "Steiner希望Piastri在2028年加盟Audi，但Binotto表示Hulkenberg的新合同可能已经敲定",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T17:34:38.241875Z"
+    },
+    "items:piasnews-99775c6b4f060454:summary:0d864a8260f8519601fd9ae1": {
+      "dataset": "items",
+      "item_id": "piasnews-99775c6b4f060454",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Quote or interview-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的引述或采访相关内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T17:34:38.241882Z"
+    },
+    "social:piasnews-social-9e7c29a4f51494c6:summary:32b90a6898e6c46bf6bfce48": {
+      "dataset": "social",
+      "item_id": "piasnews-social-9e7c29a4f51494c6",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @Petter_Solberg: We had a very special guest visit just before Christmas 👀 great to show @OscarPiastri some rally history and get him be…",
+      "zh": "RT @Petter_Solberg：就在圣诞节前，我们迎来了一位非常特别的客人 👀 很高兴向 @OscarPiastri 展示一些拉力赛历史，并让他体…",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T17:34:38.241887Z"
+    },
+    "social:piasnews-social-bb7a7e469c4aad22:summary:7e8898419e00a4d172f57312": {
+      "dataset": "social",
+      "item_id": "piasnews-social-bb7a7e469c4aad22",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Q: \"which city on the calendar gives you the most priceless moments off the track?\" oscar: \"i always enjoy going to japan for the race, but also to spend a couple days in tokyo because it's very, very cool.\" https://t.co/VMe7mzPH8p",
+      "zh": "问：“赛历上哪座城市能给你带来最无价的赛道外时光？”Oscar：“我一直很享受去日本比赛，也很享受在东京待上几天，因为那里非常非常酷。”",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-27T17:34:38.241892Z"
     }
   },
   "retention_days": 8
