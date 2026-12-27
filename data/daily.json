@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:35:03.507214Z",
+  "generated_at": "2026-12-27T23:36:01.256314Z",
   "window_days": 7,
   "total_items": 62,
   "latest_date": "2026-12-27",
@@ -177,14 +177,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 62
+      "items": 54
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 45
+      "items": 42
     },
     {
       "query": "\"OP81\" when:3d",
@@ -198,32 +198,33 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22qualifying%22+when%3A3d",
       "ok": true,
-      "items": 11
+      "items": 9
     },
     {
       "query": "\"Oscar Piastri\" \"race\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 17
+      "items": 18
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22interview%22+when%3A3d",
       "ok": true,
-      "items": 9
+      "items": 8
     },
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 64,
-      "kept": 23,
+      "checked": 59,
+      "kept": 19,
       "results": {
-        "outside_window": 24,
-        "publisher_date_missing": 14,
-        "publisher_unavailable": 3,
-        "verified": 23
+        "outside_window": 23,
+        "publisher_date_missing": 10,
+        "publisher_unavailable": 6,
+        "url_unresolved": 1,
+        "verified": 19
       }
     },
     {
@@ -231,7 +232,7 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 60,
+      "previous_items": 62,
       "kept": 62
     }
   ]
