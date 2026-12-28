@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T06:21:26.112480Z",
+  "generated_at": "2026-12-28T09:22:09.555238Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2245,6 +2245,30 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-28T06:21:25.608283Z"
+    },
+    "items:piasnews-607a6c454f37cf14:title:b579b239442383be76de4404": {
+      "dataset": "items",
+      "item_id": "piasnews-607a6c454f37cf14",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Why Piastri's route to Audi is far from clear",
+      "zh": "为什么 Piastri 通往 Audi 的道路远未明朗",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T09:22:09.244587Z"
+    },
+    "items:piasnews-607a6c454f37cf14:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-607a6c454f37cf14",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T09:22:09.244592Z"
     }
   },
   "retention_days": 8
