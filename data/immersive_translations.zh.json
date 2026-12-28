@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T23:36:13.378864Z",
+  "generated_at": "2026-12-28T03:20:36.436710Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2197,6 +2197,30 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-27T20:35:23.797689Z"
+    },
+    "items:piasnews-b1deb9be628c6083:title:2e85bc3f81cfc63ee857ae59": {
+      "dataset": "items",
+      "item_id": "piasnews-b1deb9be628c6083",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Piastri names the two tasks he set for himself: 'I'm confident'",
+      "zh": "Piastri 列出他为自己设定的两项任务：“我有信心”",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T03:20:36.012398Z"
+    },
+    "items:piasnews-b1deb9be628c6083:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-b1deb9be628c6083",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T03:20:36.012405Z"
     }
   },
   "retention_days": 8
