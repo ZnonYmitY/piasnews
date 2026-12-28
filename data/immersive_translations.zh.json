@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T09:22:09.555238Z",
+  "generated_at": "2026-12-28T12:23:08.013834Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2269,6 +2269,162 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-28T09:22:09.244592Z"
+    },
+    "items:piasnews-6a53bad031d5919c:title:e876c15bc59d1317a12f797a": {
+      "dataset": "items",
+      "item_id": "piasnews-6a53bad031d5919c",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri provided with leftfield new team suggestion after McLaren 2026 struggles",
+      "zh": "McLaren 2026赛季陷入困境后，Oscar Piastri被建议转投一支出人意料的新车队",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689852Z"
+    },
+    "items:piasnews-6a53bad031d5919c:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-6a53bad031d5919c",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689859Z"
+    },
+    "items:piasnews-e8d93157c13e943b:title:09d7e74f20aab54c4e3fbe3b": {
+      "dataset": "items",
+      "item_id": "piasnews-e8d93157c13e943b",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Piastri Sets Two Offseason Goals Ahead of 2027 F1 Season",
+      "zh": "Piastri在2027 F1赛季前设定两个休赛期目标",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689862Z"
+    },
+    "items:piasnews-e8d93157c13e943b:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-e8d93157c13e943b",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689865Z"
+    },
+    "items:piasnews-3dcb7a8b960b0693:title:d8ead641026dc72a12411adb": {
+      "dataset": "items",
+      "item_id": "piasnews-3dcb7a8b960b0693",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Steiner Urges Piastri to Join Audi After 2027",
+      "zh": "Steiner敦促Piastri在2027年后加盟Audi",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689868Z"
+    },
+    "items:piasnews-3dcb7a8b960b0693:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-3dcb7a8b960b0693",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689871Z"
+    },
+    "items:piasnews-add242067b8dd996:title:3912659302122d293dae1c1f": {
+      "dataset": "items",
+      "item_id": "piasnews-add242067b8dd996",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Steiner Urges Piastri to Join Audi for 2028 F1 Season",
+      "zh": "Steiner敦促Piastri在2028 F1赛季加盟Audi",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689874Z"
+    },
+    "items:piasnews-add242067b8dd996:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-add242067b8dd996",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689880Z"
+    },
+    "items:piasnews-a9927f9a1fe4e690:title:ba381063276d3bfb40549fdc": {
+      "dataset": "items",
+      "item_id": "piasnews-a9927f9a1fe4e690",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri casts doubt over improving his form after winless 2026",
+      "zh": "2026赛季颗粒无收后，Oscar Piastri对自己能否提升状态表示怀疑",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689884Z"
+    },
+    "items:piasnews-a9927f9a1fe4e690:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-a9927f9a1fe4e690",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689886Z"
+    },
+    "items:piasnews-b7066f5c1160298d:title:e02eaeb3296bd92c732662d9": {
+      "dataset": "items",
+      "item_id": "piasnews-b7066f5c1160298d",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri: First time in my career I had to adapt so much",
+      "zh": "Oscar Piastri：这是我职业生涯中第一次需要做出如此多的适应",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689889Z"
+    },
+    "items:piasnews-b7066f5c1160298d:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-b7066f5c1160298d",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689891Z"
+    },
+    "social:piasnews-social-0770501160392527:summary:31b9280fab995910d696f2cd": {
+      "dataset": "social",
+      "item_id": "piasnews-social-0770501160392527",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "oscar's pink mclaren in the first shot 🤤 https://t.co/SQtNqwzexO",
+      "zh": "第一张照片里 Oscar 的粉色 McLaren 🤤",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T12:23:07.689894Z"
     }
   },
   "retention_days": 8
