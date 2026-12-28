@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T03:20:36.436710Z",
+  "generated_at": "2026-12-28T06:21:26.112480Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2221,6 +2221,30 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-28T03:20:36.012405Z"
+    },
+    "items:piasnews-a968f0dc5eac95bd:title:d4410c761d9392e1df4e223c": {
+      "dataset": "items",
+      "item_id": "piasnews-a968f0dc5eac95bd",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri backed for surprising F1 team switch after 2027 season",
+      "zh": "Oscar Piastri 被看好将在2027赛季后出人意料地转投F1车队",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T06:21:25.608270Z"
+    },
+    "items:piasnews-a968f0dc5eac95bd:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-a968f0dc5eac95bd",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-28T06:21:25.608283Z"
     }
   },
   "retention_days": 8

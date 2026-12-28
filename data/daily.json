@@ -1,21 +1,23 @@
 {
-  "generated_at": "2026-12-28T03:20:21.376055Z",
+  "generated_at": "2026-12-28T06:21:12.241178Z",
   "window_days": 7,
-  "total_items": 63,
+  "total_items": 64,
   "latest_date": "2026-12-28",
   "days": [
     {
       "date": "2026-12-28",
-      "total_new_items": 1,
+      "total_new_items": 2,
       "official_new_items": 0,
-      "media_new_items": 1,
+      "media_new_items": 2,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
-        "GPblog": 1
+        "GPblog": 1,
+        "RacingNews365": 1
       },
       "categories": {
-        "other": 1
+        "other": 1,
+        "team": 1
       }
     },
     {
@@ -169,8 +171,9 @@
       "query": "site:mclaren.com/racing/formula-1/articles/ \"Piastri\" when:3d",
       "source_group": "official_direct",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=site%3Amclaren.com%2Fracing%2Fformula-1%2Farticles%2F+%22Piastri%22+when%3A3d",
-      "ok": true,
-      "items": 0
+      "ok": false,
+      "items": 0,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "query": "site:formula1.com/en/latest \"Piastri\" when:3d",
@@ -191,14 +194,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 51
+      "items": 54
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 39
+      "items": 38
     },
     {
       "query": "\"OP81\" when:3d",
@@ -212,7 +215,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22qualifying%22+when%3A3d",
       "ok": true,
-      "items": 8
+      "items": 9
     },
     {
       "query": "\"Oscar Piastri\" \"race\" when:3d",
@@ -231,13 +234,14 @@
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 53,
-      "kept": 22,
+      "checked": 55,
+      "kept": 24,
       "results": {
-        "outside_window": 20,
-        "publisher_date_missing": 8,
+        "outside_window": 17,
+        "publisher_date_missing": 10,
         "publisher_unavailable": 3,
-        "verified": 22
+        "url_unresolved": 1,
+        "verified": 24
       }
     },
     {
@@ -245,8 +249,8 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 62,
-      "kept": 63
+      "previous_items": 63,
+      "kept": 64
     }
   ]
 }
