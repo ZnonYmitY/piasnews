@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T09:44:48.711816Z",
+  "generated_at": "2026-12-29T12:45:47.069070Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2725,6 +2725,30 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-29T03:38:06.894690Z"
+    },
+    "items:piasnews-7b6e954381c6dfda:title:6d8edf58fcdaf0724672ccb6": {
+      "dataset": "items",
+      "item_id": "piasnews-7b6e954381c6dfda",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "F1 advice for Oscar Piastri: leave McLaren as team set to become strong soon",
+      "zh": "给 Oscar Piastri 的 F1 建议：离开 McLaren，因为车队即将变得强大",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-29T12:45:46.689872Z"
+    },
+    "items:piasnews-7b6e954381c6dfda:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-7b6e954381c6dfda",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-29T12:45:46.689881Z"
     }
   },
   "retention_days": 8
