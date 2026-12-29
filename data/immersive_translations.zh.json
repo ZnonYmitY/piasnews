@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:10:46.703074Z",
+  "generated_at": "2026-12-29T03:38:07.508986Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2677,6 +2677,54 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-29T00:10:46.283044Z"
+    },
+    "items:piasnews-ded5ca68550f698c:title:2d4cfc7b36a31de45b7ecee2": {
+      "dataset": "items",
+      "item_id": "piasnews-ded5ca68550f698c",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Audi Plans to Keep Hülkenberg Through 2028, No Interest in Piastri",
+      "zh": "Audi计划让Hülkenberg留队至2028年，对Piastri不感兴趣",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-29T03:38:06.894664Z"
+    },
+    "items:piasnews-ded5ca68550f698c:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-ded5ca68550f698c",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-29T03:38:06.894676Z"
+    },
+    "social:piasnews-social-7278b9cb78854c95:summary:d3d4911ab7c71ad276abcaa0": {
+      "dataset": "social",
+      "item_id": "piasnews-social-7278b9cb78854c95",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "oscar on film with naomi schiff and will buxton from when they filmed the up to speed podcast episode 🎞️ https://t.co/6gK9P4KQl4",
+      "zh": "oscar与naomi schiff和will buxton一起拍摄up to speed播客节目时的胶片照片 🎞️",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-29T03:38:06.894683Z"
+    },
+    "social:piasnews-social-d9ceba98640039ba:summary:d9030afedf0e1471cf1e804e": {
+      "dataset": "social",
+      "item_id": "piasnews-social-d9ceba98640039ba",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "oscar for monster energy! 📸: noadproductions https://t.co/HIu5KGOsN5",
+      "zh": "oscar为monster energy拍摄！📸: noadproductions",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-29T03:38:06.894690Z"
     }
   },
   "retention_days": 8
