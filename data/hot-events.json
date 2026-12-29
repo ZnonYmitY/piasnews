@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T12:23:09.716832Z",
+  "generated_at": "2026-12-29T00:10:47.915212Z",
   "window_days": 7,
   "active_heat_hours": 72,
   "max_public_fan_only_events_per_account": 2,
@@ -8,10 +8,11 @@
   "daily_topics": [
     {
       "item_ids": [
+        "piasnews-14b94ff982588436",
         "piasnews-add242067b8dd996",
         "piasnews-99775c6b4f060454",
-        "piasnews-311efb10a62fe228",
         "piasnews-cd807e2d7e74e328",
+        "piasnews-311efb10a62fe228",
         "piasnews-d67003708ad7bff1",
         "piasnews-fb59c4605f427c67",
         "piasnews-18490770fef7bce4",
@@ -39,6 +40,30 @@
       ],
       "zh": "Oscar 冬休体验雪地拉力驾驶",
       "en": "Oscar tries winter rally driving on snow"
+    },
+    {
+      "item_ids": [
+        "piasnews-ae611db80683c828",
+        "piasnews-3dcb7a8b960b0693"
+      ],
+      "zh": "Steiner 敦促 Piastri 在 2027 赛季后加盟 Audi",
+      "en": "Steiner Urges Piastri to Join Audi After 2027 Season"
+    },
+    {
+      "item_ids": [
+        "piasnews-479d1ebddfc06eee",
+        "piasnews-027e913ebc41b397"
+      ],
+      "zh": "在令人失望的 McLaren 赛季后，Piastri 瞄准 2027 F1 赛季复苏",
+      "en": "Piastri Targets 2027 F1 Revival After Disappointing McLaren Season"
+    },
+    {
+      "item_ids": [
+        "piasnews-e4c515441af2610b",
+        "piasnews-e8d93157c13e943b"
+      ],
+      "zh": "Piastri 在 2027 F1 赛季前设定两个休赛期目标",
+      "en": "Piastri Sets Two Offseason Goals Ahead of 2027 F1 Season"
     },
     {
       "item_ids": [
@@ -100,61 +125,6 @@
   "event_count": 10,
   "events": [
     {
-      "event_id": "evt-2026-12-28-e5e361510acf",
-      "rule_id": null,
-      "hot_word_zh": "第一张照片里 Oscar 的粉色 McLaren 🤤",
-      "hot_word_en": "oscar's pink mclaren in the first shot 🤤",
-      "first_seen_at": "2026-12-28T10:04:13Z",
-      "last_seen_at": "2026-12-28T10:04:13Z",
-      "anchor_item_id": "piasnews-social-0770501160392527",
-      "image_url": null,
-      "video_url": "https://video.twimg.com/amplify_video/2137488753077985280/vid/avc1/320x568/RDoazP_MGJ3guXuj.mp4?tag=16",
-      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137488753077985280/img/ESoJIHu0LTT4uwRU.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-social-0770501160392527",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: oscar's pink mclaren in the first shot 🤤",
-          "title_zh": "X 发帖 @laurogeitabat：第一张照片里 Oscar 的粉色 McLaren 🤤",
-          "summary": "oscar's pink mclaren in the first shot 🤤 https://t.co/SQtNqwzexO",
-          "summary_zh": "第一张照片里 Oscar 的粉色 McLaren 🤤",
-          "url": "https://x.com/laurogeitabat/status/2137489791738356062",
-          "published_at": "2026-12-28T10:04:13Z",
-          "image_url": null,
-          "video_url": "https://video.twimg.com/amplify_video/2137488753077985280/vid/avc1/320x568/RDoazP_MGJ3guXuj.mp4?tag=16",
-          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137488753077985280/img/ESoJIHu0LTT4uwRU.jpg",
-          "heat_contribution": 6.5272,
-          "metrics": {
-            "likes": 556,
-            "retweets": 43,
-            "replies": 0,
-            "quotes": 0,
-            "views": 4046,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 35,
-      "heat": 35,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 1
-    },
-    {
       "event_id": "evt-2026-12-26-641135a2a8e2",
       "rule_id": null,
       "hot_word_zh": "那真的就是那个精神分裂的oscar piastri梗图 😭😭",
@@ -207,7 +177,117 @@
       },
       "pinned_rank": null,
       "hidden": false,
+      "rank": 1
+    },
+    {
+      "event_id": "evt-2026-12-28-cdd2fe68a996",
+      "rule_id": null,
+      "hot_word_zh": "RT @osc杆位position: ✨️ “如果某件事很糟糕，那就没必要硬说它不糟糕。",
+      "hot_word_en": "✨️ \"If something's shit, there's no point trying to say it's not shit.\" ✨️",
+      "first_seen_at": "2026-12-28T19:23:05Z",
+      "last_seen_at": "2026-12-28T19:23:05Z",
+      "anchor_item_id": "piasnews-social-f72940c2ed6f2d71",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/ext_tw_video/2048481918627328000/pu/vid/avc1/360x270/oDRirb-wI2KoyRcY.mp4?tag=19",
+      "video_poster_url": "https://pbs.twimg.com/ext_tw_video_thumb/2048481918627328000/pu/img/HwJbV1-N_ZAbtYnp.jpg",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-social-f72940c2ed6f2d71",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@oscarsspiastree",
+          "title": "X repost from @oscarsspiastree: RT @oscpoleposition: ✨️ \"If something's shit, there's no point trying to say it's not shit.\" ✨️",
+          "title_zh": "X 转帖 @oscarsspiastree：RT @osc杆位position: ✨️ “如果某件事很糟糕，那就没必要硬说它不糟糕。” ✨️",
+          "summary": "RT @oscpoleposition: ✨️ \"If something's shit, there's no point trying to say it's not shit.\" ✨️ https://t.co/GyaDiXOaIe",
+          "summary_zh": "RT @osc杆位position: ✨️ “如果某件事很糟糕，那就没必要硬说它不糟糕。” ✨️",
+          "url": "https://x.com/oscarsspiastree/status/2137630436343906467",
+          "published_at": "2026-12-28T19:23:05Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/ext_tw_video/2048481918627328000/pu/vid/avc1/360x270/oDRirb-wI2KoyRcY.mp4?tag=19",
+          "video_poster_url": "https://pbs.twimg.com/ext_tw_video_thumb/2048481918627328000/pu/img/HwJbV1-N_ZAbtYnp.jpg",
+          "heat_contribution": 6.3469,
+          "metrics": {
+            "likes": 0,
+            "retweets": 284,
+            "replies": 0,
+            "quotes": 0,
+            "views": 171,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 34,
+      "heat": 34,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
       "rank": 2
+    },
+    {
+      "event_id": "evt-2026-12-28-e5e361510acf",
+      "rule_id": null,
+      "hot_word_zh": "第一张照片里 Oscar 的粉色 McLaren 🤤",
+      "hot_word_en": "oscar's pink mclaren in the first shot 🤤",
+      "first_seen_at": "2026-12-28T10:04:13Z",
+      "last_seen_at": "2026-12-28T10:04:13Z",
+      "anchor_item_id": "piasnews-social-0770501160392527",
+      "image_url": null,
+      "video_url": "https://video.twimg.com/amplify_video/2137488753077985280/vid/avc1/320x568/RDoazP_MGJ3guXuj.mp4?tag=16",
+      "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137488753077985280/img/ESoJIHu0LTT4uwRU.jpg",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-social-0770501160392527",
+          "dataset": "social",
+          "source_type": "fan",
+          "source": "@laurogeitabat",
+          "title": "X post from @laurogeitabat: oscar's pink mclaren in the first shot 🤤",
+          "title_zh": "X 发帖 @laurogeitabat：第一张照片里 Oscar 的粉色 McLaren 🤤",
+          "summary": "oscar's pink mclaren in the first shot 🤤 https://t.co/SQtNqwzexO",
+          "summary_zh": "第一张照片里 Oscar 的粉色 McLaren 🤤",
+          "url": "https://x.com/laurogeitabat/status/2137489791738356062",
+          "published_at": "2026-12-28T10:04:13Z",
+          "image_url": null,
+          "video_url": "https://video.twimg.com/amplify_video/2137488753077985280/vid/avc1/320x568/RDoazP_MGJ3guXuj.mp4?tag=16",
+          "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137488753077985280/img/ESoJIHu0LTT4uwRU.jpg",
+          "heat_contribution": 6.24,
+          "metrics": {
+            "likes": 556,
+            "retweets": 43,
+            "replies": 0,
+            "quotes": 0,
+            "views": 4046,
+            "bookmarks": 0
+          }
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 0,
+      "fan_heat": 33,
+      "heat": 33,
+      "source_labels": [
+        "粉"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 0,
+        "fan": 1
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 3
     },
     {
       "event_id": "evt-2026-12-25-346c771ca9be",
@@ -215,29 +295,46 @@
       "hot_word_zh": "Steiner 建议 Audi 在 2028 年签下 Oscar",
       "hot_word_en": "Steiner suggests Audi should sign Piastri for 2028",
       "first_seen_at": "2026-12-22T20:00:00Z",
-      "last_seen_at": "2026-12-28T10:42:13Z",
+      "last_seen_at": "2026-12-28T13:50:10Z",
       "anchor_item_id": "piasnews-99775c6b4f060454",
-      "image_url": "https://cdn.cwibc.co.id/media/images/2026/12/eLBKYZEvYT.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+      "image_url": "https://cdn.peradaban.id/media/images/2026/12/atDvNIUH4Q.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
       "video_url": null,
-      "video_poster_url": "https://cdn.cwibc.co.id/media/images/2026/12/eLBKYZEvYT.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+      "video_poster_url": "https://cdn.peradaban.id/media/images/2026/12/atDvNIUH4Q.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
       "review_needed": false,
       "review_needed_reason": null,
       "items": [
+        {
+          "item_id": "piasnews-14b94ff982588436",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Peradaban.id",
+          "title": "Steiner Urges Piastri to Join Audi for 2028 F1 Season",
+          "title_zh": "Steiner 敦促 Piastri 在 2028 F1 赛季加盟 Audi",
+          "summary": "Oscar Piastri-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+          "url": "https://peradaban.id/en/steiner-piastri-audi-2028-move",
+          "published_at": "2026-12-28T13:50:10Z",
+          "image_url": "https://cdn.peradaban.id/media/images/2026/12/atDvNIUH4Q.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "video_url": null,
+          "video_poster_url": "https://cdn.peradaban.id/media/images/2026/12/atDvNIUH4Q.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        },
         {
           "item_id": "piasnews-add242067b8dd996",
           "dataset": "items",
           "source_type": "media",
           "source": "cwibc.co.id",
           "title": "Steiner Urges Piastri to Join Audi for 2028 F1 Season",
-          "title_zh": "Steiner敦促Piastri在2028 F1赛季加盟Audi",
+          "title_zh": "Steiner 敦促 Piastri 在 2028 F1 赛季加盟 Audi",
           "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
+          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
           "url": "https://cwibc.co.id/en/steiner-piastri-audi-2028-move",
           "published_at": "2026-12-28T10:42:13Z",
           "image_url": "https://cdn.cwibc.co.id/media/images/2026/12/eLBKYZEvYT.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
           "video_url": null,
           "video_poster_url": "https://cdn.cwibc.co.id/media/images/2026/12/eLBKYZEvYT.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "heat_contribution": 1.0,
+          "heat_contribution": 0.75,
           "metrics": {}
         },
         {
@@ -254,23 +351,6 @@
           "image_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-11%2Fpiastri-6b0c6c713b97e.jpg",
           "video_url": null,
           "video_poster_url": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgpblog.com%2Fimages%2F2026-11%2Fpiastri-6b0c6c713b97e.jpg",
-          "heat_contribution": 0.75,
-          "metrics": {}
-        },
-        {
-          "item_id": "piasnews-311efb10a62fe228",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "MotorBiscuit",
-          "title": "Guenther Steiner Explains Why Oscar Piastri Should Move to Audi in 2028",
-          "title_zh": "Guenther Steiner解释为何Oscar Piastri应在2028年转投Audi",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
-          "url": "https://www.motorbiscuit.com/guenther-steiner-explains-why-oscar-piastri-should-move-to-audi-in-2028/",
-          "published_at": "2026-12-27T02:10:00Z",
-          "image_url": "https://www.motorbiscuit.com/wp-content/uploads/2026/12/2308546497-scaled.jpg",
-          "video_url": null,
-          "video_poster_url": "https://www.motorbiscuit.com/wp-content/uploads/2026/12/2308546497-scaled.jpg",
           "heat_contribution": 0.45,
           "metrics": {}
         },
@@ -282,12 +362,29 @@
           "title": "Guenther Steiner Explains Why Oscar Piastri Should Move to Audi in 2028",
           "title_zh": "Guenther Steiner解释为何Oscar Piastri应在2028年转投Audi",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
           "url": "https://sports.yahoo.com/f1/articles/guenther-steiner-explains-why-oscar-021000970.html",
           "published_at": "2026-12-27T02:10:00Z",
           "image_url": "https://s.yimg.com/lo/mysterio/api/bb8b8a063917f164fd48063b5f4820bd1cde7459a66a29bebb1f3bc941c46168/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F64849bec62a8153cd87a73ef26a1db97.jpg",
           "video_url": null,
           "video_poster_url": "https://s.yimg.com/lo/mysterio/api/bb8b8a063917f164fd48063b5f4820bd1cde7459a66a29bebb1f3bc941c46168/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F64849bec62a8153cd87a73ef26a1db97.jpg",
+          "heat_contribution": 0.45,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-311efb10a62fe228",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "MotorBiscuit",
+          "title": "Guenther Steiner Explains Why Oscar Piastri Should Move to Audi in 2028",
+          "title_zh": "Guenther Steiner解释为何Oscar Piastri应在2028年转投Audi",
+          "summary": "Team or car-performance item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+          "url": "https://www.motorbiscuit.com/guenther-steiner-explains-why-oscar-piastri-should-move-to-audi-in-2028/",
+          "published_at": "2026-12-27T02:10:00Z",
+          "image_url": "https://www.motorbiscuit.com/wp-content/uploads/2026/12/2308546497-scaled.jpg",
+          "video_url": null,
+          "video_poster_url": "https://www.motorbiscuit.com/wp-content/uploads/2026/12/2308546497-scaled.jpg",
           "heat_contribution": 0.45,
           "metrics": {}
         },
@@ -299,7 +396,7 @@
           "title": "‘Number One and a Half’: Why Guenther Steiner Thinks Oscar Piastri Should Leave McLaren",
           "title_zh": "“一号半”：为什么Guenther Steiner认为Oscar Piastri应该离开McLaren",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
           "url": "https://f1chronicle.com/why-guenther-steiner-oscar-piastri-leave-mclaren/",
           "published_at": "2026-12-24T05:18:18Z",
           "image_url": "https://f1chronicle.com/wp-content/uploads/2026/12/Guenther-Steiner-and-Oscar-Piastri-.jpg",
@@ -316,7 +413,7 @@
           "title": "F1, why Steiner sees Piastri at Audi in 2028 rather than Russell or Sainz",
           "title_zh": "F1：为什么Steiner认为2028年Piastri会去Audi，而不是Russell或Sainz",
           "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
+          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
           "url": "https://www.paddocknews24.com/en/?p=150703",
           "published_at": "2026-12-23T21:18:02Z",
           "image_url": "https://www.paddocknews24.com/en/wp-content/uploads/2026/12/McLaren-Oscar-Piastri-DSC_9881-2.webp",
@@ -333,7 +430,7 @@
           "title": "Steiner: Piastri should leave McLaren for Audi in 2028",
           "title_zh": "Steiner：Piastri 应在 2028 年离开 McLaren 加盟 Audi",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
           "url": "https://blog.f1livepulse.com/oscar-piastri-audi-2028-steiner",
           "published_at": "2026-12-23T15:30:01.645000Z",
           "image_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1796033781937-oscar-piastri-mclaren-2.png?alt=media&token=66edc92e-bdd8-4f56-959e-c8bc32f70d35",
@@ -350,7 +447,7 @@
           "title": "Guenther Steiner tells Audi to sign Oscar Piastri over George Russell for one clear reason",
           "title_zh": "Guenther Steiner 告诉 Audi 应签下 Oscar Piastri 而非 George Russell，理由很明确",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
           "url": "https://www.f1oversteer.com/news/guenther-steiner-tells-audi-to-sign-oscar-piastri-over-george-russell-for-one-clear-reason/",
           "published_at": "2026-12-22T20:00:00Z",
           "image_url": "https://cdn1.f1oversteer.com/uploads/37/2026/12/GettyImages-2268729980-2048x1360.jpg",
@@ -361,49 +458,244 @@
         }
       ],
       "official_heat": 0,
-      "media_heat": 30,
+      "media_heat": 31,
       "fan_heat": 0,
-      "heat": 30,
+      "heat": 31,
       "source_labels": [
         "媒"
       ],
       "source_counts": {
         "official": 0,
-        "media": 8,
+        "media": 9,
         "fan": 0
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 3
+      "rank": 4
     },
     {
-      "event_id": "evt-2026-12-25-d40519994cad-f9606f71-2",
+      "event_id": "evt-2026-12-27-1f4896c1d8ff-1f4896c1",
       "rule_id": null,
-      "hot_word_zh": "2026赛季颗粒无收后，Oscar Piastri对自己能否提升状态表示怀疑",
-      "hot_word_en": "Oscar Piastri casts doubt over improving his form after winless 2026",
-      "first_seen_at": "2026-12-28T10:30:00Z",
-      "last_seen_at": "2026-12-28T10:30:00Z",
-      "anchor_item_id": "piasnews-a9927f9a1fe4e690",
-      "image_url": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1.webp",
+      "hot_word_zh": "Steiner 敦促 Piastri 在 2027 赛季后加盟 Audi",
+      "hot_word_en": "Steiner Urges Piastri to Join Audi After 2027 Season",
+      "first_seen_at": "2026-12-28T10:46:57Z",
+      "last_seen_at": "2026-12-28T13:53:28Z",
+      "anchor_item_id": "piasnews-ae611db80683c828",
+      "image_url": "https://cdn.limapagi.id/media/images/2026/12/Y2sYN6LcGr.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
       "video_url": null,
-      "video_poster_url": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1.webp",
+      "video_poster_url": "https://cdn.limapagi.id/media/images/2026/12/Y2sYN6LcGr.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
       "review_needed": false,
       "review_needed_reason": null,
       "items": [
         {
-          "item_id": "piasnews-a9927f9a1fe4e690",
+          "item_id": "piasnews-ae611db80683c828",
           "dataset": "items",
           "source_type": "media",
-          "source": "Motorsport Week",
-          "title": "Oscar Piastri casts doubt over improving his form after winless 2026",
-          "title_zh": "2026赛季颗粒无收后，Oscar Piastri对自己能否提升状态表示怀疑",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
-          "url": "https://www.motorsportweek.com/2026/12/28/oscar-piastri-casts-doubt-over-improving-his-form-after-winless-2026/",
-          "published_at": "2026-12-28T10:30:00Z",
-          "image_url": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1.webp",
+          "source": "Limapagi",
+          "title": "Steiner Urges Piastri to Join Audi After 2027 Season",
+          "title_zh": "Steiner 敦促 Piastri 在 2027 赛季后加盟 Audi",
+          "summary": "Oscar Piastri-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+          "url": "https://www.limapagi.id/en/steiner-piastri-audi-2028-move",
+          "published_at": "2026-12-28T13:53:28Z",
+          "image_url": "https://cdn.limapagi.id/media/images/2026/12/Y2sYN6LcGr.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
           "video_url": null,
-          "video_poster_url": "https://www.motorsportweek.com/wp-content/uploads/2026/12/Oscar-Piastri-F1.webp",
+          "video_poster_url": "https://cdn.limapagi.id/media/images/2026/12/Y2sYN6LcGr.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-3dcb7a8b960b0693",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "BeritaJejaring.co.id",
+          "title": "Steiner Urges Piastri to Join Audi After 2027",
+          "title_zh": "Steiner敦促Piastri在2027年后加盟Audi",
+          "summary": "Oscar Piastri-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+          "url": "https://beritajejaring.co.id/en/piastri-audi-mclaren-switch",
+          "published_at": "2026-12-28T10:46:57Z",
+          "image_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/qgpKc2jzh4.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "video_url": null,
+          "video_poster_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/qgpKc2jzh4.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 19,
+      "fan_heat": 0,
+      "heat": 19,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 2,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 5
+    },
+    {
+      "event_id": "evt-2026-12-28-3ab9ad4d4c7d",
+      "rule_id": null,
+      "hot_word_zh": "Piastri 在 2027 F1 赛季前设定两个休赛期目标",
+      "hot_word_en": "Piastri Sets Two Offseason Goals Ahead of 2027 F1 Season",
+      "first_seen_at": "2026-12-28T11:23:13Z",
+      "last_seen_at": "2026-12-28T11:27:12Z",
+      "anchor_item_id": "piasnews-e4c515441af2610b",
+      "image_url": "https://cdn.cwibc.co.id/media/images/2026/12/Xa4bRK6j1y.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+      "video_url": null,
+      "video_poster_url": "https://cdn.cwibc.co.id/media/images/2026/12/Xa4bRK6j1y.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-e4c515441af2610b",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "cwibc.co.id",
+          "title": "Piastri Sets Two Offseason Goals Ahead of 2027 F1 Season",
+          "title_zh": "Piastri 在 2027 F1 赛季前设定两个休赛期目标",
+          "summary": "Oscar Piastri-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+          "url": "https://cwibc.co.id/en/piastri-offseason-goals-2027",
+          "published_at": "2026-12-28T11:27:12Z",
+          "image_url": "https://cdn.cwibc.co.id/media/images/2026/12/Xa4bRK6j1y.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "video_url": null,
+          "video_poster_url": "https://cdn.cwibc.co.id/media/images/2026/12/Xa4bRK6j1y.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-e8d93157c13e943b",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "BeritaJejaring.co.id",
+          "title": "Piastri Sets Two Offseason Goals Ahead of 2027 F1 Season",
+          "title_zh": "Piastri 在 2027 F1 赛季前设定两个休赛期目标",
+          "summary": "Oscar Piastri-related item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+          "url": "https://beritajejaring.co.id/en/piastri-offseason-goals-2027",
+          "published_at": "2026-12-28T11:23:13Z",
+          "image_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/KOWvThpC81.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "video_url": null,
+          "video_poster_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/KOWvThpC81.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 19,
+      "fan_heat": 0,
+      "heat": 19,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 2,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 6
+    },
+    {
+      "event_id": "evt-2026-12-28-4bd8a62175a2",
+      "rule_id": null,
+      "hot_word_zh": "在令人失望的 McLaren 赛季后，Piastri 瞄准 2027 F1 赛季复苏",
+      "hot_word_en": "Piastri Targets 2027 F1 Revival After Disappointing McLaren Season",
+      "first_seen_at": "2026-12-28T13:50:00Z",
+      "last_seen_at": "2026-12-28T13:51:15Z",
+      "anchor_item_id": "piasnews-479d1ebddfc06eee",
+      "image_url": "https://cdn.limapagi.id/media/images/2026/12/H1UkM0byUu.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+      "video_url": null,
+      "video_poster_url": "https://cdn.limapagi.id/media/images/2026/12/H1UkM0byUu.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-479d1ebddfc06eee",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "Limapagi",
+          "title": "Piastri Targets 2027 F1 Revival After Disappointing McLaren Season",
+          "title_zh": "在令人失望的 McLaren 赛季后，Piastri 瞄准 2027 F1 赛季复苏",
+          "summary": "Rumor or speculative report; treat as unverified unless confirmed by official sources.",
+          "summary_zh": "传闻或推测性报道；除非得到官方消息源证实，否则应视为未经证实。",
+          "url": "https://www.limapagi.id/en/piastri-targets-2027-f1-revival",
+          "published_at": "2026-12-28T13:51:15Z",
+          "image_url": "https://cdn.limapagi.id/media/images/2026/12/H1UkM0byUu.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "video_url": null,
+          "video_poster_url": "https://cdn.limapagi.id/media/images/2026/12/H1UkM0byUu.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        },
+        {
+          "item_id": "piasnews-027e913ebc41b397",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "bsinews.id",
+          "title": "Piastri Targets 2027 Revival After Difficult McLaren Season",
+          "title_zh": "经历艰难的 McLaren 赛季后，Piastri 瞄准 2027 年复苏",
+          "summary": "Rumor or speculative report; treat as unverified unless confirmed by official sources.",
+          "summary_zh": "传闻或推测性报道；除非得到官方消息源证实，否则应视为未经证实。",
+          "url": "https://bsinews.id/en/piastri-targets-2027-revival",
+          "published_at": "2026-12-28T13:50:00Z",
+          "image_url": "https://cdn.bsinews.id/media/images/2026/12/QIKhTaMhja.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "video_url": null,
+          "video_poster_url": "https://cdn.bsinews.id/media/images/2026/12/QIKhTaMhja.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "heat_contribution": 0.75,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 19,
+      "fan_heat": 0,
+      "heat": 19,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 2,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 7
+    },
+    {
+      "event_id": "evt-2026-12-25-d40519994cad-f9606f71-2",
+      "rule_id": null,
+      "hot_word_zh": "Oscar Piastri 深入剖析如何应对 2026 F1 赛季的低迷",
+      "hot_word_en": "Oscar Piastri offers fascinating insight into fighting 2026 F1 slump",
+      "first_seen_at": "2026-12-28T19:00:00Z",
+      "last_seen_at": "2026-12-28T19:00:00Z",
+      "anchor_item_id": "piasnews-9ddfbb5a39fc13f3",
+      "image_url": "https://cdn.racingnews365.com/2026/Piastri/XPB_1458903_HiRes.jpg?v=1796395430&width=1200&height=630&quality=75&crop=6000%2C3150%2C0%2C110",
+      "video_url": null,
+      "video_poster_url": "https://cdn.racingnews365.com/2026/Piastri/XPB_1458903_HiRes.jpg?v=1796395430&width=1200&height=630&quality=75&crop=6000%2C3150%2C0%2C110",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-9ddfbb5a39fc13f3",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "RacingNews365",
+          "title": "Oscar Piastri offers fascinating insight into fighting 2026 F1 slump",
+          "title_zh": "Oscar Piastri 深入剖析如何应对 2026 F1 赛季的低迷",
+          "summary": "Team or car-performance item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+          "url": "https://racingnews365.com/oscar-piastri-offers-fascinating-insight-into-fighting-2026-f1-slump",
+          "published_at": "2026-12-28T19:00:00Z",
+          "image_url": "https://cdn.racingnews365.com/2026/Piastri/XPB_1458903_HiRes.jpg?v=1796395430&width=1200&height=630&quality=75&crop=6000%2C3150%2C0%2C110",
+          "video_url": null,
+          "video_poster_url": "https://cdn.racingnews365.com/2026/Piastri/XPB_1458903_HiRes.jpg?v=1796395430&width=1200&height=630&quality=75&crop=6000%2C3150%2C0%2C110",
           "heat_contribution": 1.0,
           "metrics": {}
         }
@@ -422,7 +714,55 @@
       },
       "pinned_rank": null,
       "hidden": false,
-      "rank": 4
+      "rank": 8
+    },
+    {
+      "event_id": "evt-2026-12-28-2d14f0175113",
+      "rule_id": null,
+      "hot_word_zh": "Ferrari 解释让 Fred Vasseur 辞职的决定，Oscar Piastri…",
+      "hot_word_en": "Ferrari explain decision to let Fred Vasseur resign as Oscar Piastri tipped for surprise team change - Racing…",
+      "first_seen_at": "2026-12-28T21:00:00Z",
+      "last_seen_at": "2026-12-28T21:00:00Z",
+      "anchor_item_id": "piasnews-d314ed6fc2c4716f",
+      "image_url": "https://cdn.racingnews365.com/2026/XPB_1459787_HiRes.jpg?v=1798475483&width=1200&height=630&quality=75&crop=5775%2C3032%2C0%2C409",
+      "video_url": null,
+      "video_poster_url": "https://cdn.racingnews365.com/2026/XPB_1459787_HiRes.jpg?v=1798475483&width=1200&height=630&quality=75&crop=5775%2C3032%2C0%2C409",
+      "review_needed": false,
+      "review_needed_reason": null,
+      "items": [
+        {
+          "item_id": "piasnews-d314ed6fc2c4716f",
+          "dataset": "items",
+          "source_type": "media",
+          "source": "RacingNews365",
+          "title": "Ferrari explain decision to let Fred Vasseur resign as Oscar Piastri tipped for surprise team change - RacingNews365 Review",
+          "title_zh": "Ferrari 解释让 Fred Vasseur 辞职的决定，Oscar Piastri 被看好将出人意料地更换车队 - RacingNews365 综述",
+          "summary": "Team or car-performance item discovered from public news metadata.",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+          "url": "https://racingnews365.com/ferrari-explain-decision-to-let-fred-vasseur-resign-as-oscar-piastri-tipped-for-surprise-team-change---racingnews365-review",
+          "published_at": "2026-12-28T21:00:00Z",
+          "image_url": "https://cdn.racingnews365.com/2026/XPB_1459787_HiRes.jpg?v=1798475483&width=1200&height=630&quality=75&crop=5775%2C3032%2C0%2C409",
+          "video_url": null,
+          "video_poster_url": "https://cdn.racingnews365.com/2026/XPB_1459787_HiRes.jpg?v=1798475483&width=1200&height=630&quality=75&crop=5775%2C3032%2C0%2C409",
+          "heat_contribution": 1.0,
+          "metrics": {}
+        }
+      ],
+      "official_heat": 0,
+      "media_heat": 15,
+      "fan_heat": 0,
+      "heat": 15,
+      "source_labels": [
+        "媒"
+      ],
+      "source_counts": {
+        "official": 0,
+        "media": 1,
+        "fan": 0
+      },
+      "pinned_rank": null,
+      "hidden": false,
+      "rank": 9
     },
     {
       "event_id": "evt-2026-12-25-d40519994cad-f9606f71-3",
@@ -446,252 +786,12 @@
           "title": "Oscar Piastri provided with leftfield new team suggestion after McLaren 2026 struggles",
           "title_zh": "McLaren 2026赛季陷入困境后，Oscar Piastri被建议转投一支出人意料的新车队",
           "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
+          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
           "url": "https://www.sportbible.com/formula-1/mclaren/oscar-piastri-mclaren-contract-alternative-new-team-news-583395-20261228",
           "published_at": "2026-12-28T11:46:53.532000Z",
           "image_url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blta90d05ad41a54a71/bltb10702432182b39b/6b324bd0599283d1f515207a/Oscar_Piastri.png",
           "video_url": null,
           "video_poster_url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/blta90d05ad41a54a71/bltb10702432182b39b/6b324bd0599283d1f515207a/Oscar_Piastri.png",
-          "heat_contribution": 1.0,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 15,
-      "fan_heat": 0,
-      "heat": 15,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 1,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 5
-    },
-    {
-      "event_id": "evt-2026-12-26-c34e564d5c2a",
-      "rule_id": null,
-      "hot_word_zh": "为什么 Piastri 通往 Audi 的道路远未明朗",
-      "hot_word_en": "Why Piastri's route to Audi is far from clear",
-      "first_seen_at": "2026-12-28T09:00:01.871000Z",
-      "last_seen_at": "2026-12-28T09:00:01.871000Z",
-      "anchor_item_id": "piasnews-607a6c454f37cf14",
-      "image_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1784551126327-oscar-piastri-mclaren-1.png?alt=media&token=01ba5dd4-0ddf-408f-bd89-02be65d8f49f",
-      "video_url": null,
-      "video_poster_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1784551126327-oscar-piastri-mclaren-1.png?alt=media&token=01ba5dd4-0ddf-408f-bd89-02be65d8f49f",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-607a6c454f37cf14",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Formula Live Pulse",
-          "title": "Why Piastri's route to Audi is far from clear",
-          "title_zh": "为什么 Piastri 通往 Audi 的道路远未明朗",
-          "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
-          "url": "https://blog.f1livepulse.com/piastri-audi-2028-obstacles-engine-slater",
-          "published_at": "2026-12-28T09:00:01.871000Z",
-          "image_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1784551126327-oscar-piastri-mclaren-1.png?alt=media&token=01ba5dd4-0ddf-408f-bd89-02be65d8f49f",
-          "video_url": null,
-          "video_poster_url": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1784551126327-oscar-piastri-mclaren-1.png?alt=media&token=01ba5dd4-0ddf-408f-bd89-02be65d8f49f",
-          "heat_contribution": 1.0,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 15,
-      "fan_heat": 0,
-      "heat": 15,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 1,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 6
-    },
-    {
-      "event_id": "evt-2026-12-27-1f4896c1d8ff",
-      "rule_id": null,
-      "hot_word_zh": "Steiner敦促Piastri在2027年后加盟Audi",
-      "hot_word_en": "Steiner Urges Piastri to Join Audi After 2027",
-      "first_seen_at": "2026-12-28T10:46:57Z",
-      "last_seen_at": "2026-12-28T10:46:57Z",
-      "anchor_item_id": "piasnews-3dcb7a8b960b0693",
-      "image_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/qgpKc2jzh4.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-      "video_url": null,
-      "video_poster_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/qgpKc2jzh4.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-3dcb7a8b960b0693",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "BeritaJejaring.co.id",
-          "title": "Steiner Urges Piastri to Join Audi After 2027",
-          "title_zh": "Steiner敦促Piastri在2027年后加盟Audi",
-          "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
-          "url": "https://beritajejaring.co.id/en/piastri-audi-mclaren-switch",
-          "published_at": "2026-12-28T10:46:57Z",
-          "image_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/qgpKc2jzh4.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "video_url": null,
-          "video_poster_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/qgpKc2jzh4.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "heat_contribution": 1.0,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 15,
-      "fan_heat": 0,
-      "heat": 15,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 1,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 7
-    },
-    {
-      "event_id": "evt-2026-12-28-4bd8a62175a2",
-      "rule_id": null,
-      "hot_word_zh": "Piastri在2027 F1赛季前设定两个休赛期目标",
-      "hot_word_en": "Piastri Sets Two Offseason Goals Ahead of 2027 F1 Season",
-      "first_seen_at": "2026-12-28T11:23:13Z",
-      "last_seen_at": "2026-12-28T11:23:13Z",
-      "anchor_item_id": "piasnews-e8d93157c13e943b",
-      "image_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/KOWvThpC81.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-      "video_url": null,
-      "video_poster_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/KOWvThpC81.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-e8d93157c13e943b",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "BeritaJejaring.co.id",
-          "title": "Piastri Sets Two Offseason Goals Ahead of 2027 F1 Season",
-          "title_zh": "Piastri在2027 F1赛季前设定两个休赛期目标",
-          "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
-          "url": "https://beritajejaring.co.id/en/piastri-offseason-goals-2027",
-          "published_at": "2026-12-28T11:23:13Z",
-          "image_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/KOWvThpC81.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "video_url": null,
-          "video_poster_url": "https://cdn.beritajejaring.co.id/media/images/2026/12/KOWvThpC81.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "heat_contribution": 1.0,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 15,
-      "fan_heat": 0,
-      "heat": 15,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 1,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 8
-    },
-    {
-      "event_id": "evt-2026-12-27-1f4896c1d8ff-1f4896c1",
-      "rule_id": null,
-      "hot_word_zh": "Binotto 的暗示让 Steiner 为 Piastri 制定的 Audi 计划存疑",
-      "hot_word_en": "Binotto hint casts doubt on Steiner's Audi plan for Piastri",
-      "first_seen_at": "2026-12-27T16:30:00Z",
-      "last_seen_at": "2026-12-27T16:30:00Z",
-      "anchor_item_id": "piasnews-0d0e5546aff876d9",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/4825f893c384ee8b049494c1c3fa98a0644707dc5cb6dba34293f685ccadee8c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgpblog_716%2F5ef698e57c0a2197a7b617e85e9d21c3.jpg_up.jpg",
-      "video_url": null,
-      "video_poster_url": "https://s.yimg.com/lo/mysterio/api/4825f893c384ee8b049494c1c3fa98a0644707dc5cb6dba34293f685ccadee8c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgpblog_716%2F5ef698e57c0a2197a7b617e85e9d21c3.jpg_up.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-0d0e5546aff876d9",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "Yahoo Sports",
-          "title": "Binotto hint casts doubt on Steiner's Audi plan for Piastri",
-          "title_zh": "Binotto 的暗示让 Steiner 为 Piastri 制定的 Audi 计划存疑",
-          "summary": "Oscar Piastri-related item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的与Oscar Piastri相关的内容。",
-          "url": "https://sports.yahoo.com/f1/articles/binotto-hint-casts-doubt-steiners-163000617.html",
-          "published_at": "2026-12-27T16:30:00Z",
-          "image_url": "https://s.yimg.com/lo/mysterio/api/4825f893c384ee8b049494c1c3fa98a0644707dc5cb6dba34293f685ccadee8c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgpblog_716%2F5ef698e57c0a2197a7b617e85e9d21c3.jpg_up.jpg",
-          "video_url": null,
-          "video_poster_url": "https://s.yimg.com/lo/mysterio/api/4825f893c384ee8b049494c1c3fa98a0644707dc5cb6dba34293f685ccadee8c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgpblog_716%2F5ef698e57c0a2197a7b617e85e9d21c3.jpg_up.jpg",
-          "heat_contribution": 0.75,
-          "metrics": {}
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 13,
-      "fan_heat": 0,
-      "heat": 13,
-      "source_labels": [
-        "媒"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 1,
-        "fan": 0
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "rank": 9
-    },
-    {
-      "event_id": "evt-2026-12-27-d42a4c47d758",
-      "rule_id": null,
-      "hot_word_zh": "Oscar Piastri 与 McLaren 在 F1 2026 困难问题上的立场存在分歧",
-      "hot_word_en": "Oscar Piastri at odds with McLaren over stance on F1 2026 difficulties",
-      "first_seen_at": "2026-12-27T18:09:17Z",
-      "last_seen_at": "2026-12-27T18:09:17Z",
-      "anchor_item_id": "piasnews-23710e5c2611d554",
-      "image_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F27153241%2FOscar-Piastri-McLaren-2.jpg",
-      "video_url": null,
-      "video_poster_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F27153241%2FOscar-Piastri-McLaren-2.jpg",
-      "review_needed": false,
-      "review_needed_reason": null,
-      "items": [
-        {
-          "item_id": "piasnews-23710e5c2611d554",
-          "dataset": "items",
-          "source_type": "media",
-          "source": "PlanetF1",
-          "title": "Oscar Piastri at odds with McLaren over stance on F1 2026 difficulties",
-          "title_zh": "Oscar Piastri 与 McLaren 在 F1 2026 困难问题上的立场存在分歧",
-          "summary": "Team or car-performance item discovered from public news metadata.",
-          "summary_zh": "从公开新闻元数据中发现的关于车队或赛车性能的内容。",
-          "url": "https://www.planetf1.com/news/oscar-piastri-mclaren-f1-2026-difficulties",
-          "published_at": "2026-12-27T18:09:17Z",
-          "image_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F27153241%2FOscar-Piastri-McLaren-2.jpg",
-          "video_url": null,
-          "video_poster_url": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F27153241%2FOscar-Piastri-McLaren-2.jpg",
           "heat_contribution": 0.75,
           "metrics": {}
         }
@@ -713,7 +813,7 @@
       "rank": 10
     }
   ],
-  "review_needed_count": 8,
+  "review_needed_count": 6,
   "review_needed_events": [
     {
       "event_id": "evt-2026-12-27-b3c566e31e9c",
@@ -743,7 +843,7 @@
           "image_url": null,
           "video_url": "https://video.twimg.com/amplify_video/2137238579067621376/vid/avc1/320x568/IPmsukbKqYPgztfL.mp4?tag=29",
           "video_poster_url": "https://pbs.twimg.com/amplify_video_thumb/2137238579067621376/img/AmmNxhVUeu5VC6DD.jpg",
-          "heat_contribution": 6.3053,
+          "heat_contribution": 5.7957,
           "metrics": {
             "likes": 590,
             "retweets": 38,
@@ -756,8 +856,8 @@
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 34,
-      "heat": 34,
+      "fan_heat": 31,
+      "heat": 31,
       "source_labels": [
         "粉"
       ],
@@ -801,7 +901,7 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 6.1295,
+          "heat_contribution": 5.6201,
           "metrics": {
             "likes": 0,
             "retweets": 304,
@@ -814,8 +914,8 @@
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 33,
-      "heat": 33,
+      "fan_heat": 30,
+      "heat": 30,
       "source_labels": [
         "粉"
       ],
@@ -859,129 +959,13 @@
           "image_url": "https://pbs.twimg.com/media/HaiOI1RXYAAqh6v.jpg",
           "video_url": null,
           "video_poster_url": "https://pbs.twimg.com/media/HaiOI1RXYAAqh6v.jpg",
-          "heat_contribution": 5.8305,
+          "heat_contribution": 5.3216,
           "metrics": {
             "likes": 0,
             "retweets": 225,
             "replies": 0,
             "quotes": 0,
             "views": 270,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 31,
-      "heat": 31,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-25-de549a2a2e63",
-      "rule_id": null,
-      "hot_word_zh": "我仅有的两种心情：",
-      "hot_word_en": "my only two moods",
-      "first_seen_at": "2026-12-25T16:09:14Z",
-      "last_seen_at": "2026-12-25T16:09:14Z",
-      "anchor_item_id": "piasnews-social-054a465310133eee",
-      "image_url": "https://pbs.twimg.com/media/HaZaaInXoAAVNWQ.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HaZaaInXoAAVNWQ.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-054a465310133eee",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: my only two moods:",
-          "title_zh": "X 发帖 @laurogeitabat：我仅有的两种心情：",
-          "summary": "my only two moods: https://t.co/R3eKNnpyY3",
-          "summary_zh": "我仅有的两种心情：",
-          "url": "https://x.com/laurogeitabat/status/2136494488218390532",
-          "published_at": "2026-12-25T16:09:14Z",
-          "image_url": "https://pbs.twimg.com/media/HaZaaInXoAAVNWQ.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HaZaaInXoAAVNWQ.jpg",
-          "heat_contribution": 5.5264,
-          "metrics": {
-            "likes": 1030,
-            "retweets": 69,
-            "replies": 1,
-            "quotes": 0,
-            "views": 8025,
-            "bookmarks": 0
-          }
-        }
-      ],
-      "official_heat": 0,
-      "media_heat": 0,
-      "fan_heat": 30,
-      "heat": 30,
-      "source_labels": [
-        "粉"
-      ],
-      "source_counts": {
-        "official": 0,
-        "media": 0,
-        "fan": 1
-      },
-      "pinned_rank": null,
-      "hidden": false,
-      "review_needed_context": {
-        "source_account": "@laurogeitabat",
-        "limit": 2
-      }
-    },
-    {
-      "event_id": "evt-2026-12-25-82ad4d8a28b6",
-      "rule_id": null,
-      "hot_word_zh": "“作为一支车队，从冠军到今年赢不了多少场比赛，这让人清醒地认识到现实。",
-      "hot_word_en": "\"as a team, to go from champions to not winning many races this year has been a reality check.",
-      "first_seen_at": "2026-12-25T16:21:08Z",
-      "last_seen_at": "2026-12-25T16:21:08Z",
-      "anchor_item_id": "piasnews-social-ce4dd78d11364f25",
-      "image_url": "https://pbs.twimg.com/media/HaZdIZQWIAAFEcl.jpg",
-      "video_url": null,
-      "video_poster_url": "https://pbs.twimg.com/media/HaZdIZQWIAAFEcl.jpg",
-      "review_needed": true,
-      "review_needed_reason": "fan_account_public_cap",
-      "items": [
-        {
-          "item_id": "piasnews-social-ce4dd78d11364f25",
-          "dataset": "social",
-          "source_type": "fan",
-          "source": "@laurogeitabat",
-          "title": "X post from @laurogeitabat: \"as a team, to go from champions to not winning many races this year has been a reality check.…",
-          "title_zh": "X 发帖 @laurogeitabat：“作为一支车队，从冠军到今年赢不了多少场比赛，这让人清醒地认识到现实。对我来说，这是我第一次不得不如此努力地去改变一些事情。这需要花很多时间去适应。它仍然没有达到我想要的水平，但正在接近。”",
-          "summary": "\"as a team, to go from champions to not winning many races this year has been a reality check. for me, it's the first time ever i've had to work so hard at changing things. it's taken a lot of getting used to. it's still not at the level i want it to be, but getting closer.\" https://t.co/4v8rkRFC1U",
-          "summary_zh": "“作为一支车队，从冠军到今年赢不了多少场比赛，这让人清醒地认识到现实。对我来说，这是我第一次不得不如此努力地去改变一些事情。这需要花很多时间去适应。它仍然没有达到我想要的水平，但正在接近。”",
-          "url": "https://x.com/laurogeitabat/status/2136497482804719974",
-          "published_at": "2026-12-25T16:21:08Z",
-          "image_url": "https://pbs.twimg.com/media/HaZdIZQWIAAFEcl.jpg",
-          "video_url": null,
-          "video_poster_url": "https://pbs.twimg.com/media/HaZdIZQWIAAFEcl.jpg",
-          "heat_contribution": 5.3353,
-          "metrics": {
-            "likes": 813,
-            "retweets": 69,
-            "replies": 0,
-            "quotes": 0,
-            "views": 8171,
             "bookmarks": 0
           }
         }
@@ -1033,7 +1017,7 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 5.0845,
+          "heat_contribution": 4.5778,
           "metrics": {
             "likes": 0,
             "retweets": 107,
@@ -1070,8 +1054,8 @@
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 28,
-      "heat": 28,
+      "fan_heat": 25,
+      "heat": 25,
       "source_labels": [
         "粉"
       ],
@@ -1115,7 +1099,7 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 4.9663,
+          "heat_contribution": 4.4601,
           "metrics": {
             "likes": 0,
             "retweets": 95,
@@ -1152,8 +1136,8 @@
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 27,
-      "heat": 27,
+      "fan_heat": 25,
+      "heat": 25,
       "source_labels": [
         "粉"
       ],
@@ -1197,7 +1181,7 @@
           "image_url": null,
           "video_url": null,
           "video_poster_url": null,
-          "heat_contribution": 3.7257,
+          "heat_contribution": 3.2308,
           "metrics": {
             "likes": 0,
             "retweets": 27,
@@ -1234,8 +1218,8 @@
       ],
       "official_heat": 0,
       "media_heat": 0,
-      "fan_heat": 21,
-      "heat": 21,
+      "fan_heat": 19,
+      "heat": 19,
       "source_labels": [
         "粉"
       ],
