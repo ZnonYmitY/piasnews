@@ -1,14 +1,28 @@
 {
-  "generated_at": "2026-12-29T12:45:28.780661Z",
+  "generated_at": "2026-12-30T03:10:00.451959Z",
   "window_days": 7,
-  "total_items": 81,
-  "latest_date": "2026-12-28",
+  "total_items": 80,
+  "latest_date": "2026-12-29",
   "days": [
     {
-      "date": "2026-12-28",
-      "total_new_items": 20,
+      "date": "2026-12-29",
+      "total_new_items": 2,
       "official_new_items": 0,
-      "media_new_items": 20,
+      "media_new_items": 2,
+      "x_new_items": 0,
+      "rumor_new_items": 0,
+      "sources": {
+        "F1 Oversteer": 2
+      },
+      "categories": {
+        "team": 2
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "total_new_items": 21,
+      "official_new_items": 0,
+      "media_new_items": 21,
       "x_new_items": 0,
       "rumor_new_items": 2,
       "sources": {
@@ -22,6 +36,7 @@
         "GiveMeSport": 1,
         "Limapagi": 2,
         "Motorsport Week": 1,
+        "NewsBreak: Local News & Alerts": 1,
         "Peradaban.id": 1,
         "RacingNews365": 3,
         "SPORTbible": 1,
@@ -30,6 +45,7 @@
       },
       "categories": {
         "other": 9,
+        "race": 1,
         "rumor": 2,
         "team": 9
       }
@@ -146,23 +162,6 @@
         "other": 2,
         "team": 11
       }
-    },
-    {
-      "date": "2026-12-22",
-      "total_new_items": 4,
-      "official_new_items": 0,
-      "media_new_items": 4,
-      "x_new_items": 0,
-      "rumor_new_items": 0,
-      "sources": {
-        "F1 Oversteer": 2,
-        "Sportscape Magazine": 1,
-        "Yahoo Sports": 1
-      },
-      "categories": {
-        "interview": 1,
-        "team": 3
-      }
     }
   ],
   "feed_status": [
@@ -192,14 +191,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 59
+      "items": 63
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 56
+      "items": 48
     },
     {
       "query": "\"OP81\" when:3d",
@@ -220,7 +219,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 25
+      "items": 23
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
@@ -232,13 +231,13 @@
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 66,
-      "kept": 19,
+      "checked": 61,
+      "kept": 24,
       "results": {
         "outside_window": 25,
         "publisher_date_missing": 7,
-        "publisher_unavailable": 15,
-        "verified": 19
+        "publisher_unavailable": 5,
+        "verified": 24
       }
     },
     {
@@ -246,8 +245,8 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 80,
-      "kept": 81
+      "previous_items": 81,
+      "kept": 80
     }
   ]
 }

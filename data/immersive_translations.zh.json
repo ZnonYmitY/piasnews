@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T12:45:47.069070Z",
+  "generated_at": "2026-12-30T03:10:16.376535Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2749,6 +2749,114 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-29T12:45:46.689881Z"
+    },
+    "items:piasnews-d0bb8a80156c8e76:title:3030f5661093f0ac89e10853": {
+      "dataset": "items",
+      "item_id": "piasnews-d0bb8a80156c8e76",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri and Liam Lawson should now compete for the same F1 seat for 2028",
+      "zh": "Oscar Piastri和Liam Lawson现在应该为2028年的同一个F1席位展开竞争",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:10:15.918145Z"
+    },
+    "items:piasnews-d0bb8a80156c8e76:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-d0bb8a80156c8e76",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:10:15.918152Z"
+    },
+    "items:piasnews-eaf6e32ebe32c794:title:a1c9d0b554297d9daa160609": {
+      "dataset": "items",
+      "item_id": "piasnews-eaf6e32ebe32c794",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "McLaren doubt ‘instant’ gains from MCL41 changes are enough for Lando Norris and Oscar Piastri",
+      "zh": "McLaren怀疑MCL41改动带来的“即时”提升是否足以让Lando Norris和Oscar Piastri受益",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:10:15.918156Z"
+    },
+    "items:piasnews-eaf6e32ebe32c794:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-eaf6e32ebe32c794",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:10:15.918159Z"
+    },
+    "items:piasnews-41cb19459187998f:title:a02868c80c94fc7226f3e4f1": {
+      "dataset": "items",
+      "item_id": "piasnews-41cb19459187998f",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Lando Norris Wins Three Races, Oscar Piastri Finishes Seventh in McLaren's 2026 Season",
+      "zh": "Lando Norris赢得三场比赛，Oscar Piastri在McLaren的2026赛季中获得第七名",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:10:15.918162Z"
+    },
+    "items:piasnews-41cb19459187998f:summary:7f7c735e99427ccf70333fad": {
+      "dataset": "items",
+      "item_id": "piasnews-41cb19459187998f",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于比赛周或表现相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:10:15.918164Z"
+    },
+    "social:piasnews-social-0f84a502218a0a3f:summary:c124669176cfe8341d2b3715": {
+      "dataset": "social",
+      "item_id": "piasnews-social-0f84a502218a0a3f",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "look how tiny he is 🥹 some little moments of Oscar Piastri in his RC racing days (2009) https://t.co/Vsb9uoSKen",
+      "zh": "看看他多小🥹 Oscar Piastri在遥控车比赛时期（2009年）的一些小瞬间",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:10:15.918169Z"
+    },
+    "social:piasnews-social-7c0f85501e99922b:summary:b0eebd06c029069c7f046c24": {
+      "dataset": "social",
+      "item_id": "piasnews-social-7c0f85501e99922b",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "We had a very special guest visit just before Christmas 👀 great to show @OscarPiastri some rally history and get him behind the wheel on snow and ice! ❄️ https://t.co/Obe7GyFqB9",
+      "zh": "圣诞节前我们迎来了一位非常特别的客人👀 很高兴向@OscarPiastri展示一些拉力赛历史，并让他在雪地和冰面上驾驶！❄️",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:10:15.918175Z"
+    },
+    "social:piasnews-social-d44bf89fe15633bf:summary:57f393e4ac0d8a2cf8eec90b": {
+      "dataset": "social",
+      "item_id": "piasnews-social-d44bf89fe15633bf",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "\"Learnt a lot 🐝🏁\" he really does love the wasp emoji 🥹🫶 📷: quadlock https://t.co/Ae95kDNPuv",
+      "zh": "“学到了很多🐝🏁”他真的很喜欢黄蜂emoji🥹🫶 📷：quadlock",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:10:15.918179Z"
     }
   },
   "retention_days": 8
