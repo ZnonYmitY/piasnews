@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T12:24:16.631612Z",
+  "generated_at": "2026-12-30T17:20:49.268917Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2977,6 +2977,18 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-30T09:23:55.068486Z"
+    },
+    "social:piasnews-social-70213b38aa73304f:summary:33484fb6a1979b8fbe6a6765": {
+      "dataset": "social",
+      "item_id": "piasnews-social-70213b38aa73304f",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "oscar with a fan recently 🫶🏻 📸: dani.hipkin https://t.co/mOjegBW5is",
+      "zh": "Oscar 最近和一位粉丝的合影 🫶🏻 📸: dani.hipkin",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T17:20:48.911050Z"
     }
   },
   "retention_days": 8
