@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T03:10:16.376535Z",
+  "generated_at": "2026-12-30T03:22:21.330676Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2857,6 +2857,30 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-30T03:10:15.918179Z"
+    },
+    "social:piasnews-social-1f2e98c81608b337:summary:3e1164b9d32cdece578b2ea9": {
+      "dataset": "social",
+      "item_id": "piasnews-social-1f2e98c81608b337",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Q: \"dream collab on instagram?\" pedro: \"piastri. now that i've spent some time with him it should be quite good, he's a good guy.\" 🥹🫶🏻 https://t.co/afAjP3vsz4",
+      "zh": "问：“Instagram 上最想和谁合作？” Pedro：“Piastri。现在和他相处了一段时间，应该会挺不错的，他是个好人。”🥹🫶🏻",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:22:20.982932Z"
+    },
+    "social:piasnews-social-1449fcd9e7547f78:summary:fdc667b204e93817d6c43643": {
+      "dataset": "social",
+      "item_id": "piasnews-social-1449fcd9e7547f78",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "RT @till__august: look how tiny he is 🥹 some little moments of Oscar Piastri in his RC racing days (2009) https://t.co/Vsb9uoSKen",
+      "zh": "RT @till__august：看看他多小啊 🥹 Oscar Piastri 遥控车比赛时期的一些小片段（2009）",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T03:22:20.982939Z"
     }
   },
   "retention_days": 8
