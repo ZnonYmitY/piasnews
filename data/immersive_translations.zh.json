@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T03:22:21.330676Z",
+  "generated_at": "2026-12-30T06:22:48.476660Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2881,6 +2881,54 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-30T03:22:20.982939Z"
+    },
+    "items:piasnews-c974f255747d1d81:title:ef564e1f2715c3703cc3609c": {
+      "dataset": "items",
+      "item_id": "piasnews-c974f255747d1d81",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Piastri remains cautious about his progress ahead of 2027",
+      "zh": "Piastri 在 2027 赛季前对自己的进步仍持谨慎态度",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T06:22:47.944152Z"
+    },
+    "items:piasnews-c974f255747d1d81:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-c974f255747d1d81",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T06:22:47.944161Z"
+    },
+    "items:piasnews-d1bbe2da8964ba7f:title:d61120dc3b8b4fdacd5ddfb8": {
+      "dataset": "items",
+      "item_id": "piasnews-d1bbe2da8964ba7f",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri drops out of F1 team bosses’ top 10 just a year after fighting for the world title",
+      "zh": "Oscar Piastri 在争夺世界冠军仅一年后跌出 F1 车队领队前十",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T06:22:47.944165Z"
+    },
+    "items:piasnews-d1bbe2da8964ba7f:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-d1bbe2da8964ba7f",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的车队或赛车性能相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T06:22:47.944169Z"
     }
   },
   "retention_days": 8
