@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T06:22:48.476660Z",
+  "generated_at": "2026-12-30T09:23:55.577509Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2929,6 +2929,54 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-30T06:22:47.944169Z"
+    },
+    "items:piasnews-935c685bce313f2c:title:02d7ca6e8bee3057b7e29aa3": {
+      "dataset": "items",
+      "item_id": "piasnews-935c685bce313f2c",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Are McLaren Sabotaging Piastri?",
+      "zh": "McLaren 在暗中破坏 Piastri 吗？",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T09:23:55.068466Z"
+    },
+    "items:piasnews-935c685bce313f2c:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-935c685bce313f2c",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的团队或赛车性能相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T09:23:55.068476Z"
+    },
+    "items:piasnews-f11d8fb25d4e8354:title:dc7f1dbd8d22d97404810589": {
+      "dataset": "items",
+      "item_id": "piasnews-f11d8fb25d4e8354",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri and the New Challenges of the Formula 1 Season",
+      "zh": "Oscar Piastri 与 Formula 1 赛季的新挑战",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T09:23:55.068481Z"
+    },
+    "items:piasnews-f11d8fb25d4e8354:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-f11d8fb25d4e8354",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的团队或赛车性能相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-30T09:23:55.068486Z"
     }
   },
   "retention_days": 8
