@@ -1,37 +1,40 @@
 {
-  "generated_at": "2026-12-30T17:20:32.031014Z",
+  "generated_at": "2026-12-31T03:14:54.941074Z",
   "window_days": 7,
-  "total_items": 80,
+  "total_items": 72,
   "latest_date": "2026-12-30",
   "days": [
     {
       "date": "2026-12-30",
-      "total_new_items": 2,
+      "total_new_items": 3,
       "official_new_items": 0,
-      "media_new_items": 2,
+      "media_new_items": 3,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
         "Grande Prêmio": 1,
-        "Grandprix.com": 1
+        "Grandprix.com": 1,
+        "懂球帝": 1
       },
       "categories": {
+        "contract": 1,
         "other": 1,
         "team": 1
       }
     },
     {
       "date": "2026-12-29",
-      "total_new_items": 2,
+      "total_new_items": 3,
       "official_new_items": 0,
-      "media_new_items": 2,
+      "media_new_items": 3,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
-        "F1 Oversteer": 2
+        "F1 Oversteer": 2,
+        "懂球帝": 1
       },
       "categories": {
-        "team": 2
+        "team": 3
       }
     },
     {
@@ -135,14 +138,13 @@
     },
     {
       "date": "2026-12-24",
-      "total_new_items": 15,
+      "total_new_items": 14,
       "official_new_items": 0,
-      "media_new_items": 15,
+      "media_new_items": 14,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
         "F1 Chronicle": 2,
-        "GPblog": 1,
         "MotorBiscuit": 1,
         "Motors Addict": 2,
         "Paddock News 24": 4,
@@ -154,28 +156,7 @@
       },
       "categories": {
         "other": 1,
-        "team": 14
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "total_new_items": 9,
-      "official_new_items": 0,
-      "media_new_items": 9,
-      "x_new_items": 0,
-      "rumor_new_items": 0,
-      "sources": {
-        "F1 Oversteer": 1,
-        "Formula Live Pulse": 1,
-        "Foro3D": 1,
-        "Grande Prêmio": 1,
-        "NewsBreak: Local News & Alerts": 3,
-        "Paddock News 24": 1,
-        "PlanetF1": 1
-      },
-      "categories": {
-        "other": 1,
-        "team": 8
+        "team": 13
       }
     }
   ],
@@ -192,7 +173,7 @@
       "source_group": "official_direct",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=site%3Aformula1.com%2Fen%2Flatest+%22Piastri%22+when%3A3d",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "query": "site:oscarpiastri.com \"Piastri\" when:3d",
@@ -206,14 +187,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 61
+      "items": 64
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 50
+      "items": 53
     },
     {
       "query": "\"OP81\" when:3d",
@@ -227,14 +208,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22qualifying%22+when%3A3d",
       "ok": true,
-      "items": 3
+      "items": 5
     },
     {
       "query": "\"Oscar Piastri\" \"race\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 20
+      "items": 21
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
@@ -246,13 +227,14 @@
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 59,
-      "kept": 25,
+      "checked": 68,
+      "kept": 21,
       "results": {
-        "outside_window": 23,
-        "publisher_date_missing": 6,
+        "outside_window": 30,
+        "publisher_date_missing": 7,
         "publisher_unavailable": 5,
-        "verified": 25
+        "url_unresolved": 5,
+        "verified": 21
       }
     },
     {
@@ -260,8 +242,8 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 81,
-      "kept": 80
+      "previous_items": 80,
+      "kept": 72
     }
   ]
 }

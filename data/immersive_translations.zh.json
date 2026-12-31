@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T17:20:49.268917Z",
+  "generated_at": "2026-12-31T03:15:11.884556Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -2989,6 +2989,54 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-30T17:20:48.911050Z"
+    },
+    "items:piasnews-cb75e0239fa764d9:title:8abeff83abf0db596fae1cb0": {
+      "dataset": "items",
+      "item_id": "piasnews-cb75e0239fa764d9",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "F1 2028 grid: Verstappen, Norris and Piastri already locked in as contracts run to 2030",
+      "zh": "F1 2028 阵容：Verstappen、Norris 和 Piastri 的合同已签至 2030 年，席位已锁定",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-31T03:15:11.522870Z"
+    },
+    "items:piasnews-cb75e0239fa764d9:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-cb75e0239fa764d9",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与 Oscar Piastri 相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-31T03:15:11.522877Z"
+    },
+    "items:piasnews-b55b8ee08afa100c:title:25626a7809f1c7b7d7f40af1": {
+      "dataset": "items",
+      "item_id": "piasnews-b55b8ee08afa100c",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri and Liam Lawson tipped to fight for Audi's 2028 F1 seat as Hulkenberg deal expires",
+      "zh": "随着 Hulkenberg 的合同到期，Oscar Piastri 和 Liam Lawson 被认为将争夺 Audi 2028 年 F1 席位",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-31T03:15:11.522880Z"
+    },
+    "items:piasnews-b55b8ee08afa100c:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-b55b8ee08afa100c",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的关于车队或赛车性能的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-31T03:15:11.522883Z"
     }
   },
   "retention_days": 8
