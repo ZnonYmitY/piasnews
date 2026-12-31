@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:44:07.410452Z",
+  "generated_at": "2026-12-31T06:44:58.342788Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -3073,6 +3073,30 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-31T03:44:06.786876Z"
+    },
+    "items:piasnews-2c935737b005f6b1:title:6cf034a0a16ccc515ad408c7": {
+      "dataset": "items",
+      "item_id": "piasnews-2c935737b005f6b1",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri collects unwanted accolade as 'King Kimi' rides euphoric rise",
+      "zh": "Oscar Piastri 收获一项不想要的荣誉，而“Kimi 国王”正乘着 euphoric 的上升势头",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-31T06:44:57.797356Z"
+    },
+    "items:piasnews-2c935737b005f6b1:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-2c935737b005f6b1",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的团队或赛车性能条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-31T06:44:57.797364Z"
     }
   },
   "retention_days": 8

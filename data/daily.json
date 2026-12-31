@@ -1,9 +1,23 @@
 {
-  "generated_at": "2026-12-31T03:43:54.870768Z",
+  "generated_at": "2026-12-31T06:44:43.423301Z",
   "window_days": 7,
-  "total_items": 73,
-  "latest_date": "2026-12-30",
+  "total_items": 71,
+  "latest_date": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-31",
+      "total_new_items": 1,
+      "official_new_items": 0,
+      "media_new_items": 1,
+      "x_new_items": 0,
+      "rumor_new_items": 0,
+      "sources": {
+        "RacingNews365": 1
+      },
+      "categories": {
+        "team": 1
+      }
+    },
     {
       "date": "2026-12-30",
       "total_new_items": 3,
@@ -140,17 +154,16 @@
     },
     {
       "date": "2026-12-24",
-      "total_new_items": 14,
+      "total_new_items": 11,
       "official_new_items": 0,
-      "media_new_items": 14,
+      "media_new_items": 11,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
-        "F1 Chronicle": 2,
+        "F1 Chronicle": 1,
         "MotorBiscuit": 1,
-        "Motors Addict": 2,
+        "Motors Addict": 1,
         "Paddock News 24": 4,
-        "RacingNews365": 1,
         "Speedcafe.com": 1,
         "Yahoo": 1,
         "Yahoo Sports": 1,
@@ -158,7 +171,7 @@
       },
       "categories": {
         "other": 1,
-        "team": 13
+        "team": 10
       }
     }
   ],
@@ -189,14 +202,14 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 65
+      "items": 64
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Piastri%22+%22McLaren%22+when%3A3d",
       "ok": true,
-      "items": 51
+      "items": 52
     },
     {
       "query": "\"OP81\" when:3d",
@@ -217,7 +230,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 21
+      "items": 22
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
@@ -229,13 +242,13 @@
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 66,
-      "kept": 24,
+      "checked": 65,
+      "kept": 25,
       "results": {
-        "outside_window": 31,
-        "publisher_date_missing": 6,
+        "outside_window": 30,
+        "publisher_date_missing": 5,
         "publisher_unavailable": 5,
-        "verified": 24
+        "verified": 25
       }
     },
     {
@@ -243,8 +256,8 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 72,
-      "kept": 73
+      "previous_items": 73,
+      "kept": 71
     }
   ]
 }
