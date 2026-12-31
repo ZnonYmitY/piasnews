@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:15:11.884556Z",
+  "generated_at": "2026-12-31T03:44:07.410452Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -3037,6 +3037,42 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-31T03:15:11.522883Z"
+    },
+    "items:piasnews-66a90f5dd485e045:title:bfe96362e2f815bbec4734c8": {
+      "dataset": "items",
+      "item_id": "piasnews-66a90f5dd485e045",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Piastri Calm Under Title Pressure, Mexico Qualifying Review and more... F1 News Zone",
+      "zh": "Piastri 在争冠压力下保持冷静，墨西哥排位赛回顾等……F1 News Zone",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-31T03:44:06.786862Z"
+    },
+    "items:piasnews-66a90f5dd485e045:summary:7f7c735e99427ccf70333fad": {
+      "dataset": "items",
+      "item_id": "piasnews-66a90f5dd485e045",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-31T03:44:06.786871Z"
+    },
+    "social:piasnews-social-f5cf5dff267ce9de:summary:7110da9547835daf68c5061d": {
+      "dataset": "social",
+      "item_id": "piasnews-social-f5cf5dff267ce9de",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "oh hello !!! https://t.co/5QQEZehXQ4",
+      "zh": "哦，你好！！！",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2026-12-31T03:44:06.786876Z"
     }
   },
   "retention_days": 8
