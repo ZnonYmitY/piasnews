@@ -1,9 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:15:26.286629Z",
-  "status": "healthy",
-  "pending_count": 0,
+  "generated_at": "2027-01-01T18:40:20.597199Z",
+  "status": "action_required",
+  "pending_count": 1,
   "ignored_non_text_count": 0,
   "workbench_path": "../immersive/translation-workbench.html",
-  "items": []
+  "items": [
+    {
+      "key": "social:piasnews-social-50abd8fc117a30ed:summary:7134be8598bbff7673d42545",
+      "dataset": "social",
+      "item_id": "piasnews-social-50abd8fc117a30ed",
+      "target_field": "summary_zh",
+      "source_text": ".@OscarPiastri",
+      "source_url": "https://x.com/laurogeitabat/status/2138803930867879948",
+      "source_name": "@laurogeitabat",
+      "reason": "llm_mapping_missing"
+    }
+  ]
 }

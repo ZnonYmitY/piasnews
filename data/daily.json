@@ -1,9 +1,23 @@
 {
-  "generated_at": "2027-01-01T03:25:07.413855Z",
+  "generated_at": "2027-01-01T18:40:08.644798Z",
   "window_days": 7,
-  "total_items": 61,
-  "latest_date": "2026-12-31",
+  "total_items": 55,
+  "latest_date": "2027-01-01",
   "days": [
+    {
+      "date": "2027-01-01",
+      "total_new_items": 1,
+      "official_new_items": 0,
+      "media_new_items": 1,
+      "x_new_items": 0,
+      "rumor_new_items": 0,
+      "sources": {
+        "Lente Desportiva": 1
+      },
+      "categories": {
+        "team": 1
+      }
+    },
     {
       "date": "2026-12-31",
       "total_new_items": 5,
@@ -138,23 +152,18 @@
     },
     {
       "date": "2026-12-25",
-      "total_new_items": 9,
+      "total_new_items": 2,
       "official_new_items": 0,
-      "media_new_items": 9,
+      "media_new_items": 2,
       "x_new_items": 0,
       "rumor_new_items": 0,
       "sources": {
-        "F1 Chronicle": 1,
-        "Formula Live Pulse": 1,
-        "Formula1News.co.uk": 1,
         "GPblog": 1,
-        "NewsBreak: Local News & Alerts": 2,
-        "Yahoo Sports": 2,
-        "懂球帝": 1
+        "Yahoo Sports": 1
       },
       "categories": {
-        "other": 2,
-        "team": 7
+        "other": 1,
+        "team": 1
       }
     }
   ],
@@ -163,9 +172,8 @@
       "query": "site:mclaren.com/racing/formula-1/articles/ \"Piastri\" when:3d",
       "source_group": "official_direct",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=site%3Amclaren.com%2Fracing%2Fformula-1%2Farticles%2F+%22Piastri%22+when%3A3d",
-      "ok": false,
-      "items": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 0
     },
     {
       "query": "site:formula1.com/en/latest \"Piastri\" when:3d",
@@ -186,7 +194,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+when%3A3d",
       "ok": true,
-      "items": 46
+      "items": 41
     },
     {
       "query": "\"Piastri\" \"McLaren\" when:3d",
@@ -214,7 +222,7 @@
       "source_group": "rss_discovery",
       "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=%22Oscar+Piastri%22+%22race%22+when%3A3d",
       "ok": true,
-      "items": 18
+      "items": 17
     },
     {
       "query": "\"Oscar Piastri\" \"interview\" when:3d",
@@ -226,12 +234,11 @@
     {
       "stage": "publisher_date_verification",
       "ok": true,
-      "checked": 53,
+      "checked": 48,
       "kept": 12,
       "results": {
-        "outside_window": 32,
-        "publisher_date_missing": 8,
-        "url_unresolved": 1,
+        "outside_window": 31,
+        "publisher_date_missing": 5,
         "verified": 12
       }
     },
@@ -240,8 +247,8 @@
       "ok": true,
       "discovery_days": 3,
       "retention_days": 7,
-      "previous_items": 68,
-      "kept": 61
+      "previous_items": 61,
+      "kept": 55
     }
   ]
 }
