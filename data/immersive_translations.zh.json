@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T12:47:42.122857Z",
+  "generated_at": "2027-01-01T03:25:23.862625Z",
   "translations": {
     "items:piasnews-4d343118e007823a:title:e33b4b96ed8b931d7cd49584": {
       "dataset": "items",
@@ -3097,6 +3097,102 @@
       "model": "deepseek-v4-flash",
       "api_base_url": "https://api.deepseek.com",
       "captured_at": "2026-12-31T06:44:57.797364Z"
+    },
+    "items:piasnews-11d89d982fdccd05:title:f90c64f05032be4a3c446ee9": {
+      "dataset": "items",
+      "item_id": "piasnews-11d89d982fdccd05",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Oscar Piastri and Lando Norris accused of being too safe as McLaren told they need a real ‘racer’",
+      "zh": "Oscar Piastri和Lando Norris被指过于保守，McLaren被告知需要真正的“赛车手”",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2027-01-01T03:25:23.510412Z"
+    },
+    "items:piasnews-11d89d982fdccd05:summary:7f7c735e99427ccf70333fad": {
+      "dataset": "items",
+      "item_id": "piasnews-11d89d982fdccd05",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Race-week or performance-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的比赛周或表现相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2027-01-01T03:25:23.510418Z"
+    },
+    "items:piasnews-5cab03a4cfce9182:title:01ff82722c7eb9d0fa4194d1": {
+      "dataset": "items",
+      "item_id": "piasnews-5cab03a4cfce9182",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "Why Oscar Piastri misses the podium of Australia’s greatest F1 drivers",
+      "zh": "为什么Oscar Piastri无缘澳大利亚最伟大F1车手领奖台",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2027-01-01T03:25:23.510421Z"
+    },
+    "items:piasnews-5cab03a4cfce9182:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-5cab03a4cfce9182",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的车队或赛车表现相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2027-01-01T03:25:23.510424Z"
+    },
+    "items:piasnews-bc6f4879e02c7ecf:title:1559787b13aaaaef76d3a5a4": {
+      "dataset": "items",
+      "item_id": "piasnews-bc6f4879e02c7ecf",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "McLaren’s Title Defense Crumbles Despite Norris And Piastri’s Gains",
+      "zh": "尽管Norris和Piastri有所进步，McLaren的卫冕之路仍告崩塌",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2027-01-01T03:25:23.510427Z"
+    },
+    "items:piasnews-bc6f4879e02c7ecf:summary:26b5911fbd1b8158d42ac2a8": {
+      "dataset": "items",
+      "item_id": "piasnews-bc6f4879e02c7ecf",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Team or car-performance item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的车队或赛车表现相关条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2027-01-01T03:25:23.510429Z"
+    },
+    "items:piasnews-103bd6bb9e484452:title:99f82dd4d67e906202ad6cac": {
+      "dataset": "items",
+      "item_id": "piasnews-103bd6bb9e484452",
+      "field": "title",
+      "target_field": "title_zh",
+      "source_text": "F1 points comparison: Antonelli and Hamilton soar as Piastri suffers a major fall",
+      "zh": "F1积分对比：Antonelli和Hamilton大幅上升，Piastri遭遇重大下滑",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2027-01-01T03:25:23.510432Z"
+    },
+    "items:piasnews-103bd6bb9e484452:summary:73c687deab0b33e8260654ec": {
+      "dataset": "items",
+      "item_id": "piasnews-103bd6bb9e484452",
+      "field": "summary",
+      "target_field": "summary_zh",
+      "source_text": "Oscar Piastri-related item discovered from public news metadata.",
+      "zh": "从公开新闻元数据中发现的与Oscar Piastri相关的条目。",
+      "engine": "piasnews_llm_translation",
+      "model": "deepseek-v4-flash",
+      "api_base_url": "https://api.deepseek.com",
+      "captured_at": "2027-01-01T03:25:23.510438Z"
     }
   },
   "retention_days": 8
